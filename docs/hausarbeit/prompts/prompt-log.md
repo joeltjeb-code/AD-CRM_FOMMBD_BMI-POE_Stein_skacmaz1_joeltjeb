@@ -178,3 +178,6 @@
 
 - [17:45] "Die Planung soll mit einer echten Karte rechnen. Alles andere macht keinen Sinn. Was braucht es dafür?"
   → Ergebnis: Entscheidungen (PLZ-Genauigkeit, OSRM + Cache) + Infrastruktur P1–P3: plz-zentren-geo.json (8.298 echte PLZ-Zentroiden), baue_routing_matrix.py (OSRM-Table, Testregion Regensburg: median 39/p95 68 min), geo-routing-adapter.js (Interface-identisch, Haversine-Fallback); Spec + T28 angelegt; Suite 149/149
+
+- [18:00] "Ich habe die Word Amex Platinum Hotelbenefits in den Hotels Ordner hochgeladen ... Bitte baue ins Frontend einen anwählbaren Button ein, dass der Nutzer eine Amex Platinum hat und wenn der angewählt ist werden die Hotels entsprechend der Benefits nochmal anders gewichtet falls es Vorteile bringt"
+  → Ergebnis: app/planung/amex.js (Programm-Mapping nach Benefits-Tabelle inkl. Ausschlüssen, wirksamer Preis), Toggle in den Einstellungen, Amex-Hinweis in der ÜN-Zeile des Plans; 282/760 Hotels mit Vorteil; Suite 156/156

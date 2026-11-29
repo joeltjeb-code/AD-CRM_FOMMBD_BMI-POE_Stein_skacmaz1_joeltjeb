@@ -101,6 +101,10 @@ export function rendereEinstellungen(container, settings, { onSpeichern, obgList
           <label for="einst-bev">BEV-Fahrzeug</label>
           <input id="einst-bev" type="checkbox" name="bev" ${settings.bev ? 'checked' : ''}>
         </div>
+        <div class="form-feld form-check">
+          <label for="einst-amex" title="Hotels werden nach den Ketten-Benefits der Amex Platinum gewichtet (Frühstück, Rate-Rabatt, Upgrade)">Amex Platinum (Hotel-Benefits)</label>
+          <input id="einst-amex" type="checkbox" name="amexPlatinum" ${settings.amexPlatinum ? 'checked' : ''}>
+        </div>
         <div class="form-feld">
           <label for="einst-maxfahrt">Max. Fahrzeit zum ersten Termin (min)</label>
           <input id="einst-maxfahrt" type="number" name="maxFahrt" value="${settings.praferenzen?.maxFahrtErsterTerminMin ?? 60}" min="10" max="120">
@@ -116,6 +120,7 @@ export function rendereEinstellungen(container, settings, { onSpeichern, obgList
       heimatName: container.querySelector('[name=heimatName]').value,
       heimatPlz: container.querySelector('[name=heimatPlz]').value,
       bev: container.querySelector('[name=bev]').checked,
+      amexPlatinum: container.querySelector('[name=amexPlatinum]').checked,
       maxFahrt: container.querySelector('[name=maxFahrt]').value,
     };
     onSpeichern(leseEinstellungen(settings, form));
@@ -128,6 +133,7 @@ export function leseEinstellungen(alt, form) {  const maxFahrt = Number(form.max
     obg: (form.obg ?? '').trim() || alt.obg,
     heimat: heimatAusEingabe({ name: form.heimatName, plz: form.heimatPlz }, alt.heimat ?? {}, (form.obg ?? '').trim() || alt.obg),
     bev: form.bev === true || form.bev === 'on' || form.bev === 'true',
+    amexPlatinum: form.amexPlatinum === true || form.amexPlatinum === 'on' || form.amexPlatinum === 'true',
     praferenzen: {
       ...alt.praferenzen,
       lieblingshotelIds: alt.praferenzen?.lieblingshotelIds ?? [],

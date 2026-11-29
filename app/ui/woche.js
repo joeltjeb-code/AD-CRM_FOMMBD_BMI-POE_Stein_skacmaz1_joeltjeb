@@ -29,7 +29,9 @@ export function renderePlanraster(container, plan, {
         ${tag.leer ? `<li class="leer">${tag.abgewaehlt ? 'abgew&auml;hlt &ndash; kein Auftrag' : 'kein Auftrag'}</li>` : ''}
         </ul>
         ${tag.abgewaehlt ? '' : `<p>&Uuml;bernachtung: ${tag.uebernachtung?.art === 'hotel'
-            ? `Hotel (${tag.uebernachtung.hotelName ?? ''})` : 'Heimfahrt'}</p>
+            ? `Hotel (${tag.uebernachtung.hotelName ?? ''})${tag.uebernachtung.amex
+              ? ` &middot; <i>Amex Platinum: ${tag.uebernachtung.amex.grunde} (${tag.uebernachtung.amex.programm})</i>`
+              : ''}` : 'Heimfahrt'}</p>
         <p class="startort">Start: ${tag.startortName}</p>`}
       </section>`);
       });
