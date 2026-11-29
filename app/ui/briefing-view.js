@@ -2,6 +2,11 @@ export function rendereBriefing(container, briefing, schnellblatt) {
   container.innerHTML = `
     <section id="briefing">
       <h2 class="abschnitt">Briefing &ndash; ${briefing.anrede}</h2>
+      ${briefing.kontakt?.foto ? `
+      <div class="karte kontakt-karte">
+        <img src="${briefing.kontakt.foto}" alt="Ansprechpartner ${briefing.kontakt.name}" class="kontakt-foto" width="72" height="72">
+        <span>${briefing.kontakt.name || 'Ansprechpartner'}</span>
+      </div>` : ''}
       <div class="karte">
         <h3>Kennzahlen</h3>
         <ul>${briefing.kpiBlock.map((k) => `<li><b>${k.titel}:</b> ${k.wert}</li>`).join('')}</ul>
