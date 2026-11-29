@@ -169,3 +169,6 @@
 
 - [16:50] "Fang mit T21 an. Ich habe nur knapp 30 Minuten in dieser Session"
   → Ergebnis: Fokuspartner-Priorisierung in app/planung/auswahl.js — kadenzTage(): ab ~2.500 Durchgängen 40 Tage (4–6 Wochen), intensitaet-Override (hoch/niedrig), Legacy prio kompatibel; Fälligkeits-Sortierung mit Durchgänge-Tiebreak; Suite 136/136 grün, Smoke gegen echte 972er-Basis ok
+
+- [17:05] "Dann merge bitte und geh zum nächsten Punkt über"
+  → Ergebnis: T21 fast-forward gemerged (main 136/136 grün); T25 umgesetzt — anreicherung.js mit Demo-KPIs (Durchlaufquote, Mehrmarken, Standorttyp), Potenzial-Angabe und 3 SVG-Demo-Avataren im Briefing; Suite 142/142, Branch feature/t25-haendler-anreicherung

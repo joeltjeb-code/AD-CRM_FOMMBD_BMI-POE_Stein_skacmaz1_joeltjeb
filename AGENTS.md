@@ -71,6 +71,6 @@ never in this repository.
   - **T22 — Nachbereitungsmail mit Themenblöcken:** anklickbare thematische Kacheln → Textvorschläge, sprachlich aufeinander abgestimmt, zusammengefügt zu einem Mail-Entwurf; baut auf dem T18-Text-Adapter auf.
   - **T23 — Vorbereitungs-„Newsletter“:** neue Infos (Mails, Webinare, FSA-Statusmeldungen, Händleraktionen) automatisch als Stichpunktübersicht je Termin, verglichen mit dem zuletzt versendeten Status; ergänzt das Briefing.
   - **T24 — Reporting-Vergleich:** aktueller vs. vorheriger Report → Änderungstabelle als Gesprächsgrundlage (TVA-Entwicklung).
-  - **T25 — Händler-Anreicherung (Demo):** KPI-Felder (Durchlaufquote, Mehrmarken, Standorttyp), Potenzial-Feld („hat ein Potenzial von …“, hinterlegt statt berechnet), 3 Demo-Kontakt-Fotos im Briefing — nur ausgedachte Daten.
+  - **T25 (abgeschlossen 29.11.) — Händler-Anreicherung (Demo):** `app/briefing/anreicherung.js` (deterministisch je Händler-ID: Durchlaufquote, Mehrmarken, Standorttyp, Potenzial) + 3 SVG-Demo-Avatare im Briefing; Suite 142/142. Echte KPI-Werte folgen mit T20.
   - **T26 — Planungsrobustheit:** kurzfristige Absagen/Verschiebungen als First-Class-Szenario (Termin kippt → Plan zieht nach); Doris' Hauptgrund, auf Excel zurückzufallen.
   - **T27 — Recherche Gesprächsaufzeichnung:** Datenschutz, Händler-Akzeptanz, Sprechererkennung als Positionspapier; kein Code im Prototyp.
