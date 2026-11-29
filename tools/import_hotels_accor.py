@@ -132,6 +132,15 @@ def obg_block_ursprung(obg):
     return (nr % 4) * 180, (nr // 4) * 150
 
 
+def baue_position(obg, zone, code):
+    """Kartenposition deterministisch: OBG-Block + PLZ-Zone + Jitter aus dem Code."""
+    ox, oy = obg_block_ursprung(obg)
+    return {
+        "x": round((ox + BLOCKRAND + ZONEN[zone][0] + text_hash(code, 11) % 25 - 12) * 10) / 10,
+        "y": round((oy + BLOCKRAND + ZONEN[zone][1] + text_hash(code, 13) % 25 - 12) * 10) / 10,
+    }
+
+
 def titel(text):
     """Deutsche Wortanfangs-Großschreibung; Beiwörter klein, Umlaute zurück."""
     ergebnis = []
@@ -215,11 +224,7 @@ def baue(zeilen):
         obg = f"D{(i % 12) + 1:02d}"
         obg_zaehler[obg] += 1
         zone = text_hash(stadt.upper(), 7) % len(ZONEN)
-        ox, oy = obg_block_ursprung(obg)
-        pos = {
-            "x": round((ox + BLOCKRAND + ZONEN[zone][0] + text_hash(code, 11) % 25 - 12) * 10) / 10,
-            "y": round((oy + BLOCKRAND + ZONEN[zone][1] + text_hash(code, 13) % 25 - 12) * 10) / 10,
-        }
+        pos = baue_position(obg, zone, code)
         marke_roh = sauber(z.get("brandName"))
         marke = MARKEN.get(marke_roh.upper(), titel(marke_roh))
         out.append({

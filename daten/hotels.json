@@ -5812,5 +5812,7529 @@
    "lat": 53.555603,
    "lon": 9.991689
   }
+ },
+ {
+  "id": "OSM-1003977940",
+  "name": "Schlossberg Hotel",
+  "ort": "Wehingen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 645.0,
+   "y": 101.0
+  },
+  "region": 4,
+  "obg": "D04",
+  "preisNacht": 84,
+  "koordinaten": {
+   "lat": 48.1487742,
+   "lon": 8.7864779
+  },
+  "adresse": "Daimlerstraße 2, 78564, Wehingen"
+ },
+ {
+  "id": "OSM-100410643",
+  "name": "Courtyard by Marriott",
+  "ort": "Hannover",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 275.0,
+   "y": 42.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 141,
+  "koordinaten": {
+   "lat": 52.3619139,
+   "lon": 9.7351915
+  },
+  "adresse": "Arthur-Menge-Ufer 3, Hannover"
+ },
+ {
+  "id": "OSM-1009721082",
+  "name": "Moxy Stuttgart",
+  "ort": "Stuttgart",
+  "brand": "Moxy",
+  "pos": {
+   "x": 443.0,
+   "y": 349.0
+  },
+  "region": 1,
+  "obg": "D11",
+  "preisNacht": 100,
+  "koordinaten": {
+   "lat": 48.8149105,
+   "lon": 9.1678235
+  },
+  "adresse": "Steiermärker Straße 2, 70469, Stuttgart"
+ },
+ {
+  "id": "OSM-1016899318",
+  "name": "Holiday Inn Express",
+  "ort": "Offenburg",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 626.0,
+   "y": 202.0
+  },
+  "region": 1,
+  "obg": "D08",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 48.4811079,
+   "lon": 7.9479378
+  },
+  "adresse": "Maria-und-Georg-Dietrich-Straße 8, 77652, Offenburg"
+ },
+ {
+  "id": "OSM-10215529467",
+  "name": "Park Inn by Radisson Neumarkt",
+  "ort": "Neumarkt in der Oberpfalz",
+  "brand": "Park Inn",
+  "pos": {
+   "x": 386.0,
+   "y": 179.0
+  },
+  "region": 0,
+  "obg": "D07",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 49.2829771,
+   "lon": 11.4563742
+  },
+  "adresse": "Nürnberger Straße 4, 92318, Neumarkt in der Oberpfalz"
+ },
+ {
+  "id": "OSM-1026124759",
+  "name": "Moxy",
+  "ort": "Karlsruhe",
+  "brand": "Moxy",
+  "pos": {
+   "x": 628.0,
+   "y": 54.0
+  },
+  "region": 1,
+  "obg": "D04",
+  "preisNacht": 133,
+  "koordinaten": {
+   "lat": 49.0375692,
+   "lon": 8.3935542
+  },
+  "adresse": "Lorbeerweg 24, 76149, Karlsruhe"
+ },
+ {
+  "id": "OSM-10290029871",
+  "name": "Sheraton Offenbach Hotel",
+  "ort": "Offenbach am Main",
+  "brand": "Sheraton",
+  "pos": {
+   "x": 584.0,
+   "y": 47.0
+  },
+  "region": 0,
+  "obg": "D04",
+  "preisNacht": 116,
+  "koordinaten": {
+   "lat": 50.1072172,
+   "lon": 8.7607972
+  },
+  "adresse": "Berliner Straße 111, 63065, Offenbach am Main"
+ },
+ {
+  "id": "OSM-10297246675",
+  "name": "Moxy Frankfurt Airport",
+  "ort": "",
+  "brand": "Moxy",
+  "pos": {
+   "x": 147.0,
+   "y": 54.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 50.0547464,
+   "lon": 8.5945257
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-10316158345",
+  "name": "Holiday Inn Frankfurt Airport",
+  "ort": "",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 330.0,
+   "y": 32.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 96,
+  "koordinaten": {
+   "lat": 50.0559112,
+   "lon": 8.590517
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-1042973533",
+  "name": "Moxy Berlin Airport",
+  "ort": "Schönefeld",
+  "brand": "Marriott",
+  "pos": {
+   "x": 230.0,
+   "y": 94.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 131,
+  "koordinaten": {
+   "lat": 52.3754764,
+   "lon": 13.5436518
+  },
+  "adresse": "Kienberger Allee 2, 12529, Schönefeld"
+ },
+ {
+  "id": "OSM-1046239249",
+  "name": "Best Western Plus Cottbus",
+  "ort": "Cottbus",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 687.0,
+   "y": 53.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 100,
+  "koordinaten": {
+   "lat": 51.7564919,
+   "lon": 14.3690665
+  },
+  "adresse": "Heinrich-Zille-Straße 120, 03042, Cottbus"
+ },
+ {
+  "id": "OSM-10594171737",
+  "name": "Four Points by Sheraton Munich Arabellapark",
+  "ort": "München",
+  "brand": "Four Points by Sheraton",
+  "pos": {
+   "x": 230.0,
+   "y": 397.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 137,
+  "koordinaten": {
+   "lat": 48.1511774,
+   "lon": 11.6183763
+  },
+  "adresse": "Arabellastraße 5, 81925, München"
+ },
+ {
+  "id": "OSM-106076773",
+  "name": "Best Western Leoso Hotel",
+  "ort": "Ludwigshafen am Rhein",
+  "brand": "Best Western",
+  "pos": {
+   "x": 330.0,
+   "y": 33.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 49.478773,
+   "lon": 8.4356257
+  },
+  "adresse": "Pasadenaallee 4, 67059, Ludwigshafen am Rhein"
+ },
+ {
+  "id": "OSM-10638430625",
+  "name": "Moxy",
+  "ort": "Dortmund",
+  "brand": "Moxy",
+  "pos": {
+   "x": 578.0,
+   "y": 341.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 122,
+  "koordinaten": {
+   "lat": 51.5139048,
+   "lon": 7.4530775
+  },
+  "adresse": "Annelise-Kretschmer-Straße 1, 44137, Dortmund"
+ },
+ {
+  "id": "OSM-10678827030",
+  "name": "Moxy",
+  "ort": "Köln",
+  "brand": "Moxy",
+  "pos": {
+   "x": 89.0,
+   "y": 208.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 130,
+  "koordinaten": {
+   "lat": 50.9690798,
+   "lon": 7.010688
+  },
+  "adresse": "Am Kabellager 15, 51063, Köln"
+ },
+ {
+  "id": "OSM-1068412719",
+  "name": "Holiday Inn Express Merzig",
+  "ort": "",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 500.0,
+   "y": 44.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 119,
+  "koordinaten": {
+   "lat": 49.4425643,
+   "lon": 6.6274659
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-10688714002",
+  "name": "Holiday Inn Express Göppingen",
+  "ort": "Göppingen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 88.0,
+   "y": 359.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 101,
+  "koordinaten": {
+   "lat": 48.701954,
+   "lon": 9.6541165
+  },
+  "adresse": "Grabenstraße 12, 73033, Göppingen"
+ },
+ {
+  "id": "OSM-10721077541",
+  "name": "Holiday Inn Express Fürth",
+  "ort": "Fürth",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 110.0,
+   "y": 257.0
+  },
+  "region": 4,
+  "obg": "D05",
+  "preisNacht": 122,
+  "koordinaten": {
+   "lat": 49.4790577,
+   "lon": 10.9837118
+  },
+  "adresse": "Rosenstraße 44, 90762, Fürth"
+ },
+ {
+  "id": "OSM-107301592",
+  "name": "Hotel Courtyard by Marriott Magdeburg",
+  "ort": "Barleben",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 45.0,
+   "y": 26.0
+  },
+  "region": 0,
+  "obg": "D01",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 52.1798476,
+   "lon": 11.5728306
+  },
+  "adresse": "Olvenstedter Straße 2A, 39179, Barleben"
+ },
+ {
+  "id": "OSM-1082542477",
+  "name": "Hampton by Hilton Dusseldorf City Centre",
+  "ort": "Düsseldorf",
+  "brand": "Hampton",
+  "pos": {
+   "x": 415.0,
+   "y": 101.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 124,
+  "koordinaten": {
+   "lat": 51.2188482,
+   "lon": 6.7910595
+  },
+  "adresse": "Harkortstraße 12, 40210, Düsseldorf"
+ },
+ {
+  "id": "OSM-108744200",
+  "name": "Marriott Residence Inn",
+  "ort": "",
+  "brand": "Marriott",
+  "pos": {
+   "x": 673.0,
+   "y": 41.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 48.1310257,
+   "lon": 11.6075586
+  },
+  "adresse": "Orleansstraße 81-83"
+ },
+ {
+  "id": "OSM-108744207",
+  "name": "Marriott Courtyard",
+  "ort": "",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 140.0,
+   "y": 198.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 136,
+  "koordinaten": {
+   "lat": 48.1314975,
+   "lon": 11.6082844
+  },
+  "adresse": "Orleansstraße 83"
+ },
+ {
+  "id": "OSM-10936265174",
+  "name": "Holiday Inn Express",
+  "ort": "Waiblingen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 405.0,
+   "y": 92.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 48.8302998,
+   "lon": 9.3135111
+  },
+  "adresse": "Albert-Roller-Straße 6, 71332, Waiblingen"
+ },
+ {
+  "id": "OSM-1093715029",
+  "name": "Marriott Moxy Hotel",
+  "ort": "Würzburg",
+  "brand": "Marriott",
+  "pos": {
+   "x": 450.0,
+   "y": 206.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 49.7985046,
+   "lon": 9.9476133
+  },
+  "adresse": "Schweinfurter Straße 10, 97080, Würzburg"
+ },
+ {
+  "id": "OSM-11017688",
+  "name": "Radisson Blu",
+  "ort": "Frankfurt am Main",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 309.0,
+   "y": 47.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 50.1174404,
+   "lon": 8.6270175
+  },
+  "adresse": "Franklinstraße 65, 60486, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-11025265783",
+  "name": "Best Western Hotel Dreiländerbrücke",
+  "ort": "Weil am Rhein",
+  "brand": "Best Western",
+  "pos": {
+   "x": 66.0,
+   "y": 240.0
+  },
+  "region": 3,
+  "obg": "D05",
+  "preisNacht": 91,
+  "koordinaten": {
+   "lat": 47.590704,
+   "lon": 7.5930239
+  },
+  "adresse": "Hauptstraße 435, 79576, Weil am Rhein"
+ },
+ {
+  "id": "OSM-11047650583",
+  "name": "Best Western Arabellapark München",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 322.0,
+   "y": 201.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 89,
+  "koordinaten": {
+   "lat": 48.1504521,
+   "lon": 11.6200862
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-11066686250",
+  "name": "Koenigshof",
+  "ort": "München",
+  "brand": "Marriott",
+  "pos": {
+   "x": 414.0,
+   "y": 401.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 108,
+  "koordinaten": {
+   "lat": 48.1396486,
+   "lon": 11.5645371
+  },
+  "adresse": " 25, 80335, München"
+ },
+ {
+  "id": "OSM-110780809",
+  "name": "Flesslers",
+  "ort": "Lenggries",
+  "brand": "Tribute Portfolio",
+  "pos": {
+   "x": 512.0,
+   "y": 337.0
+  },
+  "region": 2,
+  "obg": "D11",
+  "preisNacht": 91,
+  "koordinaten": {
+   "lat": 47.6863404,
+   "lon": 11.5725716
+  },
+  "adresse": "Münchner Straße 25, Lenggries"
+ },
+ {
+  "id": "OSM-11119840203",
+  "name": "München Marriott Hotel City West",
+  "ort": "",
+  "brand": "Marriott",
+  "pos": {
+   "x": 488.0,
+   "y": 185.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 48.1409125,
+   "lon": 11.5259233
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-1115938047",
+  "name": "Holiday Inn München Süd",
+  "ort": "",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 689.0,
+   "y": 203.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 48.0950451,
+   "lon": 11.5156678
+  },
+  "adresse": "Kistlerhofstraße 142, 81379"
+ },
+ {
+  "id": "OSM-11165296209",
+  "name": "Best Western",
+  "ort": "Neuss",
+  "brand": "Best Western",
+  "pos": {
+   "x": 120.0,
+   "y": 417.0
+  },
+  "region": 4,
+  "obg": "D09",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 51.2035014,
+   "lon": 6.7117199
+  },
+  "adresse": "Hammer Landstraße 89, 41460, Neuss"
+ },
+ {
+  "id": "OSM-11230597959",
+  "name": "Hampton by Hilton Stuttgart City Centre",
+  "ort": "Stuttgart",
+  "brand": "Hampton",
+  "pos": {
+   "x": 622.0,
+   "y": 351.0
+  },
+  "region": 1,
+  "obg": "D12",
+  "preisNacht": 108,
+  "koordinaten": {
+   "lat": 48.790634,
+   "lon": 9.1856374
+  },
+  "adresse": "Wolframstraße 27, 70191, Stuttgart"
+ },
+ {
+  "id": "OSM-11232830746",
+  "name": "Moxy Hamburg Altona",
+  "ort": "Hamburg",
+  "brand": "Moxy",
+  "pos": {
+   "x": 573.0,
+   "y": 36.0
+  },
+  "region": 0,
+  "obg": "D04",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 53.5623888,
+   "lon": 9.9308294
+  },
+  "adresse": "Kühnehöfe 8, 22761, Hamburg"
+ },
+ {
+  "id": "OSM-1124687796",
+  "name": "Holiday Inn Express",
+  "ort": "Erding",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 620.0,
+   "y": 346.0
+  },
+  "region": 1,
+  "obg": "D12",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 48.3099666,
+   "lon": 11.9059322
+  },
+  "adresse": "Freisinger Straße 25, 85435, Erding"
+ },
+ {
+  "id": "OSM-1126376975",
+  "name": "Best Western Hotel",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 136.0,
+   "y": 340.0
+  },
+  "region": 2,
+  "obg": "D09",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 50.8897913,
+   "lon": 11.5847735
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-1137675712",
+  "name": "Best Western Plus Welcome Hotel",
+  "ort": "Frankfurt am Main",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 507.0,
+   "y": 53.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 50.1138466,
+   "lon": 8.6275156
+  },
+  "adresse": "Leonardo-da-Vinci-Allee 2, 60486, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-114320558",
+  "name": "Park Inn by Radisson Frankfurt Airport",
+  "ort": "Frankfurt am Main",
+  "brand": "Park Inn",
+  "pos": {
+   "x": 680.0,
+   "y": 50.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 131,
+  "koordinaten": {
+   "lat": 50.0553457,
+   "lon": 8.5936094
+  },
+  "adresse": "Amelia-Mary-Earhart-Straße 10, 60549, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-1156887349",
+  "name": "Best Western Plus Konrad Zuse Hotel",
+  "ort": "Hünfeld",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 137.0,
+   "y": 41.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 82,
+  "koordinaten": {
+   "lat": 50.6723632,
+   "lon": 9.7687923
+  },
+  "adresse": "Josefstraße 1, 36088, Hünfeld"
+ },
+ {
+  "id": "OSM-11687937593",
+  "name": "Holiday Inn Express",
+  "ort": "Bochum",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 25.0,
+   "y": 30.0
+  },
+  "region": 0,
+  "obg": "D01",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 51.4804584,
+   "lon": 7.2146613
+  },
+  "adresse": "Viktoriastraße 14b, 44787, Bochum"
+ },
+ {
+  "id": "OSM-11840693760",
+  "name": "Hilton Garden Inn Munich Messe",
+  "ort": "Feldkirchen",
+  "brand": "Hilton Garden Inn",
+  "pos": {
+   "x": 409.0,
+   "y": 396.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 48.1399186,
+   "lon": 11.7389486
+  },
+  "adresse": "Otto-Lilienthal-Ring 32, 85622, Feldkirchen"
+ },
+ {
+  "id": "OSM-1187059443",
+  "name": "Holiday Inn Express Saarbrücken",
+  "ort": "Saarbrücken",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 285.0,
+   "y": 401.0
+  },
+  "region": 4,
+  "obg": "D10",
+  "preisNacht": 111,
+  "koordinaten": {
+   "lat": 49.2407132,
+   "lon": 6.9820687
+  },
+  "adresse": "Klausenerstraße 4-6, 66115, Saarbrücken"
+ },
+ {
+  "id": "OSM-1193916474",
+  "name": "Le Méridien Parkhotel Frankfurt",
+  "ort": "Frankfurt am Main",
+  "brand": "Le Méridien",
+  "pos": {
+   "x": 149.0,
+   "y": 205.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 104,
+  "koordinaten": {
+   "lat": 50.1058177,
+   "lon": 8.6662921
+  },
+  "adresse": "Wiesenhüttenplatz 38, 60329, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-1194412956",
+  "name": "Four Points by Sheraton",
+  "ort": "Düsseldorf",
+  "brand": "Four Points by Sheraton",
+  "pos": {
+   "x": 589.0,
+   "y": 95.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 51.2173942,
+   "lon": 6.7816332
+  },
+  "adresse": "Luisenstraße 44, 40215, Düsseldorf"
+ },
+ {
+  "id": "OSM-11959083051",
+  "name": "Moxy Outletcity Metzingen",
+  "ort": "Metzingen",
+  "brand": "Moxy",
+  "pos": {
+   "x": 593.0,
+   "y": 100.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 116,
+  "koordinaten": {
+   "lat": 48.5355789,
+   "lon": 9.2787947
+  },
+  "adresse": "Reutlinger Straße 60, 72555, Metzingen"
+ },
+ {
+  "id": "OSM-120456815",
+  "name": "Moxy Berlin Humboldthain Park",
+  "ort": "",
+  "brand": "Moxy",
+  "pos": {
+   "x": 328.0,
+   "y": 356.0
+  },
+  "region": 2,
+  "obg": "D10",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 52.5497793,
+   "lon": 13.3846239
+  },
+  "adresse": "Hochstraße 2"
+ },
+ {
+  "id": "OSM-12101220247",
+  "name": "Holiday Inn Express",
+  "ort": "München",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 595.0,
+   "y": 402.0
+  },
+  "region": 3,
+  "obg": "D12",
+  "preisNacht": 116,
+  "koordinaten": {
+   "lat": 48.1447159,
+   "lon": 11.5195067
+  },
+  "adresse": "Friedenheimer Brücke 15, 80639, München"
+ },
+ {
+  "id": "OSM-1214015348",
+  "name": "Moxy Rust",
+  "ort": "",
+  "brand": "Moxy",
+  "pos": {
+   "x": 503.0,
+   "y": 349.0
+  },
+  "region": 2,
+  "obg": "D11",
+  "preisNacht": 108,
+  "koordinaten": {
+   "lat": 48.2604884,
+   "lon": 7.7273808
+  },
+  "adresse": "Jakob-Schneider-Straße 2"
+ },
+ {
+  "id": "OSM-12156121908",
+  "name": "Holiday Inn - the niu Wave",
+  "ort": "Karlsruhe",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 86.0,
+   "y": 207.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 91,
+  "koordinaten": {
+   "lat": 49.0101794,
+   "lon": 8.4393294
+  },
+  "adresse": "Ostring 6a, 76131, Karlsruhe"
+ },
+ {
+  "id": "OSM-12246656938",
+  "name": "Holiday Inn Express",
+  "ort": "Egestorf",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 299.0,
+   "y": 418.0
+  },
+  "region": 4,
+  "obg": "D10",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 53.1617986,
+   "lon": 10.062257
+  },
+  "adresse": "Thaneberg 1, 21272, Egestorf"
+ },
+ {
+  "id": "OSM-12330581616",
+  "name": "Best Western Premier Royal Blue",
+  "ort": "Leipzig",
+  "brand": "Best Western Premier",
+  "pos": {
+   "x": 599.0,
+   "y": 106.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 104,
+  "koordinaten": {
+   "lat": 51.3400427,
+   "lon": 12.3783443
+  },
+  "adresse": "Grimmaische Straße 19, 04109, Leipzig"
+ },
+ {
+  "id": "OSM-12416069003",
+  "name": "art'otel",
+  "ort": "",
+  "brand": "Art'otel",
+  "pos": {
+   "x": 678.0,
+   "y": 345.0
+  },
+  "region": 2,
+  "obg": "D12",
+  "preisNacht": 96,
+  "koordinaten": {
+   "lat": 52.5123925,
+   "lon": 13.409892
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-1242813831",
+  "name": "Cosmo",
+  "ort": "Berlin",
+  "brand": "Design Hotels",
+  "pos": {
+   "x": 636.0,
+   "y": 64.0
+  },
+  "region": 1,
+  "obg": "D04",
+  "preisNacht": 82,
+  "koordinaten": {
+   "lat": 52.5117115,
+   "lon": 13.4013208
+  },
+  "adresse": "Spittelmarkt 13, 10117, Berlin"
+ },
+ {
+  "id": "OSM-12600693112",
+  "name": "Prizeotel",
+  "ort": "Dresden",
+  "brand": "Radisson",
+  "pos": {
+   "x": 45.0,
+   "y": 242.0
+  },
+  "region": 3,
+  "obg": "D05",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 51.0555165,
+   "lon": 13.7209693
+  },
+  "adresse": "Weißeritzstraße 54, 01067, Dresden"
+ },
+ {
+  "id": "OSM-12656964465",
+  "name": "Hampton by Hilton Celle",
+  "ort": "Celle",
+  "brand": "Hampton",
+  "pos": {
+   "x": 45.0,
+   "y": 92.0
+  },
+  "region": 3,
+  "obg": "D01",
+  "preisNacht": 121,
+  "koordinaten": {
+   "lat": 52.6183718,
+   "lon": 10.0839835
+  },
+  "adresse": "77er Straße 1, 29221, Celle"
+ },
+ {
+  "id": "OSM-12749023562",
+  "name": "Best Western Plus Hotel Köln City",
+  "ort": "Köln",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 274.0,
+   "y": 213.0
+  },
+  "region": 1,
+  "obg": "D06",
+  "preisNacht": 107,
+  "koordinaten": {
+   "lat": 50.9394373,
+   "lon": 6.9243278
+  },
+  "adresse": "Innere Kanalstraße 15, 50823, Köln"
+ },
+ {
+  "id": "OSM-12766613261",
+  "name": "Holiday Inn - the niu Flux by IHG",
+  "ort": "Passau",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 466.0,
+   "y": 103.0
+  },
+  "region": 4,
+  "obg": "D03",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 48.573209,
+   "lon": 13.4208011
+  },
+  "adresse": "Regensburger Straße 21, 94036, Passau"
+ },
+ {
+  "id": "OSM-12772014654",
+  "name": "Hampton by Hilton Potsdam Babelsberg",
+  "ort": "Potsdam",
+  "brand": "Hampton",
+  "pos": {
+   "x": 407.0,
+   "y": 175.0
+  },
+  "region": 0,
+  "obg": "D07",
+  "preisNacht": 131,
+  "koordinaten": {
+   "lat": 52.3836301,
+   "lon": 13.1171286
+  },
+  "adresse": "Ahornstraße 6, 14482, Potsdam"
+ },
+ {
+  "id": "OSM-1285304698",
+  "name": "Radisson Hotel Leipzig",
+  "ort": "",
+  "brand": "Radisson",
+  "pos": {
+   "x": 134.0,
+   "y": 38.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 100,
+  "koordinaten": {
+   "lat": 51.3495469,
+   "lon": 12.3797278
+  },
+  "adresse": "Berliner Straße 24, 04105"
+ },
+ {
+  "id": "OSM-12855955409",
+  "name": "Hotel Am Straßberger Tor",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 318.0,
+   "y": 45.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 94,
+  "koordinaten": {
+   "lat": 50.4927207,
+   "lon": 12.1323859
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-12888023",
+  "name": "Moxy am Flughafen Köln-Bonn",
+  "ort": "Köln",
+  "brand": "Moxy",
+  "pos": {
+   "x": 446.0,
+   "y": 214.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 118,
+  "koordinaten": {
+   "lat": 50.8783478,
+   "lon": 7.117852
+  },
+  "adresse": "Kennedystraße 14, 51147, Köln"
+ },
+ {
+  "id": "OSM-1292328255",
+  "name": "Holiday Inn Express München-Olching",
+  "ort": "Olching",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 132.0,
+   "y": 336.0
+  },
+  "region": 2,
+  "obg": "D09",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 48.2252739,
+   "lon": 11.3332583
+  },
+  "adresse": "Geiselbullacher Straße 5, 82140, Olching"
+ },
+ {
+  "id": "OSM-129302224",
+  "name": "Best Western Hotel Polisina",
+  "ort": "Ochsenfurt",
+  "brand": "Best Western",
+  "pos": {
+   "x": 390.0,
+   "y": 36.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 49.6650403,
+   "lon": 10.095828
+  },
+  "adresse": "Marktbreiter Straße 265, 97199, Ochsenfurt"
+ },
+ {
+  "id": "OSM-13025727",
+  "name": "Holiday Inn Express",
+  "ort": "Baden-baden",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 396.0,
+   "y": 325.0
+  },
+  "region": 0,
+  "obg": "D11",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 48.7691506,
+   "lon": 8.2298815
+  },
+  "adresse": "Lange Straße 93, 76530, Baden-Baden"
+ },
+ {
+  "id": "OSM-13081774023",
+  "name": "Radisson Blu Hotel",
+  "ort": "Stuttgart",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 96.0,
+   "y": 65.0
+  },
+  "region": 1,
+  "obg": "D01",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 48.8109588,
+   "lon": 9.1802077
+  },
+  "adresse": "Leitzstraße 63, 70469, Stuttgart"
+ },
+ {
+  "id": "OSM-13087515037",
+  "name": "Four Points Flex Rat. DUS Airport",
+  "ort": "Ratingen",
+  "brand": "Four Points by Sheraton",
+  "pos": {
+   "x": 284.0,
+   "y": 101.0
+  },
+  "region": 4,
+  "obg": "D02",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 51.3021254,
+   "lon": 6.8315
+  },
+  "adresse": "Am Schimmersfeld 9, 40880, Ratingen"
+ },
+ {
+  "id": "OSM-13119112551",
+  "name": "Moxy Kupferzell Hohenlohe",
+  "ort": "Kupferzell",
+  "brand": "Moxy",
+  "pos": {
+   "x": 404.0,
+   "y": 24.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 49.2048401,
+   "lon": 9.681416
+  },
+  "adresse": "Günther-Ziehl-Straße 3, 74635, Kupferzell"
+ },
+ {
+  "id": "OSM-1316996171",
+  "name": "Park Inn Stuttgart",
+  "ort": "Stuttgart",
+  "brand": "Park Inn",
+  "pos": {
+   "x": 269.0,
+   "y": 55.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 118,
+  "koordinaten": {
+   "lat": 48.7645378,
+   "lon": 9.1699027
+  },
+  "adresse": "Hauptstätter Straße 147, 70178, Stuttgart"
+ },
+ {
+  "id": "OSM-13285810499",
+  "name": "Prize by Radisson Osnabrück",
+  "ort": "Osnabrück",
+  "brand": "Prize by Radisson",
+  "pos": {
+   "x": 222.0,
+   "y": 345.0
+  },
+  "region": 0,
+  "obg": "D10",
+  "preisNacht": 124,
+  "koordinaten": {
+   "lat": 52.2715411,
+   "lon": 8.0510475
+  },
+  "adresse": "Johannisstraße 41-44, 49074, Osnabrück"
+ },
+ {
+  "id": "OSM-135309259",
+  "name": "Best Western Hotel Steinsgarten",
+  "ort": "Gießen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 450.0,
+   "y": 212.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 82,
+  "koordinaten": {
+   "lat": 50.5809431,
+   "lon": 8.6831535
+  },
+  "adresse": "Hein-Heckroth-Straße 20, 35390, Gießen"
+ },
+ {
+  "id": "OSM-1375612495",
+  "name": "Sheraton Düsseldorf Airport Hotel",
+  "ort": "Düsseldorf",
+  "brand": "Sheraton",
+  "pos": {
+   "x": 64.0,
+   "y": 260.0
+  },
+  "region": 3,
+  "obg": "D05",
+  "preisNacht": 139,
+  "koordinaten": {
+   "lat": 51.2783448,
+   "lon": 6.7674725
+  },
+  "adresse": "Terminal Ring 4, 40474, Düsseldorf"
+ },
+ {
+  "id": "OSM-13759405930",
+  "name": "Best Western Hotel Wetzlar",
+  "ort": "Wetzlar",
+  "brand": "Best Western",
+  "pos": {
+   "x": 489.0,
+   "y": 188.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 50.559597,
+   "lon": 8.5003407
+  },
+  "adresse": "Karl-Kellner-Ring 42, 35576, Wetzlar"
+ },
+ {
+  "id": "OSM-139084180",
+  "name": "Radisson Blu",
+  "ort": "Hamburg",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 24.0,
+   "y": 178.0
+  },
+  "region": 0,
+  "obg": "D05",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 53.5615584,
+   "lon": 9.9874168
+  },
+  "adresse": " 2, 20355, Hamburg"
+ },
+ {
+  "id": "OSM-1397056",
+  "name": "Sheraton Frankfurt Airport Hotel",
+  "ort": "Frankfurt am Main",
+  "brand": "Sheraton",
+  "pos": {
+   "x": 330.0,
+   "y": 189.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 115,
+  "koordinaten": {
+   "lat": 50.0521807,
+   "lon": 8.573126
+  },
+  "adresse": "Hugo-Eckener-Ring 15, 60549, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-14098375623",
+  "name": "Moxy",
+  "ort": "",
+  "brand": "Moxy",
+  "pos": {
+   "x": 497.0,
+   "y": 44.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 53.5370088,
+   "lon": 9.8455902
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-142380254",
+  "name": "Best Western Plus - iO Hotel",
+  "ort": "Schwalbach am Taunus",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 621.0,
+   "y": 353.0
+  },
+  "region": 1,
+  "obg": "D12",
+  "preisNacht": 80,
+  "koordinaten": {
+   "lat": 50.130342,
+   "lon": 8.5608423
+  },
+  "adresse": "Graf-Zeppelin-Straße 2, 65824, Schwalbach am Taunus"
+ },
+ {
+  "id": "OSM-142460331",
+  "name": "Best Western Prisma",
+  "ort": "Neumünster",
+  "brand": "Best Western",
+  "pos": {
+   "x": 647.0,
+   "y": 255.0
+  },
+  "region": 4,
+  "obg": "D08",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 54.0897234,
+   "lon": 9.9773904
+  },
+  "adresse": "Max-Johannsen-Brücke 1, 24537, Neumünster"
+ },
+ {
+  "id": "OSM-14255323920",
+  "name": "Holiday Inn Cottbus",
+  "ort": "Cottbus",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 145.0,
+   "y": 202.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 51.7621758,
+   "lon": 14.3293808
+  },
+  "adresse": "Berliner Platz , Cottbus"
+ },
+ {
+  "id": "OSM-14277218967",
+  "name": "\"The Dean Munich, Autograph Collection\"",
+  "ort": "München",
+  "brand": "Autograph Collection",
+  "pos": {
+   "x": 65.0,
+   "y": 112.0
+  },
+  "region": 3,
+  "obg": "D01",
+  "preisNacht": 101,
+  "koordinaten": {
+   "lat": 48.1398624,
+   "lon": 11.5405756
+  },
+  "adresse": "Landsberger Straße 68, 80339, München"
+ },
+ {
+  "id": "OSM-14393678882",
+  "name": "Holiday Inn",
+  "ort": "",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 685.0,
+   "y": 54.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 49.4775466,
+   "lon": 8.4689188
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-147061418",
+  "name": "Leoso Hotel Leverkusen",
+  "ort": "Leverkusen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 643.0,
+   "y": 401.0
+  },
+  "region": 4,
+  "obg": "D12",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 51.0357934,
+   "lon": 6.9884753
+  },
+  "adresse": "Am Büchelter Hof 11, 51373, Leverkusen"
+ },
+ {
+  "id": "OSM-150814649",
+  "name": "Radisson Blu Hotel",
+  "ort": "Merseburg",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 235.0,
+   "y": 105.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 132,
+  "koordinaten": {
+   "lat": 51.3604191,
+   "lon": 11.9987985
+  },
+  "adresse": "Oberaltenburg 4, 06217, Merseburg"
+ },
+ {
+  "id": "OSM-150857524",
+  "name": "Best Western Hotel Halle-Merseburg",
+  "ort": "Merseburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 404.0,
+   "y": 92.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 89,
+  "koordinaten": {
+   "lat": 51.3620835,
+   "lon": 11.9924816
+  },
+  "adresse": "Christianenstraße 25, 06217, Merseburg"
+ },
+ {
+  "id": "OSM-150872991",
+  "name": "Holiday Inn Düsseldorf - Neuss",
+  "ort": "Neuss",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 290.0,
+   "y": 410.0
+  },
+  "region": 4,
+  "obg": "D10",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 51.1928527,
+   "lon": 6.7127173
+  },
+  "adresse": "Anton-Kux-Straße 1, 41460, Neuss"
+ },
+ {
+  "id": "OSM-1531048735",
+  "name": "Best Western Hotel Willingen",
+  "ort": "Willingen (upland)",
+  "brand": "Best Western",
+  "pos": {
+   "x": 262.0,
+   "y": 348.0
+  },
+  "region": 1,
+  "obg": "D10",
+  "preisNacht": 80,
+  "koordinaten": {
+   "lat": 51.2948243,
+   "lon": 8.6060179
+  },
+  "adresse": "Briloner Straße 56, 34508, Willingen (Upland)"
+ },
+ {
+  "id": "OSM-1539285471",
+  "name": "Carlton",
+  "ort": "Nürnberg",
+  "brand": "Sheraton",
+  "pos": {
+   "x": 32.0,
+   "y": 34.0
+  },
+  "region": 0,
+  "obg": "D01",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 49.4456086,
+   "lon": 11.0780561
+  },
+  "adresse": "Eilgutstraße 15, 90443, Nürnberg"
+ },
+ {
+  "id": "OSM-1539301981",
+  "name": "Best Western Hotel Nürnberg",
+  "ort": "Nürnberg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 205.0,
+   "y": 25.0
+  },
+  "region": 0,
+  "obg": "D02",
+  "preisNacht": 96,
+  "koordinaten": {
+   "lat": 49.4437447,
+   "lon": 11.0863799
+  },
+  "adresse": "Allersberger Straße 34, 90461, Nürnberg"
+ },
+ {
+  "id": "OSM-1539339113",
+  "name": "Le Méridien Grand Hotel Nürnberg",
+  "ort": "Nürnberg",
+  "brand": "Le Méridien",
+  "pos": {
+   "x": 398.0,
+   "y": 40.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 90,
+  "koordinaten": {
+   "lat": 49.4478202,
+   "lon": 11.0827735
+  },
+  "adresse": "Bahnhofstraße 1-3, 90402, Nürnberg"
+ },
+ {
+  "id": "OSM-154681038",
+  "name": "Parkhotel Krone",
+  "ort": "Bensheim",
+  "brand": "Best Western",
+  "pos": {
+   "x": 388.0,
+   "y": 34.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 49.7001335,
+   "lon": 8.6213581
+  },
+  "adresse": "Darmstädter Straße 168, 64625, Bensheim"
+ },
+ {
+  "id": "OSM-155440525",
+  "name": "B&B Hotel",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 136.0,
+   "y": 194.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 100,
+  "koordinaten": {
+   "lat": 50.8211024,
+   "lon": 6.2691401
+  },
+  "adresse": "Dürener Straße 7"
+ },
+ {
+  "id": "OSM-156211339",
+  "name": "Best Western Rehlegg",
+  "ort": "Ramsau B. Berchtesgaden",
+  "brand": "Best Western",
+  "pos": {
+   "x": 25.0,
+   "y": 29.0
+  },
+  "region": 0,
+  "obg": "D01",
+  "preisNacht": 80,
+  "koordinaten": {
+   "lat": 47.6088327,
+   "lon": 12.8992406
+  },
+  "adresse": "Holzengasse 16, 83486, Ramsau b. Berchtesgaden"
+ },
+ {
+  "id": "OSM-1564778527",
+  "name": "Hilton Garden Inn Frankfurt Airport",
+  "ort": "Frankfurt am Main",
+  "brand": "Hilton Garden Inn",
+  "pos": {
+   "x": 512.0,
+   "y": 206.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 139,
+  "koordinaten": {
+   "lat": 50.0534146,
+   "lon": 8.5715163
+  },
+  "adresse": "The Squaire 20, 60549, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-1568581001",
+  "name": "Hampton by Hilton Dresden City Centre",
+  "ort": "Dresden",
+  "brand": "Hampton",
+  "pos": {
+   "x": 240.0,
+   "y": 254.0
+  },
+  "region": 3,
+  "obg": "D06",
+  "preisNacht": 128,
+  "koordinaten": {
+   "lat": 51.0484143,
+   "lon": 13.7425808
+  },
+  "adresse": "Ringstraße 4, 01067, Dresden"
+ },
+ {
+  "id": "OSM-1576456653",
+  "name": "Best Western Hotel Leipzig City Center",
+  "ort": "Leipzig",
+  "brand": "Best Western",
+  "pos": {
+   "x": 65.0,
+   "y": 259.0
+  },
+  "region": 3,
+  "obg": "D05",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 51.3456358,
+   "lon": 12.3784377
+  },
+  "adresse": "Kurt-Schumacher-Straße 3, 04105, Leipzig"
+ },
+ {
+  "id": "OSM-1583708411",
+  "name": "Radisson Düsseldorf City Center",
+  "ort": "",
+  "brand": "Radisson",
+  "pos": {
+   "x": 313.0,
+   "y": 189.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 96,
+  "koordinaten": {
+   "lat": 51.2278709,
+   "lon": 6.7909987
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-158905807",
+  "name": "Lippischer Hof",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 503.0,
+   "y": 201.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 100,
+  "koordinaten": {
+   "lat": 51.6764753,
+   "lon": 8.3426862
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-159049071",
+  "name": "FOUR Points by Sheraton Munich Messe",
+  "ort": "Aschheim",
+  "brand": "Four Points by Sheraton",
+  "pos": {
+   "x": 313.0,
+   "y": 191.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 48.1514388,
+   "lon": 11.6825229
+  },
+  "adresse": "Humboldtstraße 12, 85609, Aschheim"
+ },
+ {
+  "id": "OSM-1591718203",
+  "name": "Hotel am Schloßberg",
+  "ort": "Nürtingen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 92.0,
+   "y": 360.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 48.6281113,
+   "lon": 9.3383352
+  },
+  "adresse": "Europastraße 13, 72622, Nürtingen"
+ },
+ {
+  "id": "OSM-16095527",
+  "name": "Sheraton Berlin Grand Hotel Esplanade",
+  "ort": "Berlin",
+  "brand": "Sheraton",
+  "pos": {
+   "x": 96.0,
+   "y": 199.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 134,
+  "koordinaten": {
+   "lat": 52.5055845,
+   "lon": 13.3548516
+  },
+  "adresse": "Lützowufer 15, 10785, Berlin"
+ },
+ {
+  "id": "OSM-162866728",
+  "name": "Sure Hotel by Best Western Hilden-Düsseldorf",
+  "ort": "Hilden",
+  "brand": "Sure Hotel",
+  "pos": {
+   "x": 400.0,
+   "y": 344.0
+  },
+  "region": 0,
+  "obg": "D11",
+  "preisNacht": 88,
+  "koordinaten": {
+   "lat": 51.1691434,
+   "lon": 6.9306447
+  },
+  "adresse": "Schwanenstraße 27, 40721, Hilden"
+ },
+ {
+  "id": "OSM-16293359",
+  "name": "Courtyard by Marriott Hamburg City",
+  "ort": "Hamburg",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 212.0,
+   "y": 196.0
+  },
+  "region": 0,
+  "obg": "D06",
+  "preisNacht": 150,
+  "koordinaten": {
+   "lat": 53.5531512,
+   "lon": 10.018263
+  },
+  "adresse": "Adenauerallee 52, 20097, Hamburg"
+ },
+ {
+  "id": "OSM-1645040523",
+  "name": "Courtyard Marriott",
+  "ort": "München",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 235.0,
+   "y": 99.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 48.13727,
+   "lon": 11.559582
+  },
+  "adresse": "Schwanthalerstraße 37, 80336, München"
+ },
+ {
+  "id": "OSM-165491032",
+  "name": "Sheraton",
+  "ort": "Essen",
+  "brand": "Sheraton",
+  "pos": {
+   "x": 293.0,
+   "y": 263.0
+  },
+  "region": 4,
+  "obg": "D06",
+  "preisNacht": 144,
+  "koordinaten": {
+   "lat": 51.4450941,
+   "lon": 7.0101473
+  },
+  "adresse": "Huyssenallee 55, 45128, Essen"
+ },
+ {
+  "id": "OSM-1654971067",
+  "name": "Le Méridien",
+  "ort": "München",
+  "brand": "Le Méridien",
+  "pos": {
+   "x": 426.0,
+   "y": 112.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 104,
+  "koordinaten": {
+   "lat": 48.1390138,
+   "lon": 11.5580028
+  },
+  "adresse": "Bayerstraße 41, 80335, München"
+ },
+ {
+  "id": "OSM-16785054",
+  "name": "Hotel Alpenhof",
+  "ort": "Oberstdorf",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 244.0,
+   "y": 95.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 96,
+  "koordinaten": {
+   "lat": 47.4066153,
+   "lon": 10.2691906
+  },
+  "adresse": "Fellhornstraße 36, 87561, Oberstdorf"
+ },
+ {
+  "id": "OSM-1678952613",
+  "name": "Courtyard Düsseldorf Hafen",
+  "ort": "Düsseldorf",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 225.0,
+   "y": 241.0
+  },
+  "region": 3,
+  "obg": "D06",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 51.2152249,
+   "lon": 6.7506995
+  },
+  "adresse": "Speditionstraße 11, 40221, Düsseldorf"
+ },
+ {
+  "id": "OSM-170928611",
+  "name": "Russischer Hof",
+  "ort": "Weimar",
+  "brand": "Best Western",
+  "pos": {
+   "x": 288.0,
+   "y": 258.0
+  },
+  "region": 4,
+  "obg": "D06",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 50.9812646,
+   "lon": 11.3245853
+  },
+  "adresse": "Goetheplatz 2, 99423, Weimar"
+ },
+ {
+  "id": "OSM-1738271360",
+  "name": "Garner Hotel Berlin - Gendarmenmarkt by IHG",
+  "ort": "Berlin",
+  "brand": "IHG",
+  "pos": {
+   "x": 277.0,
+   "y": 215.0
+  },
+  "region": 1,
+  "obg": "D06",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 52.5106118,
+   "lon": 13.3915889
+  },
+  "adresse": "Charlottenstraße 66, 10117, Berlin"
+ },
+ {
+  "id": "OSM-1791341068",
+  "name": "Radisson Blu Senator Hotel",
+  "ort": "",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 687.0,
+   "y": 203.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 53.8678291,
+   "lon": 10.6786013
+  },
+  "adresse": "Willy-Brandt-Allee 6"
+ },
+ {
+  "id": "OSM-186965426",
+  "name": "Holiday Inn Express",
+  "ort": "Augsburg",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 628.0,
+   "y": 208.0
+  },
+  "region": 1,
+  "obg": "D08",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 48.3652277,
+   "lon": 10.9110879
+  },
+  "adresse": "Nagahama-Allee 77, 86153, Augsburg"
+ },
+ {
+  "id": "OSM-1879635865",
+  "name": "Four Points Flex by Sheraton",
+  "ort": "Koblenz",
+  "brand": "Four Points Flex by Sheraton",
+  "pos": {
+   "x": 571.0,
+   "y": 333.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 141,
+  "koordinaten": {
+   "lat": 50.3494584,
+   "lon": 7.5902436
+  },
+  "adresse": "Neversstraße 15, 56068, Koblenz"
+ },
+ {
+  "id": "OSM-187998577",
+  "name": "Hotel Lamm",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 128.0,
+   "y": 336.0
+  },
+  "region": 2,
+  "obg": "D09",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 47.764449,
+   "lon": 8.8419218
+  },
+  "adresse": "Alemannenstraße "
+ },
+ {
+  "id": "OSM-188308998",
+  "name": "Auenhof Studios",
+  "ort": "",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 319.0,
+   "y": 347.0
+  },
+  "region": 2,
+  "obg": "D10",
+  "preisNacht": 86,
+  "koordinaten": {
+   "lat": 47.4059884,
+   "lon": 10.2702781
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-1891357397",
+  "name": "Das Donners",
+  "ort": "Cuxhaven",
+  "brand": "Best Western",
+  "pos": {
+   "x": 451.0,
+   "y": 207.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 53.8699944,
+   "lon": 8.7048859
+  },
+  "adresse": "Am Seedeich 2, 27472, Cuxhaven"
+ },
+ {
+  "id": "OSM-1950759466",
+  "name": "Best Western Hotel Hohenzollern",
+  "ort": "Osnabrück",
+  "brand": "Best Western",
+  "pos": {
+   "x": 400.0,
+   "y": 340.0
+  },
+  "region": 0,
+  "obg": "D11",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 52.2725717,
+   "lon": 8.0584982
+  },
+  "adresse": "Theodor-Heuss-Platz 5, 49074, Osnabrück"
+ },
+ {
+  "id": "OSM-197700048",
+  "name": "Best Western Hanse Kogge",
+  "ort": "Koserow",
+  "brand": "Best Western",
+  "pos": {
+   "x": 273.0,
+   "y": 63.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 54.0541673,
+   "lon": 13.9974271
+  },
+  "adresse": "Hauptstraße 58, 17459, Koserow"
+ },
+ {
+  "id": "OSM-1977576505",
+  "name": "Park Inn",
+  "ort": "",
+  "brand": "Park Inn",
+  "pos": {
+   "x": 512.0,
+   "y": 333.0
+  },
+  "region": 2,
+  "obg": "D11",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 53.8673815,
+   "lon": 10.6767406
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-201619214",
+  "name": "Hampton by Hilton Frankfurt City Centre East",
+  "ort": "Frankfurt am Main",
+  "brand": "Hampton",
+  "pos": {
+   "x": 676.0,
+   "y": 196.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 119,
+  "koordinaten": {
+   "lat": 50.1122176,
+   "lon": 8.7070308
+  },
+  "adresse": "Grusonstraße 4, 60314, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-20219297",
+  "name": "Hampton by Hilton Stuttgart Airport",
+  "ort": "Filderstadt",
+  "brand": "Hampton",
+  "pos": {
+   "x": 136.0,
+   "y": 54.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 48.6806198,
+   "lon": 9.2050692
+  },
+  "adresse": "Rita-Maiburg-Straße 10, 70794, Filderstadt"
+ },
+ {
+  "id": "OSM-203630890",
+  "name": "Garner Hotel Erlangen Süd by IHG",
+  "ort": "Erlangen",
+  "brand": "IHG",
+  "pos": {
+   "x": 498.0,
+   "y": 46.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 102,
+  "koordinaten": {
+   "lat": 49.5437477,
+   "lon": 11.0288074
+  },
+  "adresse": "Wetterkreuz 7, 91058, Erlangen"
+ },
+ {
+  "id": "OSM-2038272163",
+  "name": "Best Western Plus Hotel",
+  "ort": "",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 675.0,
+   "y": 339.0
+  },
+  "region": 2,
+  "obg": "D12",
+  "preisNacht": 84,
+  "koordinaten": {
+   "lat": 48.8082463,
+   "lon": 9.2710608
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-206879656",
+  "name": "Hotel Schlossmühle",
+  "ort": "Quedlinburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 417.0,
+   "y": 405.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 86,
+  "koordinaten": {
+   "lat": 51.7853439,
+   "lon": 11.1358175
+  },
+  "adresse": "Kaiser-Otto-Straße 29, 06484, Quedlinburg"
+ },
+ {
+  "id": "OSM-210621726",
+  "name": "Best Western Premier Hotel LanzCarré",
+  "ort": "Mannheim",
+  "brand": "Best Western Premier",
+  "pos": {
+   "x": 46.0,
+   "y": 325.0
+  },
+  "region": 0,
+  "obg": "D09",
+  "preisNacht": 107,
+  "koordinaten": {
+   "lat": 49.4738351,
+   "lon": 8.4724895
+  },
+  "adresse": "Heinz-Haber-Straße 2, 68163, Mannheim"
+ },
+ {
+  "id": "OSM-210720879",
+  "name": "Best Western Delta Park Hotel",
+  "ort": "Mannheim",
+  "brand": "Best Western",
+  "pos": {
+   "x": 216.0,
+   "y": 340.0
+  },
+  "region": 0,
+  "obg": "D10",
+  "preisNacht": 111,
+  "koordinaten": {
+   "lat": 49.479558,
+   "lon": 8.4754292
+  },
+  "adresse": "Keplerstraße 24, 68165, Mannheim"
+ },
+ {
+  "id": "OSM-210973022",
+  "name": "Hotel Wolfsburg Centrum by Melia",
+  "ort": "Wolfsburg",
+  "brand": "Melia",
+  "pos": {
+   "x": 240.0,
+   "y": 110.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 52.4282625,
+   "lon": 10.7871195
+  },
+  "adresse": "Willy-Brandt-Platz 2, 38440, Wolfsburg"
+ },
+ {
+  "id": "OSM-211119623",
+  "name": "Arosa",
+  "ort": "Paderborn",
+  "brand": "Best Western",
+  "pos": {
+   "x": 102.0,
+   "y": 102.0
+  },
+  "region": 4,
+  "obg": "D01",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 51.718362,
+   "lon": 8.7478737
+  },
+  "adresse": "Westernmauer 38, 33098, Paderborn"
+ },
+ {
+  "id": "OSM-2141333814",
+  "name": "Tulip Inn Hotel Ambient",
+  "ort": "Langenhagen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 330.0,
+   "y": 54.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 88,
+  "koordinaten": {
+   "lat": 52.4396004,
+   "lon": 9.7347722
+  },
+  "adresse": "Walsroder Straße 70, 30853, Langenhagen"
+ },
+ {
+  "id": "OSM-2175543697",
+  "name": "Holiday Inn München - Westpark",
+  "ort": "München",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 592.0,
+   "y": 96.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 48.1165922,
+   "lon": 11.5312832
+  },
+  "adresse": "Albert-Roßhaupter-Straße 45, 81369, München"
+ },
+ {
+  "id": "OSM-218847282",
+  "name": "Park Hotel Hagenberg",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 128.0,
+   "y": 36.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 90,
+  "koordinaten": {
+   "lat": 48.370651,
+   "lon": 14.5162183
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-2209133593",
+  "name": "Best Western Premier Park Hotel & Spa",
+  "ort": "Bad Lippspringe",
+  "brand": "Best Western Premier",
+  "pos": {
+   "x": 314.0,
+   "y": 340.0
+  },
+  "region": 2,
+  "obg": "D10",
+  "preisNacht": 89,
+  "koordinaten": {
+   "lat": 51.785633,
+   "lon": 8.8124805
+  },
+  "adresse": "Peter-Hartmann-Allee 4, 33175, Bad Lippspringe"
+ },
+ {
+  "id": "OSM-22105599",
+  "name": "Radisson Blu Park Hotel & Conference Centre",
+  "ort": "Radebeul",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 572.0,
+   "y": 344.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 123,
+  "koordinaten": {
+   "lat": 51.1056078,
+   "lon": 13.6738399
+  },
+  "adresse": "Nizzastraße 55, 01445, Radebeul"
+ },
+ {
+  "id": "OSM-2213457114",
+  "name": "Park Plaza Berlin",
+  "ort": "Berlin",
+  "brand": "Park Plaza",
+  "pos": {
+   "x": 460.0,
+   "y": 193.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 52.499677,
+   "lon": 13.3226356
+  },
+  "adresse": "Lietzenburger Straße 85, 10719, Berlin"
+ },
+ {
+  "id": "OSM-22381890",
+  "name": "Holiday Inn Express",
+  "ort": "Troisdorf",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 79.0,
+   "y": 359.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 50.8190331,
+   "lon": 7.1124402
+  },
+  "adresse": "Echternacher Straße 4, 53842, Troisdorf"
+ },
+ {
+  "id": "OSM-228390016",
+  "name": "Best Western Soibelmanns Lutherstadt Wittenberg",
+  "ort": "Wittenberg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 574.0,
+   "y": 340.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 51.8643993,
+   "lon": 12.6516344
+  },
+  "adresse": "Collegienstraße 56-57, 06886, Wittenberg"
+ },
+ {
+  "id": "OSM-228494724",
+  "name": "Radisson Blu",
+  "ort": "Leipzig",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 248.0,
+   "y": 241.0
+  },
+  "region": 3,
+  "obg": "D06",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 51.3379539,
+   "lon": 12.3822393
+  },
+  "adresse": "Augustusplatz 5-6, 04109, Leipzig"
+ },
+ {
+  "id": "OSM-22889143",
+  "name": "Radisson Blu Hotel Hannover",
+  "ort": "Hannover",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 447.0,
+   "y": 65.0
+  },
+  "region": 1,
+  "obg": "D03",
+  "preisNacht": 130,
+  "koordinaten": {
+   "lat": 52.3221605,
+   "lon": 9.8143882
+  },
+  "adresse": "Expo Plaza 5, 30539, Hannover"
+ },
+ {
+  "id": "OSM-22903420",
+  "name": "Holiday Inn Express Dresden Zentrum",
+  "ort": "Dresden",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 419.0,
+   "y": 240.0
+  },
+  "region": 3,
+  "obg": "D07",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 51.0448633,
+   "lon": 13.735075
+  },
+  "adresse": "Prager Straße 13, 01069, Dresden"
+ },
+ {
+  "id": "OSM-2324049420",
+  "name": "Best Western Premier Hotel Villa Stokkum",
+  "ort": "Hanau",
+  "brand": "Best Western Premier",
+  "pos": {
+   "x": 46.0,
+   "y": 92.0
+  },
+  "region": 3,
+  "obg": "D01",
+  "preisNacht": 81,
+  "koordinaten": {
+   "lat": 50.1047575,
+   "lon": 8.9158365
+  },
+  "adresse": "Steinheimer Vorstadt 70, 63456, Hanau"
+ },
+ {
+  "id": "OSM-233945636",
+  "name": "Prize by Radisson Hamburg City",
+  "ort": "Hamburg",
+  "brand": "Prize by Radisson",
+  "pos": {
+   "x": 402.0,
+   "y": 196.0
+  },
+  "region": 0,
+  "obg": "D07",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 53.5457742,
+   "lon": 10.0136822
+  },
+  "adresse": "Recha-Lübke-Damm 28, 20097, Hamburg"
+ },
+ {
+  "id": "OSM-23603149",
+  "name": "Holiday Inn",
+  "ort": "Stuttgart",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 448.0,
+   "y": 43.0
+  },
+  "region": 1,
+  "obg": "D03",
+  "preisNacht": 117,
+  "koordinaten": {
+   "lat": 48.8211577,
+   "lon": 9.0939568
+  },
+  "adresse": "Mittlerer Pfad 25-27, 70499, Stuttgart"
+ },
+ {
+  "id": "OSM-23723125",
+  "name": "Park Inn by Radisson Berlin-Alexanderplatz",
+  "ort": "Berlin",
+  "brand": "Park Inn",
+  "pos": {
+   "x": 617.0,
+   "y": 207.0
+  },
+  "region": 1,
+  "obg": "D08",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 52.5228447,
+   "lon": 13.4127883
+  },
+  "adresse": " 7, 10178, Berlin"
+ },
+ {
+  "id": "OSM-239032311",
+  "name": "Best Western Hotel Heide",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 321.0,
+   "y": 49.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 53.1559357,
+   "lon": 8.2040262
+  },
+  "adresse": "Melkbrink 47-52"
+ },
+ {
+  "id": "OSM-24092033",
+  "name": "Best Western Hotel Mainz",
+  "ort": "Mainz",
+  "brand": "Best Western",
+  "pos": {
+   "x": 494.0,
+   "y": 202.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 50.0054636,
+   "lon": 8.2484096
+  },
+  "adresse": "Wallstraße 56, 55122, Mainz"
+ },
+ {
+  "id": "OSM-24164406",
+  "name": "Hilton Mainz",
+  "ort": "Mainz",
+  "brand": "Hilton",
+  "pos": {
+   "x": 671.0,
+   "y": 199.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 137,
+  "koordinaten": {
+   "lat": 50.0029811,
+   "lon": 8.2755946
+  },
+  "adresse": "Rheinstraße 68, 55116, Mainz"
+ },
+ {
+  "id": "OSM-241878640",
+  "name": "\"Radisson Blu Hotel, Bonn\"",
+  "ort": "Bonn",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 655.0,
+   "y": 115.0
+  },
+  "region": 4,
+  "obg": "D04",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 50.7193625,
+   "lon": 7.1223397
+  },
+  "adresse": "Platz der Vereinten Nationen 4, 53113, Bonn"
+ },
+ {
+  "id": "OSM-24695996",
+  "name": "Courtyard by Marriott",
+  "ort": "Dortmund",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 40.0,
+   "y": 29.0
+  },
+  "region": 0,
+  "obg": "D01",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 51.495436,
+   "lon": 7.4252727
+  },
+  "adresse": "Emil-Figge-Straße 41, 44227, Dortmund"
+ },
+ {
+  "id": "OSM-247818308",
+  "name": "Holiday Inn Express",
+  "ort": "Singen (hohentwiel)",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 102.0,
+   "y": 402.0
+  },
+  "region": 4,
+  "obg": "D09",
+  "preisNacht": 91,
+  "koordinaten": {
+   "lat": 47.7616313,
+   "lon": 8.8330972
+  },
+  "adresse": "Am Schloßgarten 5, 78224, Singen (Hohentwiel)"
+ },
+ {
+  "id": "OSM-2515282187",
+  "name": "Parkhotel Erding",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 500.0,
+   "y": 46.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 85,
+  "koordinaten": {
+   "lat": 48.3046624,
+   "lon": 11.9124949
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-2522522975",
+  "name": "ibis Styles Rosenheim (ehem. TRYP)",
+  "ort": "Rosenheim",
+  "brand": "TRYP",
+  "pos": {
+   "x": 642.0,
+   "y": 248.0
+  },
+  "region": 4,
+  "obg": "D08",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 47.8533836,
+   "lon": 12.1272738
+  },
+  "adresse": "Brixstraße 3, 83022, Rosenheim"
+ },
+ {
+  "id": "OSM-253085552",
+  "name": "TRYP Hotel",
+  "ort": "Kassel",
+  "brand": "TRYP",
+  "pos": {
+   "x": 456.0,
+   "y": 216.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 51.3189161,
+   "lon": 9.4928023
+  },
+  "adresse": "Erzbergerstraße 1-5, 34117, Kassel"
+ },
+ {
+  "id": "OSM-2532898399",
+  "name": "Best Western Hotel Kantstraße Berlin",
+  "ort": "Berlin",
+  "brand": "Best Western",
+  "pos": {
+   "x": 86.0,
+   "y": 352.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 52.5065785,
+   "lon": 13.3059069
+  },
+  "adresse": "Kantstraße 111, 10627, Berlin"
+ },
+ {
+  "id": "OSM-258137083",
+  "name": "Best Western Plus Theodor Storm Hotel",
+  "ort": "Husum",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 692.0,
+   "y": 337.0
+  },
+  "region": 2,
+  "obg": "D12",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 54.4791107,
+   "lon": 9.046731
+  },
+  "adresse": "Neustadt 60-68, 25813, Husum"
+ },
+ {
+  "id": "OSM-25939984",
+  "name": "Crowne Plaza Hotel Düsseldorf - Neuss",
+  "ort": "Neuss",
+  "brand": "Crowne Plaza",
+  "pos": {
+   "x": 483.0,
+   "y": 406.0
+  },
+  "region": 4,
+  "obg": "D11",
+  "preisNacht": 128,
+  "koordinaten": {
+   "lat": 51.2010452,
+   "lon": 6.7234723
+  },
+  "adresse": "Rheinallee 1, 41460, Neuss"
+ },
+ {
+  "id": "OSM-259587651",
+  "name": "Conrad Hamburg",
+  "ort": "Hamburg",
+  "brand": "Conrad Hotels & Resorts",
+  "pos": {
+   "x": 573.0,
+   "y": 189.0
+  },
+  "region": 0,
+  "obg": "D08",
+  "preisNacht": 88,
+  "koordinaten": {
+   "lat": 53.5508264,
+   "lon": 10.0031752
+  },
+  "adresse": "Bugenhagenstraße 8, 20095, Hamburg"
+ },
+ {
+  "id": "OSM-259760534",
+  "name": "Hilton Munich City",
+  "ort": "München",
+  "brand": "Hilton",
+  "pos": {
+   "x": 51.0,
+   "y": 251.0
+  },
+  "region": 3,
+  "obg": "D05",
+  "preisNacht": 130,
+  "koordinaten": {
+   "lat": 48.1298108,
+   "lon": 11.5927247
+  },
+  "adresse": "Rosenheimer Straße 15, 81667, München"
+ },
+ {
+  "id": "OSM-262394173",
+  "name": "Holiday Inn Berlin Airport – Conference Centre",
+  "ort": "Schönefeld",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 421.0,
+   "y": 111.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 52.3889786,
+   "lon": 13.4985679
+  },
+  "adresse": "Hans-Grade-Allee 5, 12529, Schönefeld"
+ },
+ {
+  "id": "OSM-2639009",
+  "name": "Best Western (Parkhaushotel)",
+  "ort": "Darmstadt",
+  "brand": "Best Western",
+  "pos": {
+   "x": 600.0,
+   "y": 239.0
+  },
+  "region": 3,
+  "obg": "D08",
+  "preisNacht": 87,
+  "koordinaten": {
+   "lat": 49.8714247,
+   "lon": 8.6484125
+  },
+  "adresse": "Grafenstraße 31, 64283, Darmstadt"
+ },
+ {
+  "id": "OSM-26412513",
+  "name": "DoubleTree by Hilton Berlin Ku'damm",
+  "ort": "Berlin",
+  "brand": "DoubleTree",
+  "pos": {
+   "x": 276.0,
+   "y": 349.0
+  },
+  "region": 1,
+  "obg": "D10",
+  "preisNacht": 115,
+  "koordinaten": {
+   "lat": 52.502686,
+   "lon": 13.3353667
+  },
+  "adresse": "Los-Angeles-Platz 1, 10789, Berlin"
+ },
+ {
+  "id": "OSM-264143436",
+  "name": "Hilton Frankfurt City Centre",
+  "ort": "Frankfurt am Main",
+  "brand": "Hilton",
+  "pos": {
+   "x": 146.0,
+   "y": 354.0
+  },
+  "region": 2,
+  "obg": "D09",
+  "preisNacht": 142,
+  "koordinaten": {
+   "lat": 50.1168952,
+   "lon": 8.6772368
+  },
+  "adresse": "Hochstraße 4, 60313, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-264157769",
+  "name": "Best Western Parkhotel",
+  "ort": "Velbert",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 599.0,
+   "y": 409.0
+  },
+  "region": 3,
+  "obg": "D12",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 51.3385932,
+   "lon": 7.0355084
+  },
+  "adresse": "Günther-Weisenborn-Straße 7, 42549, Velbert"
+ },
+ {
+  "id": "OSM-26647331",
+  "name": "The Ritz-Carlton",
+  "ort": "Wolfsburg",
+  "brand": "The Ritz-Carlton",
+  "pos": {
+   "x": 425.0,
+   "y": 96.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 52.4331344,
+   "lon": 10.7901904
+  },
+  "adresse": "Parkstraße 1, 38440, Wolfsburg"
+ },
+ {
+  "id": "OSM-26706314",
+  "name": "Crowne Plaza Berlin City Centre",
+  "ort": "Berlin",
+  "brand": "Crowne Plaza",
+  "pos": {
+   "x": 443.0,
+   "y": 361.0
+  },
+  "region": 1,
+  "obg": "D11",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 52.5039062,
+   "lon": 13.3407246
+  },
+  "adresse": "Nürnberger Straße 65, 10787, Berlin"
+ },
+ {
+  "id": "OSM-26706521",
+  "name": "Radisson RED",
+  "ort": "",
+  "brand": "Radisson RED",
+  "pos": {
+   "x": 675.0,
+   "y": 53.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 123,
+  "koordinaten": {
+   "lat": 52.5014225,
+   "lon": 13.3313921
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-268028812",
+  "name": "Renaissance Düsseldorf Hotel",
+  "ort": "Düsseldorf",
+  "brand": "Renaissance",
+  "pos": {
+   "x": 405.0,
+   "y": 243.0
+  },
+  "region": 3,
+  "obg": "D07",
+  "preisNacht": 94,
+  "koordinaten": {
+   "lat": 51.2523003,
+   "lon": 6.8004725
+  },
+  "adresse": "Nördlicher Zubringer 6, 40470, Düsseldorf"
+ },
+ {
+  "id": "OSM-268685745",
+  "name": "TRYP Bremen Airport",
+  "ort": "Bremen",
+  "brand": "TRYP",
+  "pos": {
+   "x": 234.0,
+   "y": 254.0
+  },
+  "region": 3,
+  "obg": "D06",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 53.0628391,
+   "lon": 8.7875059
+  },
+  "adresse": "Neuenlander Straße 55, 28199, Bremen"
+ },
+ {
+  "id": "OSM-269152158",
+  "name": "Hilton Dusseldorf",
+  "ort": "Düsseldorf",
+  "brand": "Hilton",
+  "pos": {
+   "x": 602.0,
+   "y": 262.0
+  },
+  "region": 3,
+  "obg": "D08",
+  "preisNacht": 139,
+  "koordinaten": {
+   "lat": 51.2508866,
+   "lon": 6.7696708
+  },
+  "adresse": "Georg-Glock-Straße 20, 40474, Düsseldorf"
+ },
+ {
+  "id": "OSM-270361478",
+  "name": "Best Western Soibelmanns (ehem. Stadtpalais Wittenberg)",
+  "ort": "Wittenberg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 28.0,
+   "y": 32.0
+  },
+  "region": 0,
+  "obg": "D01",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 51.8646197,
+   "lon": 12.6518418
+  },
+  "adresse": "Collegienstraße 56/57, 06886, Wittenberg"
+ },
+ {
+  "id": "OSM-27122164",
+  "name": "Best Western Plus Hotel Fellbach-Stuttgart",
+  "ort": "Fellbach",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 607.0,
+   "y": 398.0
+  },
+  "region": 3,
+  "obg": "D12",
+  "preisNacht": 85,
+  "koordinaten": {
+   "lat": 48.8082638,
+   "lon": 9.2710975
+  },
+  "adresse": "Tainer Straße 9, 70734, Fellbach"
+ },
+ {
+  "id": "OSM-271392867",
+  "name": "Best Western Macrander Hotel",
+  "ort": "Offenbach am Main",
+  "brand": "Best Western",
+  "pos": {
+   "x": 42.0,
+   "y": 198.0
+  },
+  "region": 0,
+  "obg": "D05",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 50.1067546,
+   "lon": 8.7412614
+  },
+  "adresse": "Strahlenbergerstraße 12, 63067, Offenbach am Main"
+ },
+ {
+  "id": "OSM-271856058",
+  "name": "Best Western",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 151.0,
+   "y": 186.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 52.0824314,
+   "lon": 8.7479502
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-274097341",
+  "name": "Best Western Plus Residenzhotel Lüneburg",
+  "ort": "Lüneburg",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 59.0,
+   "y": 257.0
+  },
+  "region": 3,
+  "obg": "D05",
+  "preisNacht": 86,
+  "koordinaten": {
+   "lat": 53.232175,
+   "lon": 10.4029947
+  },
+  "adresse": "Munstermannskamp 10, 21335, Lüneburg"
+ },
+ {
+  "id": "OSM-2756576059",
+  "name": "TRYP Hotel Lübeck",
+  "ort": "",
+  "brand": "TRYP",
+  "pos": {
+   "x": 325.0,
+   "y": 201.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 116,
+  "koordinaten": {
+   "lat": 53.8510837,
+   "lon": 10.6602066
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-276118372",
+  "name": "Sure Hotel by Best Western Ambassador Düsseldorf",
+  "ort": "Düsseldorf",
+  "brand": "Sure Hotel",
+  "pos": {
+   "x": 67.0,
+   "y": 390.0
+  },
+  "region": 3,
+  "obg": "D09",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 51.2189453,
+   "lon": 6.7900525
+  },
+  "adresse": "Harkortstraße 9, 40210, Düsseldorf"
+ },
+ {
+  "id": "OSM-27639728",
+  "name": "Best Western Premier Parkhotel Kronsberg",
+  "ort": "",
+  "brand": "Best Western Premier",
+  "pos": {
+   "x": 504.0,
+   "y": 187.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 52.3237065,
+   "lon": 9.8150894
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-278577998",
+  "name": "Best Western Macrander Hotel",
+  "ort": "Dresden",
+  "brand": "Best Western",
+  "pos": {
+   "x": 601.0,
+   "y": 259.0
+  },
+  "region": 3,
+  "obg": "D08",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 51.0773812,
+   "lon": 13.7507914
+  },
+  "adresse": "Buchenstraße 10, 01097, Dresden"
+ },
+ {
+  "id": "OSM-283652690",
+  "name": "Best Western Am Papenberg",
+  "ort": "Göttingen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 295.0,
+   "y": 413.0
+  },
+  "region": 4,
+  "obg": "D10",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 51.553146,
+   "lon": 9.939596
+  },
+  "adresse": "Hermann-Rein-Straße 2, 37075, Göttingen"
+ },
+ {
+  "id": "OSM-28475042",
+  "name": "Le doux Souvenir",
+  "ort": "Potsdam",
+  "brand": "Marriott",
+  "pos": {
+   "x": 572.0,
+   "y": 196.0
+  },
+  "region": 0,
+  "obg": "D08",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 52.4024784,
+   "lon": 13.0576078
+  },
+  "adresse": "Friedrich-Ebert-Straße 88, 14467, Potsdam"
+ },
+ {
+  "id": "OSM-285575856",
+  "name": "Radisson Blu Fürst Leopold Hotel",
+  "ort": "Dessau-roßlau",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 409.0,
+   "y": 397.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 107,
+  "koordinaten": {
+   "lat": 51.837867,
+   "lon": 12.2375437
+  },
+  "adresse": "Friedensplatz 1, 06844, Dessau-Roßlau"
+ },
+ {
+  "id": "OSM-28737404",
+  "name": "The Westin Grand München",
+  "ort": "München",
+  "brand": "Westin",
+  "pos": {
+   "x": 226.0,
+   "y": 254.0
+  },
+  "region": 3,
+  "obg": "D06",
+  "preisNacht": 113,
+  "koordinaten": {
+   "lat": 48.1520823,
+   "lon": 11.6168303
+  },
+  "adresse": "Arabellastraße 6, 81925, München"
+ },
+ {
+  "id": "OSM-28805669",
+  "name": "Best Western Hotel Erfurt-Apfelstädt",
+  "ort": "Nesse-apfelstädt",
+  "brand": "Best Western",
+  "pos": {
+   "x": 96.0,
+   "y": 201.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 82,
+  "koordinaten": {
+   "lat": 50.8994314,
+   "lon": 10.8816616
+  },
+  "adresse": "Riedweg 1, 99192, Nesse-Apfelstädt"
+ },
+ {
+  "id": "OSM-289152576",
+  "name": "Stadtquartier Haan",
+  "ort": "Haan",
+  "brand": "Best Western",
+  "pos": {
+   "x": 213.0,
+   "y": 39.0
+  },
+  "region": 0,
+  "obg": "D02",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 51.1938281,
+   "lon": 7.0094328
+  },
+  "adresse": "Neuer Markt 23, 42781, Haan"
+ },
+ {
+  "id": "OSM-28919348",
+  "name": "Best Western Hotel Helmstedt",
+  "ort": "Helmstedt",
+  "brand": "Best Western",
+  "pos": {
+   "x": 214.0,
+   "y": 348.0
+  },
+  "region": 0,
+  "obg": "D10",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 52.2332605,
+   "lon": 11.022203
+  },
+  "adresse": "Chardstraße 2, 38350, Helmstedt"
+ },
+ {
+  "id": "OSM-2895295101",
+  "name": "Sheraton Hannover Pelikan Hotel",
+  "ort": "Hannover",
+  "brand": "Sheraton",
+  "pos": {
+   "x": 637.0,
+   "y": 65.0
+  },
+  "region": 1,
+  "obg": "D04",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 52.3988824,
+   "lon": 9.770625
+  },
+  "adresse": "Pelikanplatz 31, 30177, Hannover"
+ },
+ {
+  "id": "OSM-2898936490",
+  "name": "INNSIDE by melia",
+  "ort": "Frankfurt am Main",
+  "brand": "INNSiDE by Meliá",
+  "pos": {
+   "x": 310.0,
+   "y": 334.0
+  },
+  "region": 2,
+  "obg": "D10",
+  "preisNacht": 108,
+  "koordinaten": {
+   "lat": 50.1131566,
+   "lon": 8.6718751
+  },
+  "adresse": "Neue Mainzer Straße 66, 60311, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-29142268",
+  "name": "Marriott",
+  "ort": "Köln",
+  "brand": "Marriott",
+  "pos": {
+   "x": 640.0,
+   "y": 205.0
+  },
+  "region": 1,
+  "obg": "D08",
+  "preisNacht": 101,
+  "koordinaten": {
+   "lat": 50.9451378,
+   "lon": 6.9616529
+  },
+  "adresse": "Johannisstraße 76-80, Köln"
+ },
+ {
+  "id": "OSM-291667056",
+  "name": "Holiday Inn Dresden – Am Zwinger",
+  "ort": "Dresden",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 47.0,
+   "y": 395.0
+  },
+  "region": 3,
+  "obg": "D09",
+  "preisNacht": 122,
+  "koordinaten": {
+   "lat": 51.0559613,
+   "lon": 13.7283576
+  },
+  "adresse": "Ostra-Allee 25, 01067, Dresden"
+ },
+ {
+  "id": "OSM-293712228",
+  "name": "Crowne Plaza",
+  "ort": "Hamburg",
+  "brand": "Crowne Plaza",
+  "pos": {
+   "x": 34.0,
+   "y": 338.0
+  },
+  "region": 0,
+  "obg": "D09",
+  "preisNacht": 118,
+  "koordinaten": {
+   "lat": 53.5628293,
+   "lon": 10.0195237
+  },
+  "adresse": "Graumannsweg 10, 22087, Hamburg"
+ },
+ {
+  "id": "OSM-2954444684",
+  "name": "Holiday Inn Berlin - City East Side",
+  "ort": "Berlin",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 623.0,
+   "y": 349.0
+  },
+  "region": 1,
+  "obg": "D12",
+  "preisNacht": 100,
+  "koordinaten": {
+   "lat": 52.5048494,
+   "lon": 13.444605
+  },
+  "adresse": "Wanda-Kallenbach-Straße 2, 10243, Berlin"
+ },
+ {
+  "id": "OSM-2990080801",
+  "name": "Holiday Inn Express Düsseldorf Nord",
+  "ort": "Düsseldorf",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 244.0,
+   "y": 408.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 113,
+  "koordinaten": {
+   "lat": 51.2512119,
+   "lon": 6.7954224
+  },
+  "adresse": "Mercedesstraße 14, 40470, Düsseldorf"
+ },
+ {
+  "id": "OSM-30215600",
+  "name": "Holiday Inn Berlin City-West",
+  "ort": "Berlin",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 87.0,
+   "y": 65.0
+  },
+  "region": 1,
+  "obg": "D01",
+  "preisNacht": 101,
+  "koordinaten": {
+   "lat": 52.5404791,
+   "lon": 13.2620204
+  },
+  "adresse": "Rohrdamm 80, 13629, Berlin"
+ },
+ {
+  "id": "OSM-303094715",
+  "name": "Garner",
+  "ort": "Friedrichshafen",
+  "brand": "IHG",
+  "pos": {
+   "x": 264.0,
+   "y": 54.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 47.6500192,
+   "lon": 9.4810354
+  },
+  "adresse": "Karlstraße 43, 88045, Friedrichshafen"
+ },
+ {
+  "id": "OSM-30788139",
+  "name": "Hotel Oberhausen Neue Mitte",
+  "ort": "Oberhausen",
+  "brand": "Meliá",
+  "pos": {
+   "x": 491.0,
+   "y": 347.0
+  },
+  "region": 2,
+  "obg": "D11",
+  "preisNacht": 115,
+  "koordinaten": {
+   "lat": 51.4878062,
+   "lon": 6.8749172
+  },
+  "adresse": "Centroallee 280, 46047, Oberhausen"
+ },
+ {
+  "id": "OSM-308155263",
+  "name": "Best Western Blankenburg",
+  "ort": "Coburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 494.0,
+   "y": 42.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 86,
+  "koordinaten": {
+   "lat": 50.2677468,
+   "lon": 10.9721113
+  },
+  "adresse": "Rosenauer Straße 30, 96450, Coburg"
+ },
+ {
+  "id": "OSM-310178191",
+  "name": "Marriott",
+  "ort": "Leipzig",
+  "brand": "Marriott",
+  "pos": {
+   "x": 426.0,
+   "y": 239.0
+  },
+  "region": 3,
+  "obg": "D07",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 51.343335,
+   "lon": 12.3769632
+  },
+  "adresse": "Am Hallischen Tor 1, 04109, Leipzig"
+ },
+ {
+  "id": "OSM-31108548",
+  "name": "Best Western Ahorn Hotel Oberwiesenthal",
+  "ort": "Kurort Oberwiesenthal",
+  "brand": "Best Western",
+  "pos": {
+   "x": 595.0,
+   "y": 111.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 50.4246172,
+   "lon": 12.9700444
+  },
+  "adresse": "Vierenstraße 18, 09484, Kurort Oberwiesenthal"
+ },
+ {
+  "id": "OSM-311568133",
+  "name": "Best Western Hotel Geheimer Rat",
+  "ort": "Magdeburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 292.0,
+   "y": 262.0
+  },
+  "region": 4,
+  "obg": "D06",
+  "preisNacht": 89,
+  "koordinaten": {
+   "lat": 52.13295,
+   "lon": 11.6104429
+  },
+  "adresse": "Goethestraße 38, 39108, Magdeburg"
+ },
+ {
+  "id": "OSM-313373450",
+  "name": "Radisson BLU Hotel",
+  "ort": "Cottbus",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 324.0,
+   "y": 204.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 51.7491191,
+   "lon": 14.3255671
+  },
+  "adresse": "Vetschauer Straße 12, 03048, Cottbus"
+ },
+ {
+  "id": "OSM-316151567",
+  "name": "Best Western Hotel zur Post",
+  "ort": "Bremen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 416.0,
+   "y": 254.0
+  },
+  "region": 3,
+  "obg": "D07",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 53.0825834,
+   "lon": 8.8105781
+  },
+  "adresse": "Bahnhofsplatz 11, 28195, Bremen"
+ },
+ {
+  "id": "OSM-316161648",
+  "name": "Radisson Blu Hotel",
+  "ort": "Bremen",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 601.0,
+   "y": 261.0
+  },
+  "region": 3,
+  "obg": "D08",
+  "preisNacht": 107,
+  "koordinaten": {
+   "lat": 53.0745618,
+   "lon": 8.8056735
+  },
+  "adresse": "Böttcherstraße 2, 28195, Bremen"
+ },
+ {
+  "id": "OSM-316658243",
+  "name": "Park Inn by Radisson Nürnberg",
+  "ort": "Nürnberg",
+  "brand": "Park Inn",
+  "pos": {
+   "x": 567.0,
+   "y": 31.0
+  },
+  "region": 0,
+  "obg": "D04",
+  "preisNacht": 115,
+  "koordinaten": {
+   "lat": 49.4464483,
+   "lon": 11.0689265
+  },
+  "adresse": "Sandstraße 2-8, 90443, Nürnberg"
+ },
+ {
+  "id": "OSM-3187574663",
+  "name": "Park Plaza Hotels",
+  "ort": "Nürnberg",
+  "brand": "Park Plaza",
+  "pos": {
+   "x": 34.0,
+   "y": 184.0
+  },
+  "region": 0,
+  "obg": "D05",
+  "preisNacht": 113,
+  "koordinaten": {
+   "lat": 49.4477144,
+   "lon": 11.083301
+  },
+  "adresse": "Bahnhofstraße 5, 90402, Nürnberg"
+ },
+ {
+  "id": "OSM-3194252563",
+  "name": "Hampton by Hilton Nuremberg City Centre",
+  "ort": "Nürnberg",
+  "brand": "Hampton",
+  "pos": {
+   "x": 212.0,
+   "y": 184.0
+  },
+  "region": 0,
+  "obg": "D06",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 49.4470414,
+   "lon": 11.0870677
+  },
+  "adresse": "Bahnhofstraße 16, 90402, Nürnberg"
+ },
+ {
+  "id": "OSM-321055171",
+  "name": "Holiday Inn",
+  "ort": "Nürnberg",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 390.0,
+   "y": 186.0
+  },
+  "region": 0,
+  "obg": "D07",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 49.4482897,
+   "lon": 11.0692245
+  },
+  "adresse": "Engelhardsgasse 12, 90402, Nürnberg"
+ },
+ {
+  "id": "OSM-321537014",
+  "name": "Best Western Premier Airporthotel Fontane Berlin",
+  "ort": "Blankenfelde-mahlow",
+  "brand": "Best Western Premier",
+  "pos": {
+   "x": 569.0,
+   "y": 335.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 52.3622465,
+   "lon": 13.4283782
+  },
+  "adresse": "Jonas-Lie-Straße 5, 15831, Blankenfelde-Mahlow"
+ },
+ {
+  "id": "OSM-323401678",
+  "name": "Best Western Hotel Airport Frankfurt",
+  "ort": "Frankfurt am Main",
+  "brand": "Best Western",
+  "pos": {
+   "x": 508.0,
+   "y": 356.0
+  },
+  "region": 2,
+  "obg": "D11",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 50.055734,
+   "lon": 8.5958451
+  },
+  "adresse": "De-Saint-Exupéry-Straße 6, 60549, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-32459488",
+  "name": "The Westin Leipzig",
+  "ort": "Leipzig",
+  "brand": "Westin",
+  "pos": {
+   "x": 599.0,
+   "y": 242.0
+  },
+  "region": 3,
+  "obg": "D08",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 51.3466828,
+   "lon": 12.3755996
+  },
+  "adresse": "Gerberstraße 15, 04105, Leipzig"
+ },
+ {
+  "id": "OSM-327312353",
+  "name": "Holiday Inn Express",
+  "ort": "Friedrichshafen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 440.0,
+   "y": 50.0
+  },
+  "region": 1,
+  "obg": "D03",
+  "preisNacht": 108,
+  "koordinaten": {
+   "lat": 47.6704111,
+   "lon": 9.4979241
+  },
+  "adresse": "Allmannsweilerstraße 79, 88046, Friedrichshafen"
+ },
+ {
+  "id": "OSM-328264591",
+  "name": "Hilton Cologne",
+  "ort": "Köln",
+  "brand": "Hilton",
+  "pos": {
+   "x": 94.0,
+   "y": 366.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 50.9432362,
+   "lon": 6.9554615
+  },
+  "adresse": "Marzellenstraße 13-17, 50668, Köln"
+ },
+ {
+  "id": "OSM-32948319",
+  "name": "Best Western Hotel Erlangen",
+  "ort": "Erlangen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 690.0,
+   "y": 43.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 49.6072524,
+   "lon": 11.0022577
+  },
+  "adresse": "Bayreuther Straße 53, 91054, Erlangen"
+ },
+ {
+  "id": "OSM-33383338",
+  "name": "Badischer Hof",
+  "ort": "Baden-baden",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 570.0,
+   "y": 344.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 48.7652279,
+   "lon": 8.2363143
+  },
+  "adresse": "Lange Straße 47, 76530, Baden-Baden"
+ },
+ {
+  "id": "OSM-334607024",
+  "name": "art'otel cologne",
+  "ort": "Köln",
+  "brand": "Art'otel",
+  "pos": {
+   "x": 259.0,
+   "y": 351.0
+  },
+  "region": 1,
+  "obg": "D10",
+  "preisNacht": 108,
+  "koordinaten": {
+   "lat": 50.9310092,
+   "lon": 6.9630938
+  },
+  "adresse": "Holzmarkt 4, 50676, Köln"
+ },
+ {
+  "id": "OSM-334652341",
+  "name": "Best Western Hotel",
+  "ort": "Pirmasens",
+  "brand": "Best Western",
+  "pos": {
+   "x": 60.0,
+   "y": 260.0
+  },
+  "region": 3,
+  "obg": "D05",
+  "preisNacht": 84,
+  "koordinaten": {
+   "lat": 49.202759,
+   "lon": 7.6006186
+  },
+  "adresse": "Bahnhofstraße 35, 66953, Pirmasens"
+ },
+ {
+  "id": "OSM-33833697",
+  "name": "JW Marriott Hotel Berlin",
+  "ort": "Berlin",
+  "brand": "JW Marriott",
+  "pos": {
+   "x": 262.0,
+   "y": 60.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 52.5073674,
+   "lon": 13.3639339
+  },
+  "adresse": "Stauffenbergstraße 26, 10785, Berlin"
+ },
+ {
+  "id": "OSM-339526222",
+  "name": "Holiday Inn Munich - City Centre",
+  "ort": "München",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 412.0,
+   "y": 250.0
+  },
+  "region": 3,
+  "obg": "D07",
+  "preisNacht": 94,
+  "koordinaten": {
+   "lat": 48.1306588,
+   "lon": 11.5899852
+  },
+  "adresse": "Hochstraße 3, 81669, München"
+ },
+ {
+  "id": "OSM-34466251",
+  "name": "Blade Solingen",
+  "ort": "Solingen",
+  "brand": "Holiday Inn - the niu",
+  "pos": {
+   "x": 316.0,
+   "y": 354.0
+  },
+  "region": 2,
+  "obg": "D10",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 51.1794598,
+   "lon": 7.0800684
+  },
+  "adresse": "Teschestraße 34, 42655, Solingen"
+ },
+ {
+  "id": "OSM-345843662",
+  "name": "Marriott München",
+  "ort": "München",
+  "brand": "Marriott",
+  "pos": {
+   "x": 591.0,
+   "y": 249.0
+  },
+  "region": 3,
+  "obg": "D08",
+  "preisNacht": 130,
+  "koordinaten": {
+   "lat": 48.1745444,
+   "lon": 11.5926656
+  },
+  "adresse": "Berliner Straße 93, 80805, München"
+ },
+ {
+  "id": "OSM-347089355",
+  "name": "Best Western Central Hotel Leonhard",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 681.0,
+   "y": 199.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 82,
+  "koordinaten": {
+   "lat": 47.235209,
+   "lon": 9.5976965
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-349136795",
+  "name": "Best Western Queens Hotel Pforzheim-Niefern",
+  "ort": "Niefern-öschelbronn",
+  "brand": "Best Western",
+  "pos": {
+   "x": 585.0,
+   "y": 395.0
+  },
+  "region": 3,
+  "obg": "D12",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 48.9150723,
+   "lon": 8.7714182
+  },
+  "adresse": "Pforzheimer Straße 52, 75223, Niefern-Öschelbronn"
+ },
+ {
+  "id": "OSM-34916062",
+  "name": "The Westin Grand Frankfurt",
+  "ort": "Frankfurt am Main",
+  "brand": "Westin",
+  "pos": {
+   "x": 691.0,
+   "y": 344.0
+  },
+  "region": 2,
+  "obg": "D12",
+  "preisNacht": 138,
+  "koordinaten": {
+   "lat": 50.1158048,
+   "lon": 8.6872999
+  },
+  "adresse": "Konrad-Adenauer-Straße 7, 60313, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-353090356",
+  "name": "Ostseehotel Waldschlösschen",
+  "ort": "Prerow",
+  "brand": "Best Western",
+  "pos": {
+   "x": 260.0,
+   "y": 352.0
+  },
+  "region": 1,
+  "obg": "D10",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 54.4499166,
+   "lon": 12.556297
+  },
+  "adresse": "Bernsteinweg 9, 18375, Prerow"
+ },
+ {
+  "id": "OSM-353947476",
+  "name": "Marriott Courtyard Cologne",
+  "ort": "Köln",
+  "brand": "Marriott",
+  "pos": {
+   "x": 442.0,
+   "y": 354.0
+  },
+  "region": 1,
+  "obg": "D11",
+  "preisNacht": 122,
+  "koordinaten": {
+   "lat": 50.9488891,
+   "lon": 6.9586358
+  },
+  "adresse": "Dagobertstraße 23-29, 50668, Köln"
+ },
+ {
+  "id": "OSM-35399354",
+  "name": "Holiday Inn Express Bremen Airport",
+  "ort": "Bremen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 46.0,
+   "y": 402.0
+  },
+  "region": 3,
+  "obg": "D09",
+  "preisNacht": 117,
+  "koordinaten": {
+   "lat": 53.0554502,
+   "lon": 8.7805016
+  },
+  "adresse": "Hanna-Kunath-Straße 5, 28199, Bremen"
+ },
+ {
+  "id": "OSM-360728894",
+  "name": "Best Western Plus Aalener Römerhotel",
+  "ort": "Aalen",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 389.0,
+   "y": 33.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 48.871774,
+   "lon": 10.0585174
+  },
+  "adresse": "Bodenbachstraße 8/1, 73433, Aalen"
+ },
+ {
+  "id": "OSM-3646475370",
+  "name": "Holiday Inn Express",
+  "ort": "Gütersloh",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 81.0,
+   "y": 47.0
+  },
+  "region": 1,
+  "obg": "D01",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 51.9097867,
+   "lon": 8.381557
+  },
+  "adresse": "Berliner Straße 106, 33330, Gütersloh"
+ },
+ {
+  "id": "OSM-3648023861",
+  "name": "Best Western Nürnberg City West",
+  "ort": "Nürnberg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 575.0,
+   "y": 187.0
+  },
+  "region": 0,
+  "obg": "D08",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 49.4588067,
+   "lon": 11.035533
+  },
+  "adresse": "Regerstraße 6, 90429, Nürnberg"
+ },
+ {
+  "id": "OSM-3676114235",
+  "name": "Aloft",
+  "ort": "Stuttgart",
+  "brand": "Aloft",
+  "pos": {
+   "x": 622.0,
+   "y": 50.0
+  },
+  "region": 1,
+  "obg": "D04",
+  "preisNacht": 86,
+  "koordinaten": {
+   "lat": 48.7908467,
+   "lon": 9.1815807
+  },
+  "adresse": "Heilbronner Straße 70, 70191, Stuttgart"
+ },
+ {
+  "id": "OSM-36769792",
+  "name": "Park Inn by Radisson",
+  "ort": "Göttingen",
+  "brand": "Park Inn",
+  "pos": {
+   "x": 467.0,
+   "y": 413.0
+  },
+  "region": 4,
+  "obg": "D11",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 51.5308327,
+   "lon": 9.9024582
+  },
+  "adresse": "Kasseler Landstraße 25c, 37081, Göttingen"
+ },
+ {
+  "id": "OSM-367906385",
+  "name": "DoubleTree by Hilton Hannover Schweizerhof",
+  "ort": "Hannover",
+  "brand": "DoubleTree",
+  "pos": {
+   "x": 84.0,
+   "y": 206.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 137,
+  "koordinaten": {
+   "lat": 52.3765327,
+   "lon": 9.7472055
+  },
+  "adresse": "Hinüberstraße 6, 30175, Hannover"
+ },
+ {
+  "id": "OSM-3683945001",
+  "name": "Waldorf Astoria Berlin",
+  "ort": "Berlin",
+  "brand": "Waldorf Astoria",
+  "pos": {
+   "x": 446.0,
+   "y": 52.0
+  },
+  "region": 1,
+  "obg": "D03",
+  "preisNacht": 121,
+  "koordinaten": {
+   "lat": 52.5055837,
+   "lon": 13.3329108
+  },
+  "adresse": "Hardenbergstraße 28, 10623, Berlin"
+ },
+ {
+  "id": "OSM-372378739",
+  "name": "Holiday Inn Express Hotel Berlin City Centre",
+  "ort": "Berlin",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 620.0,
+   "y": 52.0
+  },
+  "region": 1,
+  "obg": "D04",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 52.5018517,
+   "lon": 13.3852631
+  },
+  "adresse": "Stresemannstraße 49, 10963, Berlin"
+ },
+ {
+  "id": "OSM-3747865322",
+  "name": "Hampton by Hilton Frankfurt City Centre Messe",
+  "ort": "Frankfurt am Main",
+  "brand": "Hampton",
+  "pos": {
+   "x": 136.0,
+   "y": 42.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 133,
+  "koordinaten": {
+   "lat": 50.108939,
+   "lon": 8.647067
+  },
+  "adresse": "Europa-Allee 46, 60327, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-3780043351",
+  "name": "Courtyard by Marriott Berlin Mitte",
+  "ort": "Berlin",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 94.0,
+   "y": 212.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 137,
+  "koordinaten": {
+   "lat": 52.5097544,
+   "lon": 13.3994858
+  },
+  "adresse": "Axel-Springer-Straße 55, 10117, Berlin"
+ },
+ {
+  "id": "OSM-3861276079",
+  "name": "Tryp By Windham",
+  "ort": "Halle (saale)",
+  "brand": "TRYP",
+  "pos": {
+   "x": 411.0,
+   "y": 95.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 104,
+  "koordinaten": {
+   "lat": 51.4800538,
+   "lon": 11.9260494
+  },
+  "adresse": "Neustädter Passage 5, 06122, Halle (Saale)"
+ },
+ {
+  "id": "OSM-393390223",
+  "name": "Four Points Flex by Sheraton",
+  "ort": "Essen",
+  "brand": "Four Points Flex by Sheraton",
+  "pos": {
+   "x": 483.0,
+   "y": 246.0
+  },
+  "region": 4,
+  "obg": "D07",
+  "preisNacht": 150,
+  "koordinaten": {
+   "lat": 51.4512836,
+   "lon": 7.0069221
+  },
+  "adresse": "Hachestraße 63, 45127, Essen"
+ },
+ {
+  "id": "OSM-393607699",
+  "name": "Premier Inn Göttingen",
+  "ort": "Göttingen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 656.0,
+   "y": 414.0
+  },
+  "region": 4,
+  "obg": "D12",
+  "preisNacht": 123,
+  "koordinaten": {
+   "lat": 51.5357883,
+   "lon": 9.920335
+  },
+  "adresse": "Carl-Zeiss-Straße 1, 37081, Göttingen"
+ },
+ {
+  "id": "OSM-397685091",
+  "name": "Holiday Inn Express",
+  "ort": "Karlsruhe",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 275.0,
+   "y": 192.0
+  },
+  "region": 1,
+  "obg": "D06",
+  "preisNacht": 118,
+  "koordinaten": {
+   "lat": 49.0009379,
+   "lon": 8.4239398
+  },
+  "adresse": "Zimmerstraße 8, 76137, Karlsruhe"
+ },
+ {
+  "id": "OSM-404775652",
+  "name": "Moxy Berlin Ostbahnhof",
+  "ort": "Berlin",
+  "brand": "Marriott",
+  "pos": {
+   "x": 274.0,
+   "y": 214.0
+  },
+  "region": 1,
+  "obg": "D06",
+  "preisNacht": 122,
+  "koordinaten": {
+   "lat": 52.5110452,
+   "lon": 13.4299525
+  },
+  "adresse": "Andreasstraße 76-78, 10243, Berlin"
+ },
+ {
+  "id": "OSM-4073531",
+  "name": "InterContinental Berlin",
+  "ort": "Berlin",
+  "brand": "InterContinental",
+  "pos": {
+   "x": 456.0,
+   "y": 199.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 117,
+  "koordinaten": {
+   "lat": 52.5072545,
+   "lon": 13.3454112
+  },
+  "adresse": "Budapester Straße 2, 10787, Berlin"
+ },
+ {
+  "id": "OSM-410593643",
+  "name": "Best Western Premier",
+  "ort": "Regensburg",
+  "brand": "Best Western Premier",
+  "pos": {
+   "x": 131.0,
+   "y": 189.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 49.0095909,
+   "lon": 12.0575399
+  },
+  "adresse": "Ziegetsdorfer Straße 111, 93051, Regensburg"
+ },
+ {
+  "id": "OSM-411121508",
+  "name": "Best Western Plus Palatin",
+  "ort": "Wiesloch",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 28.0,
+   "y": 332.0
+  },
+  "region": 0,
+  "obg": "D09",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 49.2925804,
+   "lon": 8.700863
+  },
+  "adresse": "Ringstraße 17-19, 69168, Wiesloch"
+ },
+ {
+  "id": "OSM-41235849",
+  "name": "Holiday Inn Express",
+  "ort": "Köln",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 638.0,
+   "y": 351.0
+  },
+  "region": 1,
+  "obg": "D12",
+  "preisNacht": 117,
+  "koordinaten": {
+   "lat": 50.9760658,
+   "lon": 7.0067207
+  },
+  "adresse": "Tiefentalstraße 72, 51063, Köln"
+ },
+ {
+  "id": "OSM-416828538",
+  "name": "Holiday Inn",
+  "ort": "Düsseldorf",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 411.0,
+   "y": 401.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 51.209163,
+   "lon": 6.7613012
+  },
+  "adresse": "Volmerswerther Straße 35, 40221, Düsseldorf"
+ },
+ {
+  "id": "OSM-422215868",
+  "name": "INNSiDE Berlin Mitte",
+  "ort": "Berlin",
+  "brand": "INNSiDE by Meliá",
+  "pos": {
+   "x": 630.0,
+   "y": 212.0
+  },
+  "region": 1,
+  "obg": "D08",
+  "preisNacht": 128,
+  "koordinaten": {
+   "lat": 52.5330153,
+   "lon": 13.3807676
+  },
+  "adresse": "Chausseestraße 33, 10115, Berlin"
+ },
+ {
+  "id": "OSM-42364346",
+  "name": "Stuttgart Marriott Hotel Sindelfingen",
+  "ort": "Sindelfingen",
+  "brand": "Marriott",
+  "pos": {
+   "x": 293.0,
+   "y": 246.0
+  },
+  "region": 4,
+  "obg": "D06",
+  "preisNacht": 116,
+  "koordinaten": {
+   "lat": 48.7066763,
+   "lon": 9.0215787
+  },
+  "adresse": "Mahdentalstraße 68, 71065, Sindelfingen"
+ },
+ {
+  "id": "OSM-4248349988",
+  "name": "Hilton Dresden",
+  "ort": "Dresden",
+  "brand": "Hilton",
+  "pos": {
+   "x": 238.0,
+   "y": 402.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 134,
+  "koordinaten": {
+   "lat": 51.052737,
+   "lon": 13.7405635
+  },
+  "adresse": "An der Frauenkirche 5, 01067, Dresden"
+ },
+ {
+  "id": "OSM-43946304",
+  "name": "Marriott Hotel",
+  "ort": "Hamburg",
+  "brand": "Marriott",
+  "pos": {
+   "x": 215.0,
+   "y": 347.0
+  },
+  "region": 0,
+  "obg": "D10",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 53.554764,
+   "lon": 9.9873605
+  },
+  "adresse": "ABC-Straße 52, 20354, Hamburg"
+ },
+ {
+  "id": "OSM-4406847503",
+  "name": "Radisson Blu",
+  "ort": "Mannheim",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 407.0,
+   "y": 324.0
+  },
+  "region": 0,
+  "obg": "D11",
+  "preisNacht": 117,
+  "koordinaten": {
+   "lat": 49.4862787,
+   "lon": 8.4727043
+  },
+  "adresse": " 27, 68161, Mannheim"
+ },
+ {
+  "id": "OSM-4408866446",
+  "name": "Hilton Garden Inn Frankfurt City Centre",
+  "ort": "Frankfurt am Main",
+  "brand": "Hilton Garden Inn",
+  "pos": {
+   "x": 313.0,
+   "y": 37.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 50.1101421,
+   "lon": 8.6678082
+  },
+  "adresse": "Weserstraße 43, 60329, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-441694763",
+  "name": "Bayerischer Hof Miesbach",
+  "ort": "Miesbach",
+  "brand": "Best Western",
+  "pos": {
+   "x": 96.0,
+   "y": 216.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 47.7958224,
+   "lon": 11.8387056
+  },
+  "adresse": "Oskar-von-Miller-Straße 2-4, 83714, Miesbach"
+ },
+ {
+  "id": "OSM-442640413",
+  "name": "Best Western Bamberg",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 152.0,
+   "y": 337.0
+  },
+  "region": 2,
+  "obg": "D09",
+  "preisNacht": 104,
+  "koordinaten": {
+   "lat": 49.8964504,
+   "lon": 10.8936652
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-4447196",
+  "name": "Hilton Munich Airport",
+  "ort": "Freising",
+  "brand": "Hilton",
+  "pos": {
+   "x": 672.0,
+   "y": 348.0
+  },
+  "region": 2,
+  "obg": "D12",
+  "preisNacht": 119,
+  "koordinaten": {
+   "lat": 48.3556274,
+   "lon": 11.7887236
+  },
+  "adresse": "Terminalstraße Mitte 20, 85356, Freising"
+ },
+ {
+  "id": "OSM-447621056",
+  "name": "Renaissance",
+  "ort": "Hamburg",
+  "brand": "Renaissance",
+  "pos": {
+   "x": 387.0,
+   "y": 331.0
+  },
+  "region": 0,
+  "obg": "D11",
+  "preisNacht": 94,
+  "koordinaten": {
+   "lat": 53.5525975,
+   "lon": 9.9877447
+  },
+  "adresse": "Große Bleichen 36, 20354, Hamburg"
+ },
+ {
+  "id": "OSM-447867744",
+  "name": "Moxy Hotel Munich Airport",
+  "ort": "Oberding",
+  "brand": "Moxy Hotels",
+  "pos": {
+   "x": 238.0,
+   "y": 408.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 100,
+  "koordinaten": {
+   "lat": 48.3524653,
+   "lon": 11.8318116
+  },
+  "adresse": "Eichenstraße 1, 85445, Oberding"
+ },
+ {
+  "id": "OSM-447901512",
+  "name": "Hampton by Hilton Berlin City West",
+  "ort": "Berlin",
+  "brand": "Hampton",
+  "pos": {
+   "x": 96.0,
+   "y": 343.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 52.5049589,
+   "lon": 13.3261847
+  },
+  "adresse": "Uhlandstraße 188-189, 10623, Berlin"
+ },
+ {
+  "id": "OSM-4484992672",
+  "name": "The Westin",
+  "ort": "Hamburg",
+  "brand": "Westin",
+  "pos": {
+   "x": 575.0,
+   "y": 337.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 136,
+  "koordinaten": {
+   "lat": 53.5415341,
+   "lon": 9.9846773
+  },
+  "adresse": "Platz der Deutschen Einheit 2, 20457, Hamburg"
+ },
+ {
+  "id": "OSM-451617105",
+  "name": "Best Western Favorit",
+  "ort": "Ludwigsburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 91.0,
+   "y": 63.0
+  },
+  "region": 1,
+  "obg": "D01",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 48.8956255,
+   "lon": 9.1860406
+  },
+  "adresse": "Gartenstraße 18, 71638, Ludwigsburg"
+ },
+ {
+  "id": "OSM-4542785444",
+  "name": "INNSIDE by Meliá",
+  "ort": "Leipzig",
+  "brand": "INNSiDE by Meliá",
+  "pos": {
+   "x": 51.0,
+   "y": 397.0
+  },
+  "region": 3,
+  "obg": "D09",
+  "preisNacht": 90,
+  "koordinaten": {
+   "lat": 51.3397239,
+   "lon": 12.370747
+  },
+  "adresse": "Gottschedstraße 1, 04109, Leipzig"
+ },
+ {
+  "id": "OSM-464524861",
+  "name": "Hampton by Hilton Berlin City Centre Alexanderplatz",
+  "ort": "Berlin",
+  "brand": "Hampton",
+  "pos": {
+   "x": 273.0,
+   "y": 363.0
+  },
+  "region": 1,
+  "obg": "D10",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 52.524794,
+   "lon": 13.4188035
+  },
+  "adresse": "Otto-Braun-Straße 69, 10178, Berlin"
+ },
+ {
+  "id": "OSM-46887600",
+  "name": "Best Western",
+  "ort": "Schwieberdingen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 51.0,
+   "y": 107.0
+  },
+  "region": 3,
+  "obg": "D01",
+  "preisNacht": 82,
+  "koordinaten": {
+   "lat": 48.8884229,
+   "lon": 9.0755977
+  },
+  "adresse": "Felsenbergweg 3, 71701, Schwieberdingen"
+ },
+ {
+  "id": "OSM-469211054",
+  "name": "Best Western München Airport",
+  "ort": "Erding",
+  "brand": "Best Western",
+  "pos": {
+   "x": 88.0,
+   "y": 58.0
+  },
+  "region": 1,
+  "obg": "D01",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 48.2863342,
+   "lon": 11.8951875
+  },
+  "adresse": "Robert-Koch-Straße 10, 85435, Erding"
+ },
+ {
+  "id": "OSM-47148044",
+  "name": "Spark by Hilton Wuppertal City Centre",
+  "ort": "Wuppertal",
+  "brand": "Spark by Hilton",
+  "pos": {
+   "x": 134.0,
+   "y": 200.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 130,
+  "koordinaten": {
+   "lat": 51.2558281,
+   "lon": 7.1519038
+  },
+  "adresse": "Döppersberg 50, 42103, Wuppertal"
+ },
+ {
+  "id": "OSM-478383035",
+  "name": "Hampton by Hilton Frankfurt Airport",
+  "ort": "Frankfurt am Main",
+  "brand": "Hampton",
+  "pos": {
+   "x": 512.0,
+   "y": 35.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 119,
+  "koordinaten": {
+   "lat": 50.0556928,
+   "lon": 8.5891036
+  },
+  "adresse": "Thea-Rasche-Straße 6, 60549, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-48117925",
+  "name": "Radisson Blu Hotel Dortmund",
+  "ort": "Dortmund",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 220.0,
+   "y": 29.0
+  },
+  "region": 0,
+  "obg": "D02",
+  "preisNacht": 102,
+  "koordinaten": {
+   "lat": 51.4940808,
+   "lon": 7.4690155
+  },
+  "adresse": "An der Buschmühle 1, 44139, Dortmund"
+ },
+ {
+  "id": "OSM-4824669940",
+  "name": "Best Western Würzburg-Süd",
+  "ort": "Würzburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 640.0,
+   "y": 193.0
+  },
+  "region": 1,
+  "obg": "D08",
+  "preisNacht": 80,
+  "koordinaten": {
+   "lat": 49.766674,
+   "lon": 9.9427455
+  },
+  "adresse": "Mergentheimer Straße 162-168, 97084, Würzburg"
+ },
+ {
+  "id": "OSM-484235495",
+  "name": "Holiday Inn Express",
+  "ort": "Siegen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 647.0,
+   "y": 107.0
+  },
+  "region": 4,
+  "obg": "D04",
+  "preisNacht": 113,
+  "koordinaten": {
+   "lat": 50.8701222,
+   "lon": 8.0126752
+  },
+  "adresse": "Koblenzer Straße 114, 57072, Siegen"
+ },
+ {
+  "id": "OSM-48548847",
+  "name": "Garner Hotel Hamburg Nord",
+  "ort": "Hamburg",
+  "brand": "InterContinental Hotels Group PLC",
+  "pos": {
+   "x": 29.0,
+   "y": 41.0
+  },
+  "region": 0,
+  "obg": "D01",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 53.6088904,
+   "lon": 10.0509606
+  },
+  "adresse": "Steilshooper Allee 53, 22309, Hamburg"
+ },
+ {
+  "id": "OSM-486530235",
+  "name": "moxy munich messe",
+  "ort": "Aschheim",
+  "brand": "Moxy",
+  "pos": {
+   "x": 503.0,
+   "y": 203.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 123,
+  "koordinaten": {
+   "lat": 48.147862,
+   "lon": 11.6823809
+  },
+  "adresse": "Otto-Hahn-Straße 21, 85609, Aschheim"
+ },
+ {
+  "id": "OSM-48805108",
+  "name": "\"Radisson Blu Hotel, Hamburg Airport\"",
+  "ort": "Hamburg",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 219.0,
+   "y": 26.0
+  },
+  "region": 0,
+  "obg": "D02",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 53.6324312,
+   "lon": 10.0082803
+  },
+  "adresse": "Flughafenstraße 1-3, 22335, Hamburg"
+ },
+ {
+  "id": "OSM-4937375022",
+  "name": "INNSIDE Frankfurt Ostend",
+  "ort": "Frankfurt am Main",
+  "brand": "Meliá",
+  "pos": {
+   "x": 673.0,
+   "y": 37.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 104,
+  "koordinaten": {
+   "lat": 50.1122545,
+   "lon": 8.7046557
+  },
+  "adresse": "Hanauer Landstraße 81, 60314, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-4971178135",
+  "name": "Hampton by Hilton Hamburg City Centre",
+  "ort": "Hamburg",
+  "brand": "Hampton",
+  "pos": {
+   "x": 389.0,
+   "y": 31.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 53.5482594,
+   "lon": 10.0156066
+  },
+  "adresse": "Nordkanalstraße 18, 20097, Hamburg"
+ },
+ {
+  "id": "OSM-5017709648",
+  "name": "Best Western Plus Hotel",
+  "ort": "Bremerhaven",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 595.0,
+   "y": 399.0
+  },
+  "region": 3,
+  "obg": "D12",
+  "preisNacht": 94,
+  "koordinaten": {
+   "lat": 53.5224549,
+   "lon": 8.5823205
+  },
+  "adresse": "Fischkai 2, 27572, Bremerhaven"
+ },
+ {
+  "id": "OSM-5024028038",
+  "name": "Holiday Inn Dusseldorf City Toulouser Allee",
+  "ort": "Düsseldorf",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 585.0,
+   "y": 389.0
+  },
+  "region": 3,
+  "obg": "D12",
+  "preisNacht": 122,
+  "koordinaten": {
+   "lat": 51.2325402,
+   "lon": 6.7962201
+  },
+  "adresse": "Toulouser Allee 5, 40211, Düsseldorf"
+ },
+ {
+  "id": "OSM-503926492",
+  "name": "Hampton by Hilton Aachen Tivoli",
+  "ort": "Aachen",
+  "brand": "Hampton",
+  "pos": {
+   "x": 630.0,
+   "y": 360.0
+  },
+  "region": 1,
+  "obg": "D12",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 50.788807,
+   "lon": 6.0944048
+  },
+  "adresse": "Merowingerstraße 2, 52070, Aachen"
+ },
+ {
+  "id": "OSM-503934733",
+  "name": "INNSIDE by Melia",
+  "ort": "Aachen",
+  "brand": "INNSiDE by Meliá",
+  "pos": {
+   "x": 76.0,
+   "y": 46.0
+  },
+  "region": 1,
+  "obg": "D01",
+  "preisNacht": 123,
+  "koordinaten": {
+   "lat": 50.7795246,
+   "lon": 6.0887171
+  },
+  "adresse": "Sandkaulstraße 20, 52062, Aachen"
+ },
+ {
+  "id": "OSM-50492828",
+  "name": "Holiday Inn Express",
+  "ort": "Heilbronn",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 136.0,
+   "y": 352.0
+  },
+  "region": 2,
+  "obg": "D09",
+  "preisNacht": 94,
+  "koordinaten": {
+   "lat": 49.1406892,
+   "lon": 9.2210223
+  },
+  "adresse": "Kilianstraße 14, 74072, Heilbronn"
+ },
+ {
+  "id": "OSM-507017834",
+  "name": "Holiday Inn Hamburg - HafenCity",
+  "ort": "Hamburg",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 572.0,
+   "y": 38.0
+  },
+  "region": 0,
+  "obg": "D04",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 53.5411202,
+   "lon": 10.0046552
+  },
+  "adresse": "Überseeallee 15, 20457, Hamburg"
+ },
+ {
+  "id": "OSM-5072943305",
+  "name": "Courtyard Dresden",
+  "ort": "Dresden",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 406.0,
+   "y": 390.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 118,
+  "koordinaten": {
+   "lat": 51.0777825,
+   "lon": 13.7510743
+  },
+  "adresse": "Stauffenbergallee 25a, 01099, Dresden"
+ },
+ {
+  "id": "OSM-508807144",
+  "name": "Moxy Hotel",
+  "ort": "Hamburg",
+  "brand": "Moxy",
+  "pos": {
+   "x": 30.0,
+   "y": 184.0
+  },
+  "region": 0,
+  "obg": "D05",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 53.5528683,
+   "lon": 10.0291344
+  },
+  "adresse": "Anckelmannstraße 11, 20537, Hamburg"
+ },
+ {
+  "id": "OSM-5107004151",
+  "name": "Hampton by Hilton Freiburg",
+  "ort": "Freiburg im Breisgau",
+  "brand": "Hampton",
+  "pos": {
+   "x": 406.0,
+   "y": 348.0
+  },
+  "region": 0,
+  "obg": "D11",
+  "preisNacht": 142,
+  "koordinaten": {
+   "lat": 48.0149807,
+   "lon": 7.8507068
+  },
+  "adresse": "Zita-Kaiser-Straße 32, 79106, Freiburg im Breisgau"
+ },
+ {
+  "id": "OSM-5186619021",
+  "name": "Holiday Inn Villingen-Schwenningen",
+  "ort": "Villingen-schwenningen",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 248.0,
+   "y": 112.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 111,
+  "koordinaten": {
+   "lat": 48.0628036,
+   "lon": 8.5003992
+  },
+  "adresse": "Klinikstraße 3/1, 78052, Villingen-Schwenningen"
+ },
+ {
+  "id": "OSM-521359587",
+  "name": "Moxy Stuttgart Airport/Messe",
+  "ort": "Leinfelden-echterdingen",
+  "brand": "Marriott",
+  "pos": {
+   "x": 400.0,
+   "y": 46.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 113,
+  "koordinaten": {
+   "lat": 48.6979061,
+   "lon": 9.1660227
+  },
+  "adresse": "Dieselstraße 22, 70771, Leinfelden-Echterdingen"
+ },
+ {
+  "id": "OSM-524349310",
+  "name": "Moxy",
+  "ort": "Ludwigshafen am Rhein",
+  "brand": "Moxy",
+  "pos": {
+   "x": 488.0,
+   "y": 38.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 115,
+  "koordinaten": {
+   "lat": 49.4841573,
+   "lon": 8.4494283
+  },
+  "adresse": "Im Zollhof 5, 67061, Ludwigshafen am Rhein"
+ },
+ {
+  "id": "OSM-526107113",
+  "name": "Hilton Frankfurt Airport",
+  "ort": "Frankfurt am Main",
+  "brand": "Hilton",
+  "pos": {
+   "x": 131.0,
+   "y": 189.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 50.0533241,
+   "lon": 8.5722791
+  },
+  "adresse": "The Squaire , 60549, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-52945814",
+  "name": "Best Western Hotel Altenburger Land",
+  "ort": "Altenburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 146.0,
+   "y": 189.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 88,
+  "koordinaten": {
+   "lat": 50.9809535,
+   "lon": 12.4267451
+  },
+  "adresse": "Schmöllnsche Landstraße 8, 04600, Altenburg"
+ },
+ {
+  "id": "OSM-53104412",
+  "name": "Express by Holiday Inn",
+  "ort": "Dortmund",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 408.0,
+   "y": 35.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 117,
+  "koordinaten": {
+   "lat": 51.5053832,
+   "lon": 7.5332033
+  },
+  "adresse": "Moskauer Straße 1, 44269, Dortmund"
+ },
+ {
+  "id": "OSM-533771397",
+  "name": "Innside Hamburg Hafen",
+  "ort": "Hamburg",
+  "brand": "Meliá",
+  "pos": {
+   "x": 215.0,
+   "y": 191.0
+  },
+  "region": 0,
+  "obg": "D06",
+  "preisNacht": 94,
+  "koordinaten": {
+   "lat": 53.5454654,
+   "lon": 10.0149614
+  },
+  "adresse": "Recha-Lübke-Damm 30, 20097, Hamburg"
+ },
+ {
+  "id": "OSM-5343872822",
+  "name": "Holiday Inn München City Ost",
+  "ort": "",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 317.0,
+   "y": 343.0
+  },
+  "region": 2,
+  "obg": "D10",
+  "preisNacht": 107,
+  "koordinaten": {
+   "lat": 48.1322502,
+   "lon": 11.6281235
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-5436991438",
+  "name": "Best Western Plus Hotel Papenburg",
+  "ort": "Papenburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 331.0,
+   "y": 55.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 88,
+  "koordinaten": {
+   "lat": 53.0859071,
+   "lon": 7.3878752
+  },
+  "adresse": "Hauptkanal rechts 7, 26871, Papenburg"
+ },
+ {
+  "id": "OSM-5460462480",
+  "name": "MOXY Frankfurt East",
+  "ort": "",
+  "brand": "Moxy",
+  "pos": {
+   "x": 492.0,
+   "y": 338.0
+  },
+  "region": 2,
+  "obg": "D11",
+  "preisNacht": 133,
+  "koordinaten": {
+   "lat": 50.1131742,
+   "lon": 8.7178248
+  },
+  "adresse": "Hanauer Landstraße 162, 60314"
+ },
+ {
+  "id": "OSM-54683294",
+  "name": "Holiday Inn Express Oberhausen",
+  "ort": "Oberhausen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 672.0,
+   "y": 348.0
+  },
+  "region": 2,
+  "obg": "D12",
+  "preisNacht": 90,
+  "koordinaten": {
+   "lat": 51.4883442,
+   "lon": 6.8822281
+  },
+  "adresse": "Centroallee 266, Oberhausen"
+ },
+ {
+  "id": "OSM-5485540369",
+  "name": "Radisson Blu Scandinavia Hotel",
+  "ort": "Düsseldorf",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 44.0,
+   "y": 88.0
+  },
+  "region": 3,
+  "obg": "D01",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 51.2471282,
+   "lon": 6.7694585
+  },
+  "adresse": "Karl-Arnold-Platz 5, 40474, Düsseldorf"
+ },
+ {
+  "id": "OSM-5485543350",
+  "name": "Hotel Indigo DÜSSELDORF - VICTORIAPLATZ",
+  "ort": "Düsseldorf",
+  "brand": "Hotel Indigo",
+  "pos": {
+   "x": 225.0,
+   "y": 89.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 96,
+  "koordinaten": {
+   "lat": 51.2381138,
+   "lon": 6.7779103
+  },
+  "adresse": "Kaiserswerther Straße 20, 40477, Düsseldorf"
+ },
+ {
+  "id": "OSM-5598279033",
+  "name": "Best Western Plus",
+  "ort": "Dresden",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 590.0,
+   "y": 394.0
+  },
+  "region": 3,
+  "obg": "D12",
+  "preisNacht": 86,
+  "koordinaten": {
+   "lat": 51.0600873,
+   "lon": 13.7519605
+  },
+  "adresse": "Melanchthonstraße 2, 01099, Dresden"
+ },
+ {
+  "id": "OSM-567910221",
+  "name": "Park Plaza Hotel Trier",
+  "ort": "Trier",
+  "brand": "Park Plaza",
+  "pos": {
+   "x": 327.0,
+   "y": 182.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 49.7569057,
+   "lon": 6.6386249
+  },
+  "adresse": "Nikolaus-Koch-Platz 1, 54290, Trier"
+ },
+ {
+  "id": "OSM-5741217471",
+  "name": "Hilton Garden Inn Munich City West",
+  "ort": "München",
+  "brand": "Hilton",
+  "pos": {
+   "x": 58.0,
+   "y": 404.0
+  },
+  "region": 3,
+  "obg": "D09",
+  "preisNacht": 127,
+  "koordinaten": {
+   "lat": 48.140823,
+   "lon": 11.5357238
+  },
+  "adresse": "Landsberger Straße 112, 80339, München"
+ },
+ {
+  "id": "OSM-5741367250",
+  "name": "Hampton by Hilton Munich City West",
+  "ort": "München",
+  "brand": "Hilton",
+  "pos": {
+   "x": 227.0,
+   "y": 391.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 123,
+  "koordinaten": {
+   "lat": 48.1408687,
+   "lon": 11.5352284
+  },
+  "adresse": "Landsberger Straße 114, 80339, München"
+ },
+ {
+  "id": "OSM-5784933835",
+  "name": "Courtyard Oberpfaffenhofen",
+  "ort": "Gilching",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 660.0,
+   "y": 266.0
+  },
+  "region": 4,
+  "obg": "D08",
+  "preisNacht": 135,
+  "koordinaten": {
+   "lat": 48.0916932,
+   "lon": 11.2810035
+  },
+  "adresse": "Friedrichshafener Straße 3a, 82205, Gilching"
+ },
+ {
+  "id": "OSM-58000453",
+  "name": "Garner Hotel Oberhausen by IHG",
+  "ort": "Oberhausen",
+  "brand": "IHG",
+  "pos": {
+   "x": 134.0,
+   "y": 50.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 91,
+  "koordinaten": {
+   "lat": 51.4855101,
+   "lon": 6.855562
+  },
+  "adresse": "Max-Planck-Ring 6, 46049, Oberhausen"
+ },
+ {
+  "id": "OSM-588901952",
+  "name": "Moxy",
+  "ort": "Darmstadt",
+  "brand": "Marriott",
+  "pos": {
+   "x": 51.0,
+   "y": 399.0
+  },
+  "region": 3,
+  "obg": "D09",
+  "preisNacht": 113,
+  "koordinaten": {
+   "lat": 49.8682008,
+   "lon": 8.6284253
+  },
+  "adresse": "Georg-Ohm-Straße 1, 64295, Darmstadt"
+ },
+ {
+  "id": "OSM-59647840",
+  "name": "Best Western Plus Hotel",
+  "ort": "Bautzen",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 267.0,
+   "y": 65.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 102,
+  "koordinaten": {
+   "lat": 51.1814079,
+   "lon": 14.4283797
+  },
+  "adresse": "Wendischer Graben 20, 02625, Bautzen"
+ },
+ {
+  "id": "OSM-60105927",
+  "name": "art’otel Berlin Mitte",
+  "ort": "Berlin",
+  "brand": "Art'otel",
+  "pos": {
+   "x": 442.0,
+   "y": 362.0
+  },
+  "region": 1,
+  "obg": "D11",
+  "preisNacht": 87,
+  "koordinaten": {
+   "lat": 52.5125444,
+   "lon": 13.4103351
+  },
+  "adresse": "Wallstraße 70-73, 10179, Berlin"
+ },
+ {
+  "id": "OSM-60240143",
+  "name": "Radisson Collection Hotel Berlin",
+  "ort": "Berlin",
+  "brand": "Radisson Collection",
+  "pos": {
+   "x": 624.0,
+   "y": 362.0
+  },
+  "region": 1,
+  "obg": "D12",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 52.5195175,
+   "lon": 13.4028297
+  },
+  "adresse": "Karl-Liebknecht-Straße 3, 10178, Berlin"
+ },
+ {
+  "id": "OSM-6052683128",
+  "name": "Hotel Indigo",
+  "ort": "Berlin",
+  "brand": "Hotel Indigo",
+  "pos": {
+   "x": 84.0,
+   "y": 50.0
+  },
+  "region": 1,
+  "obg": "D01",
+  "preisNacht": 82,
+  "koordinaten": {
+   "lat": 52.5048892,
+   "lon": 13.4411735
+  },
+  "adresse": "Mühlenstraße 13-19, 10243, Berlin"
+ },
+ {
+  "id": "OSM-60598378",
+  "name": "Holiday Inn Frankfurt - Alte Oper",
+  "ort": "Frankfurt am Main",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 320.0,
+   "y": 206.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 50.1110384,
+   "lon": 8.6656119
+  },
+  "adresse": "Mainzer Landstraße 27-31, 60329, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-60598395",
+  "name": "Lume Boutique Hotel",
+  "ort": "Frankfurt am Main",
+  "brand": "Autograph Collection",
+  "pos": {
+   "x": 509.0,
+   "y": 190.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 50.1093626,
+   "lon": 8.6698365
+  },
+  "adresse": "Neckarstraße 11, 60329, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-6062062906",
+  "name": "Holiday Inn the niu Welly",
+  "ort": "Kiel",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 224.0,
+   "y": 390.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 54.3207059,
+   "lon": 10.1356521
+  },
+  "adresse": "Andreas-Gayk-Straße 10, 24103, Kiel"
+ },
+ {
+  "id": "OSM-6063419420",
+  "name": "Holiday Inn Express",
+  "ort": "Wuppertal",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 313.0,
+   "y": 187.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 51.2558923,
+   "lon": 7.1468413
+  },
+  "adresse": "Wall 39, 42103, Wuppertal"
+ },
+ {
+  "id": "OSM-606832095",
+  "name": "Courtyard by Marriott Hamburg Airport",
+  "ort": "Hamburg",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 400.0,
+   "y": 196.0
+  },
+  "region": 0,
+  "obg": "D07",
+  "preisNacht": 132,
+  "koordinaten": {
+   "lat": 53.6402092,
+   "lon": 10.0120323
+  },
+  "adresse": "Flughafenstraße 47, 22415, Hamburg"
+ },
+ {
+  "id": "OSM-607748209",
+  "name": "Hampton by Hilton Dortmund Phoenix See",
+  "ort": "Dortmund",
+  "brand": "Hampton",
+  "pos": {
+   "x": 586.0,
+   "y": 25.0
+  },
+  "region": 0,
+  "obg": "D04",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 51.4904634,
+   "lon": 7.5035219
+  },
+  "adresse": "Faßstraße 3, 44263, Dortmund"
+ },
+ {
+  "id": "OSM-6119996480",
+  "name": "MOXY Düsseldorf Süd",
+  "ort": "Düsseldorf",
+  "brand": "Moxy",
+  "pos": {
+   "x": 416.0,
+   "y": 102.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 51.1733798,
+   "lon": 6.8359356
+  },
+  "adresse": "Bonner Straße 59, 40589, Düsseldorf"
+ },
+ {
+  "id": "OSM-6148366511",
+  "name": "Holiday Inn Express München City Ost",
+  "ort": "",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 684.0,
+   "y": 348.0
+  },
+  "region": 2,
+  "obg": "D12",
+  "preisNacht": 91,
+  "koordinaten": {
+   "lat": 48.1315889,
+   "lon": 11.6281728
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-61670661",
+  "name": "Holiday Inn Express Alexanderplatz",
+  "ort": "Berlin",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 279.0,
+   "y": 54.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 52.5156664,
+   "lon": 13.411872
+  },
+  "adresse": "Stralauer Straße 45, 10179, Berlin"
+ },
+ {
+  "id": "OSM-62193358",
+  "name": "Best Western Plus Hotel St. Raphael",
+  "ort": "Hamburg",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 585.0,
+   "y": 182.0
+  },
+  "region": 0,
+  "obg": "D08",
+  "preisNacht": 90,
+  "koordinaten": {
+   "lat": 53.5529841,
+   "lon": 10.0163583
+  },
+  "adresse": "Adenauerallee 41, 20097, Hamburg"
+ },
+ {
+  "id": "OSM-62280262",
+  "name": "FOUR Essen City Centre",
+  "ort": "Essen",
+  "brand": "Four Points by Sheraton",
+  "pos": {
+   "x": 645.0,
+   "y": 261.0
+  },
+  "region": 4,
+  "obg": "D08",
+  "preisNacht": 145,
+  "koordinaten": {
+   "lat": 51.4567361,
+   "lon": 7.0041842
+  },
+  "adresse": "Frohnhauser Straße 6, 45127, Essen"
+ },
+ {
+  "id": "OSM-6284389565",
+  "name": "Innside",
+  "ort": "Düsseldorf",
+  "brand": "Innside",
+  "pos": {
+   "x": 593.0,
+   "y": 97.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 87,
+  "koordinaten": {
+   "lat": 51.2530004,
+   "lon": 6.7828463
+  },
+  "adresse": "Derendorfer Allee 8, 40476, Düsseldorf"
+ },
+ {
+  "id": "OSM-6284451543",
+  "name": "Radisson Blu Media Harbour Hotel",
+  "ort": "Düsseldorf",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 62.0,
+   "y": 256.0
+  },
+  "region": 3,
+  "obg": "D05",
+  "preisNacht": 113,
+  "koordinaten": {
+   "lat": 51.2139208,
+   "lon": 6.7537237
+  },
+  "adresse": "Hammer Straße 23, 40219, Düsseldorf"
+ },
+ {
+  "id": "OSM-6284494320",
+  "name": "Courtyard Düsseldorf Seestern",
+  "ort": "Düsseldorf",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 245.0,
+   "y": 259.0
+  },
+  "region": 3,
+  "obg": "D06",
+  "preisNacht": 150,
+  "koordinaten": {
+   "lat": 51.2423624,
+   "lon": 6.7385016
+  },
+  "adresse": "Am Seestern 16, 40547, Düsseldorf"
+ },
+ {
+  "id": "OSM-6284498506",
+  "name": "Innside Düsseldorf Seestern",
+  "ort": "Düsseldorf",
+  "brand": "Innside",
+  "pos": {
+   "x": 404.0,
+   "y": 238.0
+  },
+  "region": 3,
+  "obg": "D07",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 51.2421311,
+   "lon": 6.7347194
+  },
+  "adresse": "Niederkasseler Lohweg 18a, 40547, Düsseldorf"
+ },
+ {
+  "id": "OSM-630284191",
+  "name": "Best Western Hotel Viernheim Mannheim",
+  "ort": "Viernheim",
+  "brand": "Best Western",
+  "pos": {
+   "x": 57.0,
+   "y": 107.0
+  },
+  "region": 3,
+  "obg": "D01",
+  "preisNacht": 101,
+  "koordinaten": {
+   "lat": 49.5398603,
+   "lon": 8.5957102
+  },
+  "adresse": "Am Alten Weinheimer Weg 1A, 68519, Viernheim"
+ },
+ {
+  "id": "OSM-636099820",
+  "name": "Holiday Inn Osnabrück",
+  "ort": "Osnabrück",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 568.0,
+   "y": 332.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 52.2708759,
+   "lon": 8.0563311
+  },
+  "adresse": "Niedersachsenstraße 5, 49074, Osnabrück"
+ },
+ {
+  "id": "OSM-637228689",
+  "name": "Aiden by Best Western Biberach",
+  "ort": "",
+  "brand": "Aiden",
+  "pos": {
+   "x": 135.0,
+   "y": 45.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 48.1010499,
+   "lon": 9.7917171
+  },
+  "adresse": "Bahnhofstraße 19, 88400"
+ },
+ {
+  "id": "OSM-6398776956",
+  "name": "Hilton Garden Inn Mannheim",
+  "ort": "Mannheim",
+  "brand": "Hilton Garden Inn",
+  "pos": {
+   "x": 570.0,
+   "y": 332.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 49.479223,
+   "lon": 8.4714303
+  },
+  "adresse": "Willy-Brandt-Platz 13, 68161, Mannheim"
+ },
+ {
+  "id": "OSM-6442553778",
+  "name": "Best Western Hotel Wiesbaden",
+  "ort": "Wiesbaden",
+  "brand": "Best Western",
+  "pos": {
+   "x": 654.0,
+   "y": 258.0
+  },
+  "region": 4,
+  "obg": "D08",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 50.0709008,
+   "lon": 8.2491962
+  },
+  "adresse": "Mainzer Straße 74, 65189, Wiesbaden"
+ },
+ {
+  "id": "OSM-6504618663",
+  "name": "Hampton by Hilton Berlin City East Side Gallery",
+  "ort": "Berlin",
+  "brand": "Hampton",
+  "pos": {
+   "x": 437.0,
+   "y": 45.0
+  },
+  "region": 1,
+  "obg": "D03",
+  "preisNacht": 135,
+  "koordinaten": {
+   "lat": 52.5050831,
+   "lon": 13.4412569
+  },
+  "adresse": "Mildred-Harnack-Straße 15, 10243, Berlin"
+ },
+ {
+  "id": "OSM-6531531670",
+  "name": "Best Western Raphael Hotel Altona",
+  "ort": "Hamburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 26.0,
+   "y": 326.0
+  },
+  "region": 0,
+  "obg": "D09",
+  "preisNacht": 89,
+  "koordinaten": {
+   "lat": 53.5535423,
+   "lon": 9.9362643
+  },
+  "adresse": "Präsident-Krahn-Straße 13, 22765, Hamburg"
+ },
+ {
+  "id": "OSM-6534816713",
+  "name": "Best Western Plus Royal Suites",
+  "ort": "Leipzig",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 241.0,
+   "y": 405.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 89,
+  "koordinaten": {
+   "lat": 51.3434006,
+   "lon": 12.3847132
+  },
+  "adresse": "Wintergartenstraße 4, 04103, Leipzig"
+ },
+ {
+  "id": "OSM-655253700",
+  "name": "Prizeotel Bonn-City",
+  "ort": "Bonn",
+  "brand": "Prizeotel",
+  "pos": {
+   "x": 108.0,
+   "y": 256.0
+  },
+  "region": 4,
+  "obg": "D05",
+  "preisNacht": 107,
+  "koordinaten": {
+   "lat": 50.7400916,
+   "lon": 7.1056187
+  },
+  "adresse": "Erzbergerufer 15, 53111, Bonn"
+ },
+ {
+  "id": "OSM-6611585615",
+  "name": "Moxy Frankfurt City Center",
+  "ort": "Frankfurt am Main",
+  "brand": "Moxy",
+  "pos": {
+   "x": 678.0,
+   "y": 192.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 50.1160175,
+   "lon": 8.6803451
+  },
+  "adresse": "Thurn-und-Taxis-Platz 8, 60313, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-662665775",
+  "name": "Spark by Hilton Stuttgart Sindelfingen",
+  "ort": "Sindelfingen",
+  "brand": "Spark by Hilton",
+  "pos": {
+   "x": 478.0,
+   "y": 268.0
+  },
+  "region": 4,
+  "obg": "D07",
+  "preisNacht": 145,
+  "koordinaten": {
+   "lat": 48.7055519,
+   "lon": 8.9969896
+  },
+  "adresse": "Riedmühlestraße 18-20, 71063, Sindelfingen"
+ },
+ {
+  "id": "OSM-665080302",
+  "name": "BEST WESTERN Hotel am Europaplatz",
+  "ort": "Königsbrunn",
+  "brand": "Best Western",
+  "pos": {
+   "x": 38.0,
+   "y": 42.0
+  },
+  "region": 0,
+  "obg": "D01",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 48.2675484,
+   "lon": 10.8879566
+  },
+  "adresse": "Rathausstraße 2, 86343, Königsbrunn"
+ },
+ {
+  "id": "OSM-66917107",
+  "name": "Meliá Berlin",
+  "ort": "Berlin",
+  "brand": "Meliá",
+  "pos": {
+   "x": 633.0,
+   "y": 48.0
+  },
+  "region": 1,
+  "obg": "D04",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 52.5213429,
+   "lon": 13.388468
+  },
+  "adresse": "Friedrichstraße 103, 10117, Berlin"
+ },
+ {
+  "id": "OSM-671542776",
+  "name": "Best Western Plus Hotel Excelsior",
+  "ort": "Erfurt",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 274.0,
+   "y": 64.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 88,
+  "koordinaten": {
+   "lat": 50.9736548,
+   "lon": 11.0359318
+  },
+  "adresse": "Bahnhofstraße 35, 99084, Erfurt"
+ },
+ {
+  "id": "OSM-671603482",
+  "name": "Hampton by Hilton",
+  "ort": "Konstanz",
+  "brand": "Hampton",
+  "pos": {
+   "x": 101.0,
+   "y": 99.0
+  },
+  "region": 4,
+  "obg": "D01",
+  "preisNacht": 141,
+  "koordinaten": {
+   "lat": 47.6737296,
+   "lon": 9.1551398
+  },
+  "adresse": "Line-Eid-Straße 8, 78467, Konstanz"
+ },
+ {
+  "id": "OSM-675392694",
+  "name": "Holiday Inn Express Kaiserslautern",
+  "ort": "Kaiserslautern",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 268.0,
+   "y": 58.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 128,
+  "koordinaten": {
+   "lat": 49.4558933,
+   "lon": 7.7997653
+  },
+  "adresse": "Straßburger Allee 10, 67657, Kaiserslautern"
+ },
+ {
+  "id": "OSM-677434251",
+  "name": "Four Points Flex",
+  "ort": "Bochum",
+  "brand": "Four Points by Sheraton",
+  "pos": {
+   "x": 218.0,
+   "y": 42.0
+  },
+  "region": 0,
+  "obg": "D02",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 51.4787445,
+   "lon": 7.2000737
+  },
+  "adresse": "Alleestraße 140, 44793, Bochum"
+ },
+ {
+  "id": "OSM-680117189",
+  "name": "Best Western Hotel St. Michael",
+  "ort": "Morbach",
+  "brand": "Best Western",
+  "pos": {
+   "x": 256.0,
+   "y": 196.0
+  },
+  "region": 1,
+  "obg": "D06",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 49.8110425,
+   "lon": 7.1204345
+  },
+  "adresse": "Bernkasteler Straße 3, 54497, Morbach"
+ },
+ {
+  "id": "OSM-680864940",
+  "name": "Hampton by Hilton Kaiserslautern",
+  "ort": "Kaiserslautern",
+  "brand": "Hampton",
+  "pos": {
+   "x": 453.0,
+   "y": 65.0
+  },
+  "region": 1,
+  "obg": "D03",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 49.4421741,
+   "lon": 7.784302
+  },
+  "adresse": "Fischerstraße 78, 67655, Kaiserslautern"
+ },
+ {
+  "id": "OSM-690204908",
+  "name": "Hotel Indigo Berlin Ku'damm",
+  "ort": "Berlin",
+  "brand": "Hotel Indigo",
+  "pos": {
+   "x": 93.0,
+   "y": 213.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 81,
+  "koordinaten": {
+   "lat": 52.5078731,
+   "lon": 13.3278873
+  },
+  "adresse": "Hardenbergstraße 15, 10623, Berlin"
+ },
+ {
+  "id": "OSM-702302547",
+  "name": "Holiday Inn Express",
+  "ort": "Darmstadt",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 246.0,
+   "y": 389.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 124,
+  "koordinaten": {
+   "lat": 49.875584,
+   "lon": 8.627122
+  },
+  "adresse": "Dornheimer Weg 7, 64293, Darmstadt"
+ },
+ {
+  "id": "OSM-7054781231",
+  "name": "Holiday Inn Express",
+  "ort": "",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 325.0,
+   "y": 51.0
+  },
+  "region": 2,
+  "obg": "D02",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 50.0701964,
+   "lon": 8.2609565
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-709999961",
+  "name": "Park Inn",
+  "ort": "Wismar",
+  "brand": "Park Inn",
+  "pos": {
+   "x": 426.0,
+   "y": 389.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 53.895584,
+   "lon": 11.4575421
+  },
+  "adresse": "Alter Holzhafen 28, 23966, Wismar"
+ },
+ {
+  "id": "OSM-710448191",
+  "name": "Hesse Hotel",
+  "ort": "Celle",
+  "brand": "TRYP",
+  "pos": {
+   "x": 230.0,
+   "y": 98.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 102,
+  "koordinaten": {
+   "lat": 52.6175016,
+   "lon": 10.0499578
+  },
+  "adresse": "Fuhrberger Straße 6, 29225, Celle"
+ },
+ {
+  "id": "OSM-71565436",
+  "name": "Radisson Blu Schwarzer Bock",
+  "ort": "",
+  "brand": "Radisson Blu",
+  "pos": {
+   "x": 494.0,
+   "y": 50.0
+  },
+  "region": 2,
+  "obg": "D03",
+  "preisNacht": 128,
+  "koordinaten": {
+   "lat": 50.0853711,
+   "lon": 8.2416657
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-7165721817",
+  "name": "Moxy Munich Ostbahnhof",
+  "ort": "München",
+  "brand": "Moxy",
+  "pos": {
+   "x": 421.0,
+   "y": 405.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 121,
+  "koordinaten": {
+   "lat": 48.1250503,
+   "lon": 11.6114816
+  },
+  "adresse": "Grafinger Straße 7, 81671, München"
+ },
+ {
+  "id": "OSM-7182446812",
+  "name": "Holiday Inn Express",
+  "ort": "Erlangen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 135.0,
+   "y": 189.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 49.5900861,
+   "lon": 11.0026924
+  },
+  "adresse": "Güterbahnhofstraße 9, 91052, Erlangen"
+ },
+ {
+  "id": "OSM-72335489",
+  "name": "Factory Hotel",
+  "ort": "Münster",
+  "brand": "Design Hotels",
+  "pos": {
+   "x": 606.0,
+   "y": 99.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 85,
+  "koordinaten": {
+   "lat": 51.9772629,
+   "lon": 7.6108171
+  },
+  "adresse": "An der Germania Brauerei 5, 48159, Münster"
+ },
+ {
+  "id": "OSM-726867445",
+  "name": "Four Points Flex by Sheraton Hannover",
+  "ort": "Hannover",
+  "brand": "Four Points Flex by Sheraton",
+  "pos": {
+   "x": 259.0,
+   "y": 199.0
+  },
+  "region": 1,
+  "obg": "D06",
+  "preisNacht": 134,
+  "koordinaten": {
+   "lat": 52.3791478,
+   "lon": 9.7951745
+  },
+  "adresse": "Lathusenstraße 35, 30625, Hannover"
+ },
+ {
+  "id": "OSM-72858756",
+  "name": "Best Western Hotel Trier",
+  "ort": "Trier",
+  "brand": "Best Western",
+  "pos": {
+   "x": 488.0,
+   "y": 196.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 81,
+  "koordinaten": {
+   "lat": 49.7508052,
+   "lon": 6.636358
+  },
+  "adresse": "Kaiserstraße 29, 54290, Trier"
+ },
+ {
+  "id": "OSM-732580645",
+  "name": "Holiday Inn",
+  "ort": "Hamburg",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 218.0,
+   "y": 342.0
+  },
+  "region": 0,
+  "obg": "D10",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 53.5518699,
+   "lon": 10.0313945
+  },
+  "adresse": "Wikingerweg 2, 20537, Hamburg"
+ },
+ {
+  "id": "OSM-73563287",
+  "name": "Holiday Inn Express Frankfurt Airport",
+  "ort": "Mörfelden-walldorf",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 508.0,
+   "y": 189.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 49.9820076,
+   "lon": 8.5932401
+  },
+  "adresse": "Langener Straße 200, 64546, Mörfelden-Walldorf"
+ },
+ {
+  "id": "OSM-7466028586",
+  "name": "Holiday Inn Express",
+  "ort": "Mülheim an der Ruhr",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 578.0,
+   "y": 188.0
+  },
+  "region": 0,
+  "obg": "D08",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 51.4271049,
+   "lon": 6.8791217
+  },
+  "adresse": "Schloßstraße 44, 45468, Mülheim an der Ruhr"
+ },
+ {
+  "id": "OSM-75688661",
+  "name": "Holiday Inn",
+  "ort": "Unterhaching",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 266.0,
+   "y": 366.0
+  },
+  "region": 1,
+  "obg": "D10",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 48.0556842,
+   "lon": 11.6096185
+  },
+  "adresse": "Inselkammerstraße 7-9, 82008, Unterhaching"
+ },
+ {
+  "id": "OSM-757110643",
+  "name": "Hampton by Hilton Kiel",
+  "ort": "Kiel",
+  "brand": "Hampton",
+  "pos": {
+   "x": 426.0,
+   "y": 389.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 54.3207151,
+   "lon": 10.129328
+  },
+  "adresse": "Exerzierplatz 5, 24103, Kiel"
+ },
+ {
+  "id": "OSM-757871339",
+  "name": "The Ritz-Carlton",
+  "ort": "Berlin",
+  "brand": "The Ritz-Carlton",
+  "pos": {
+   "x": 275.0,
+   "y": 215.0
+  },
+  "region": 1,
+  "obg": "D06",
+  "preisNacht": 102,
+  "koordinaten": {
+   "lat": 52.5104092,
+   "lon": 13.375226
+  },
+  "adresse": "Potsdamer Platz 3, 10785, Berlin"
+ },
+ {
+  "id": "OSM-767521791",
+  "name": "Munich Airport Hotel",
+  "ort": "Freising",
+  "brand": "Marriott",
+  "pos": {
+   "x": 142.0,
+   "y": 52.0
+  },
+  "region": 2,
+  "obg": "D01",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 48.4040212,
+   "lon": 11.7429827
+  },
+  "adresse": "Alois-Steinecker-Straße 20, 85354, Freising"
+ },
+ {
+  "id": "OSM-7732075020",
+  "name": "Four Points by Sheraton Offenbach Plaza",
+  "ort": "Offenbach am Main",
+  "brand": "Four Points by Sheraton",
+  "pos": {
+   "x": 212.0,
+   "y": 184.0
+  },
+  "region": 0,
+  "obg": "D06",
+  "preisNacht": 143,
+  "koordinaten": {
+   "lat": 50.0931296,
+   "lon": 8.7735148
+  },
+  "adresse": "Ernst-Griesheimer-Platz 7, 63071, Offenbach am Main"
+ },
+ {
+  "id": "OSM-78389194",
+  "name": "DoubleTree by Hilton Frankfurt Niederrad",
+  "ort": "Frankfurt am Main",
+  "brand": "DoubleTree",
+  "pos": {
+   "x": 136.0,
+   "y": 352.0
+  },
+  "region": 2,
+  "obg": "D09",
+  "preisNacht": 107,
+  "koordinaten": {
+   "lat": 50.0804591,
+   "lon": 8.6280437
+  },
+  "adresse": "Herriotstraße 2, 60528, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-785134699",
+  "name": "ME Hotel",
+  "ort": "Meitingen",
+  "brand": "ME by Meliá",
+  "pos": {
+   "x": 102.0,
+   "y": 100.0
+  },
+  "region": 4,
+  "obg": "D01",
+  "preisNacht": 115,
+  "koordinaten": {
+   "lat": 48.5555814,
+   "lon": 10.8514845
+  },
+  "adresse": "Via Claudia 2a, 86405, Meitingen"
+ },
+ {
+  "id": "OSM-788438206",
+  "name": "Holiday Inn Express",
+  "ort": "Trier",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 669.0,
+   "y": 187.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 122,
+  "koordinaten": {
+   "lat": 49.7688747,
+   "lon": 6.6439079
+  },
+  "adresse": "Nikolaus-Leis-Straße 32, 54292, Trier"
+ },
+ {
+  "id": "OSM-79560546",
+  "name": "Best Western Plus Hotel Regence",
+  "ort": "Aachen",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 267.0,
+   "y": 42.0
+  },
+  "region": 1,
+  "obg": "D02",
+  "preisNacht": 99,
+  "koordinaten": {
+   "lat": 50.7777729,
+   "lon": 6.0913783
+  },
+  "adresse": "Peterstraße 71, 52062, Aachen"
+ },
+ {
+  "id": "OSM-805111315",
+  "name": "Courtyard by Marriott",
+  "ort": "Bremen",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 245.0,
+   "y": 390.0
+  },
+  "region": 3,
+  "obg": "D10",
+  "preisNacht": 150,
+  "koordinaten": {
+   "lat": 53.0839423,
+   "lon": 8.8159764
+  },
+  "adresse": "Theodor-Heuss-Allee 2, 28215, Bremen"
+ },
+ {
+  "id": "OSM-8089498269",
+  "name": "Holiday Inn Mannheim City - Hauptbahnhof",
+  "ort": "",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 677.0,
+   "y": 41.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 91,
+  "koordinaten": {
+   "lat": 49.47785,
+   "lon": 8.4689586
+  },
+  "adresse": "Glücksteinallee 1, 68163"
+ },
+ {
+  "id": "OSM-814663159",
+  "name": "Holiday Inn Berlin City Center East - Prenzlauer Allee",
+  "ort": "Berlin",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 444.0,
+   "y": 204.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 52.5477676,
+   "lon": 13.428231
+  },
+  "adresse": "Prenzlauer Allee 169, 10409, Berlin"
+ },
+ {
+  "id": "OSM-815943265",
+  "name": "Moxy",
+  "ort": "Bremen",
+  "brand": "Moxy",
+  "pos": {
+   "x": 426.0,
+   "y": 391.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 96,
+  "koordinaten": {
+   "lat": 53.0852433,
+   "lon": 8.7819817
+  },
+  "adresse": "An der Reeperbahn 14, 28217, Bremen"
+ },
+ {
+  "id": "OSM-8292458001",
+  "name": "Holiday Inn Express",
+  "ort": "Sindelfingen",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 640.0,
+   "y": 246.0
+  },
+  "region": 4,
+  "obg": "D08",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 48.7060618,
+   "lon": 9.0173201
+  },
+  "adresse": "Neckarstraße 44, 71065, Sindelfingen"
+ },
+ {
+  "id": "OSM-831375024",
+  "name": "Radisson Hotel Berlin Charlottenburg",
+  "ort": "Berlin",
+  "brand": "Radisson",
+  "pos": {
+   "x": 637.0,
+   "y": 194.0
+  },
+  "region": 1,
+  "obg": "D08",
+  "preisNacht": 98,
+  "koordinaten": {
+   "lat": 52.506433,
+   "lon": 13.3064175
+  },
+  "adresse": "Kantstraße 111a, 10627, Berlin"
+ },
+ {
+  "id": "OSM-833051131",
+  "name": "Moxy Dresden Neustadt",
+  "ort": "Dresden",
+  "brand": "Moxy",
+  "pos": {
+   "x": 51.0,
+   "y": 101.0
+  },
+  "region": 3,
+  "obg": "D01",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 51.0659028,
+   "lon": 13.7434013
+  },
+  "adresse": "Dr.-Friedrich-Wolf-Straße 8, 01097, Dresden"
+ },
+ {
+  "id": "OSM-835798168",
+  "name": "Hotel Rebstock",
+  "ort": "Würzburg",
+  "brand": "Best Western Premier",
+  "pos": {
+   "x": 84.0,
+   "y": 354.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 84,
+  "koordinaten": {
+   "lat": 49.7905806,
+   "lon": 9.9307448
+  },
+  "adresse": "Neubaustraße 7, 97070, Würzburg"
+ },
+ {
+  "id": "OSM-839362549",
+  "name": "Courtyard by Marriott Wolfsburg",
+  "ort": "Wolfsburg",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 604.0,
+   "y": 89.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 131,
+  "koordinaten": {
+   "lat": 52.4345651,
+   "lon": 10.8110739
+  },
+  "adresse": "Allerpark 8, 38448, Wolfsburg"
+ },
+ {
+  "id": "OSM-845074098",
+  "name": "Hotel Rhön Garden",
+  "ort": "Poppenhausen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 280.0,
+   "y": 195.0
+  },
+  "region": 1,
+  "obg": "D06",
+  "preisNacht": 102,
+  "koordinaten": {
+   "lat": 50.4853985,
+   "lon": 9.9129541
+  },
+  "adresse": "Kohlstöcken 4, 36163, Poppenhausen"
+ },
+ {
+  "id": "OSM-854571107",
+  "name": "Holiday Inn Express",
+  "ort": "Rosenheim",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 118.0,
+   "y": 418.0
+  },
+  "region": 4,
+  "obg": "D09",
+  "preisNacht": 123,
+  "koordinaten": {
+   "lat": 47.8499297,
+   "lon": 12.1271608
+  },
+  "adresse": "Gießereistraße 2, 83022, Rosenheim"
+ },
+ {
+  "id": "OSM-8576511002",
+  "name": "Best Western Plus Hotel Füssen",
+  "ort": "Füssen",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 245.0,
+   "y": 261.0
+  },
+  "region": 3,
+  "obg": "D06",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 47.5721982,
+   "lon": 10.7021908
+  },
+  "adresse": "Augsburger Straße 18, 87629, Füssen"
+ },
+ {
+  "id": "OSM-858554313",
+  "name": "Moxy",
+  "ort": "Essen",
+  "brand": "Marriott",
+  "pos": {
+   "x": 121.0,
+   "y": 394.0
+  },
+  "region": 4,
+  "obg": "D09",
+  "preisNacht": 106,
+  "koordinaten": {
+   "lat": 51.4534913,
+   "lon": 7.0156272
+  },
+  "adresse": "Gildehofstraße 10, 45127, Essen"
+ },
+ {
+  "id": "OSM-858986028",
+  "name": "Best Western Hotel Kiefersfelden",
+  "ort": "Kiefersfelden",
+  "brand": "Best Western",
+  "pos": {
+   "x": 49.0,
+   "y": 399.0
+  },
+  "region": 3,
+  "obg": "D09",
+  "preisNacht": 103,
+  "koordinaten": {
+   "lat": 47.620103,
+   "lon": 12.2006609
+  },
+  "adresse": "Kaiserreich-Straße 19, 83088, Kiefersfelden"
+ },
+ {
+  "id": "OSM-86001788",
+  "name": "The Westin Grand Berlin",
+  "ort": "Berlin",
+  "brand": "Westin",
+  "pos": {
+   "x": 77.0,
+   "y": 357.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 112,
+  "koordinaten": {
+   "lat": 52.5158768,
+   "lon": 13.3886042
+  },
+  "adresse": "Friedrichstraße 158-164, 10117, Berlin"
+ },
+ {
+  "id": "OSM-86001840",
+  "name": "Hilton Berlin",
+  "ort": "Berlin",
+  "brand": "Hilton",
+  "pos": {
+   "x": 261.0,
+   "y": 361.0
+  },
+  "region": 1,
+  "obg": "D10",
+  "preisNacht": 116,
+  "koordinaten": {
+   "lat": 52.5121031,
+   "lon": 13.3925395
+  },
+  "adresse": "Anton-Wilhelm-Amo-Straße 30, 10117, Berlin"
+ },
+ {
+  "id": "OSM-86258227",
+  "name": "Holiday Inn Express Frankfurt-Messe",
+  "ort": "Frankfurt am Main",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 311.0,
+   "y": 349.0
+  },
+  "region": 2,
+  "obg": "D10",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 50.0975588,
+   "lon": 8.6460888
+  },
+  "adresse": "Gutleutstraße 296, 60327, Frankfurt am Main"
+ },
+ {
+  "id": "OSM-864657832",
+  "name": "Holiday Inn Munich - Leuchtenbergring",
+  "ort": "München",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 586.0,
+   "y": 396.0
+  },
+  "region": 3,
+  "obg": "D12",
+  "preisNacht": 123,
+  "koordinaten": {
+   "lat": 48.1355713,
+   "lon": 11.614785
+  },
+  "adresse": "Leuchtenbergring 20, 81677, München"
+ },
+ {
+  "id": "OSM-86508393",
+  "name": "Spark by Hilton Essen City Centre",
+  "ort": "Essen",
+  "brand": "Spark by Hilton",
+  "pos": {
+   "x": 303.0,
+   "y": 406.0
+  },
+  "region": 4,
+  "obg": "D10",
+  "preisNacht": 114,
+  "koordinaten": {
+   "lat": 51.4520319,
+   "lon": 7.0102797
+  },
+  "adresse": "Hachestraße 10, 45127, Essen"
+ },
+ {
+  "id": "OSM-8698089533",
+  "name": "Holiday Inn Express",
+  "ort": "Offenbach am Main",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 407.0,
+   "y": 197.0
+  },
+  "region": 0,
+  "obg": "D07",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 50.1061392,
+   "lon": 8.7550945
+  },
+  "adresse": "Berliner Straße 174, 63067, Offenbach am Main"
+ },
+ {
+  "id": "OSM-8730473793",
+  "name": "Holiday Inn Express Frankfurt Airport",
+  "ort": "Raunheim",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 574.0,
+   "y": 34.0
+  },
+  "region": 0,
+  "obg": "D04",
+  "preisNacht": 104,
+  "koordinaten": {
+   "lat": 50.0149121,
+   "lon": 8.460685
+  },
+  "adresse": " 21, 65479, Raunheim"
+ },
+ {
+  "id": "OSM-899857475",
+  "name": "Holiday Inn Express",
+  "ort": "Remscheid",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 459.0,
+   "y": 196.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 104,
+  "koordinaten": {
+   "lat": 51.1798025,
+   "lon": 7.2273733
+  },
+  "adresse": "Lenneper Straße 164, 42855, Remscheid"
+ },
+ {
+  "id": "OSM-9004824085",
+  "name": "Hampton",
+  "ort": "München",
+  "brand": "Hampton",
+  "pos": {
+   "x": 45.0,
+   "y": 91.0
+  },
+  "region": 3,
+  "obg": "D01",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 48.1334355,
+   "lon": 11.6315347
+  },
+  "adresse": "Hermann-Weinhauser-Straße 71, 81673, München"
+ },
+ {
+  "id": "OSM-9010282579",
+  "name": "Best Western Hotel Achim Bremen",
+  "ort": "Achim",
+  "brand": "Best Western",
+  "pos": {
+   "x": 586.0,
+   "y": 90.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 80,
+  "koordinaten": {
+   "lat": 53.0337299,
+   "lon": 8.9602162
+  },
+  "adresse": "Zum Klümoor 7, 28832, Achim"
+ },
+ {
+  "id": "OSM-90277599",
+  "name": "Le Méridien",
+  "ort": "Stuttgart",
+  "brand": "Le Méridien",
+  "pos": {
+   "x": 80.0,
+   "y": 208.0
+  },
+  "region": 1,
+  "obg": "D05",
+  "preisNacht": 86,
+  "koordinaten": {
+   "lat": 48.7837988,
+   "lon": 9.1889071
+  },
+  "adresse": "Willy-Brandt-Straße 30, 70173, Stuttgart"
+ },
+ {
+  "id": "OSM-909390967",
+  "name": "Marriott AC Hotel",
+  "ort": "Würzburg",
+  "brand": "Marriott",
+  "pos": {
+   "x": 271.0,
+   "y": 361.0
+  },
+  "region": 1,
+  "obg": "D10",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 49.7986677,
+   "lon": 9.9481902
+  },
+  "adresse": "Schweinfurter Straße 12, 97080, Würzburg"
+ },
+ {
+  "id": "OSM-9118444225",
+  "name": "Courtyard",
+  "ort": "",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 145.0,
+   "y": 201.0
+  },
+  "region": 2,
+  "obg": "D05",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 47.9974581,
+   "lon": 7.8437014
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-9138431876",
+  "name": "Courtyard by Marriott",
+  "ort": "",
+  "brand": "Courtyard",
+  "pos": {
+   "x": 313.0,
+   "y": 187.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 140,
+  "koordinaten": {
+   "lat": 48.2649824,
+   "lon": 11.6722216
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-9155594660",
+  "name": "Best Western Plus Hotel Erb",
+  "ort": "Vaterstetten",
+  "brand": "Best Western Plus",
+  "pos": {
+   "x": 452.0,
+   "y": 358.0
+  },
+  "region": 1,
+  "obg": "D11",
+  "preisNacht": 110,
+  "koordinaten": {
+   "lat": 48.1432779,
+   "lon": 11.7850459
+  },
+  "adresse": "Posthalterring 1, 85599, Vaterstetten"
+ },
+ {
+  "id": "OSM-917543832",
+  "name": "Best Western",
+  "ort": "Mülheim an der Ruhr",
+  "brand": "Best Western",
+  "pos": {
+   "x": 29.0,
+   "y": 335.0
+  },
+  "region": 0,
+  "obg": "D09",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 51.4295868,
+   "lon": 6.8872633
+  },
+  "adresse": "Hans-Böckler-Platz 19, 45468, Mülheim an der Ruhr"
+ },
+ {
+  "id": "OSM-92199595",
+  "name": "Holiday Inn Lübeck",
+  "ort": "Lübeck",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 680.0,
+   "y": 33.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 102,
+  "koordinaten": {
+   "lat": 53.876707,
+   "lon": 10.6931401
+  },
+  "adresse": "Travemünder Allee 3, 23568, Lübeck"
+ },
+ {
+  "id": "OSM-9233083655",
+  "name": "Moxy",
+  "ort": "Kelsterbach",
+  "brand": "Moxy",
+  "pos": {
+   "x": 689.0,
+   "y": 203.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 105,
+  "koordinaten": {
+   "lat": 50.0535775,
+   "lon": 8.5230392
+  },
+  "adresse": "Am Weiher 1, 65451, Kelsterbach"
+ },
+ {
+  "id": "OSM-92499688",
+  "name": "Hilton Heidelberg",
+  "ort": "Heidelberg",
+  "brand": "Hilton",
+  "pos": {
+   "x": 588.0,
+   "y": 185.0
+  },
+  "region": 0,
+  "obg": "D08",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 49.4065299,
+   "lon": 8.6919727
+  },
+  "adresse": "Kurfürsten-Anlage 1, 69115, Heidelberg"
+ },
+ {
+  "id": "OSM-932956511",
+  "name": "Moxy Hotel",
+  "ort": "Simmern/hunsrück",
+  "brand": "Moxy",
+  "pos": {
+   "x": 101.0,
+   "y": 249.0
+  },
+  "region": 4,
+  "obg": "D05",
+  "preisNacht": 125,
+  "koordinaten": {
+   "lat": 49.9803643,
+   "lon": 7.5216953
+  },
+  "adresse": "An der Bleiche 7, 55469, Simmern/Hunsrück"
+ },
+ {
+  "id": "OSM-93331646",
+  "name": "aloft",
+  "ort": "München",
+  "brand": "Aloft",
+  "pos": {
+   "x": 228.0,
+   "y": 106.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 108,
+  "koordinaten": {
+   "lat": 48.1389312,
+   "lon": 11.5590331
+  },
+  "adresse": "Bayerstraße 37, 80335, München"
+ },
+ {
+  "id": "OSM-935714925",
+  "name": "Holiday Inn Express",
+  "ort": "Fulda",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 683.0,
+   "y": 51.0
+  },
+  "region": 2,
+  "obg": "D04",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 50.5468316,
+   "lon": 9.6730452
+  },
+  "adresse": "Bardostraße 4, 36037, Fulda"
+ },
+ {
+  "id": "OSM-93637153",
+  "name": "Holiday Inn Express",
+  "ort": "Schwabach",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 413.0,
+   "y": 411.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 49.3225867,
+   "lon": 11.0426586
+  },
+  "adresse": "Wendelsteiner Straße 4, 91126, Schwabach"
+ },
+ {
+  "id": "OSM-939345878",
+  "name": "Holiday Inn Express",
+  "ort": "Düsseldorf",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 590.0,
+   "y": 250.0
+  },
+  "region": 3,
+  "obg": "D08",
+  "preisNacht": 95,
+  "koordinaten": {
+   "lat": 51.2837901,
+   "lon": 6.7832731
+  },
+  "adresse": "E-Plus-Straße 3, 40472, Düsseldorf"
+ },
+ {
+  "id": "OSM-943947520",
+  "name": "Best Western Hotel Frankfurt Airport Neu-Isenburg",
+  "ort": "Neu-isenburg",
+  "brand": "Best Western",
+  "pos": {
+   "x": 219.0,
+   "y": 193.0
+  },
+  "region": 0,
+  "obg": "D06",
+  "preisNacht": 100,
+  "koordinaten": {
+   "lat": 50.0501893,
+   "lon": 8.7005327
+  },
+  "adresse": "Herzogstraße 61-63, 63263, Neu-Isenburg"
+ },
+ {
+  "id": "OSM-944662492",
+  "name": "Hampton by Hilton Regensburg",
+  "ort": "Regensburg",
+  "brand": "Hampton",
+  "pos": {
+   "x": 319.0,
+   "y": 197.0
+  },
+  "region": 2,
+  "obg": "D06",
+  "preisNacht": 129,
+  "koordinaten": {
+   "lat": 49.0180297,
+   "lon": 12.1176606
+  },
+  "adresse": "Johanna-Dachs-Straße 10, 93055, Regensburg"
+ },
+ {
+  "id": "OSM-9492257619",
+  "name": "Candlewood Suites by IHG",
+  "ort": "Berlin",
+  "brand": "Candlewood Suites by IHG",
+  "pos": {
+   "x": 452.0,
+   "y": 358.0
+  },
+  "region": 1,
+  "obg": "D11",
+  "preisNacht": 120,
+  "koordinaten": {
+   "lat": 52.5198579,
+   "lon": 13.3263718
+  },
+  "adresse": "Franklinstraße 25, 10587, Berlin"
+ },
+ {
+  "id": "OSM-95421952",
+  "name": "Best Western Hotel Der Föhrenhof",
+  "ort": "Hannover",
+  "brand": "Best Western",
+  "pos": {
+   "x": 437.0,
+   "y": 205.0
+  },
+  "region": 1,
+  "obg": "D07",
+  "preisNacht": 87,
+  "koordinaten": {
+   "lat": 52.4135405,
+   "lon": 9.8254533
+  },
+  "adresse": "Kirchhorster Straße 22, 30659, Hannover"
+ },
+ {
+  "id": "OSM-95536839",
+  "name": "Best Western Hotel Breitbach",
+  "ort": "Ratingen",
+  "brand": "Best Western",
+  "pos": {
+   "x": 478.0,
+   "y": 99.0
+  },
+  "region": 4,
+  "obg": "D03",
+  "preisNacht": 81,
+  "koordinaten": {
+   "lat": 51.2941366,
+   "lon": 6.8424048
+  },
+  "adresse": "Stadionring 1, 40878, Ratingen"
+ },
+ {
+  "id": "OSM-959823460",
+  "name": "Holiday Inn Express Düsseldorf",
+  "ort": "",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 503.0,
+   "y": 201.0
+  },
+  "region": 2,
+  "obg": "D07",
+  "preisNacht": 92,
+  "koordinaten": {
+   "lat": 51.2218033,
+   "lon": 6.8028493
+  },
+  "adresse": "Moskauer Straße 30, 40227"
+ },
+ {
+  "id": "OSM-9609512532",
+  "name": "Hampton by Hilton Munich City North",
+  "ort": "München",
+  "brand": "Hampton",
+  "pos": {
+   "x": 427.0,
+   "y": 111.0
+  },
+  "region": 3,
+  "obg": "D03",
+  "preisNacht": 134,
+  "koordinaten": {
+   "lat": 48.1898025,
+   "lon": 11.585307
+  },
+  "adresse": "Ingolstädter Straße 44, 80807, München"
+ },
+ {
+  "id": "OSM-9669613329",
+  "name": "Holiday Inn Express",
+  "ort": "Potsdam",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 25.0,
+   "y": 325.0
+  },
+  "region": 0,
+  "obg": "D09",
+  "preisNacht": 126,
+  "koordinaten": {
+   "lat": 52.3980102,
+   "lon": 13.0619916
+  },
+  "adresse": "Am Kanal 15, 14467, Potsdam"
+ },
+ {
+  "id": "OSM-96723477",
+  "name": "Hotel Bochum Wattenscheid Affiliated By Meliá",
+  "ort": "Bochum",
+  "brand": "Meliá",
+  "pos": {
+   "x": 404.0,
+   "y": 31.0
+  },
+  "region": 0,
+  "obg": "D03",
+  "preisNacht": 109,
+  "koordinaten": {
+   "lat": 51.4822251,
+   "lon": 7.1273734
+  },
+  "adresse": "Josef-Haumann-Straße 1, 44866, Bochum"
+ },
+ {
+  "id": "OSM-9705304192",
+  "name": "JW Marriott Hotel Frankfurt",
+  "ort": "",
+  "brand": "JW Marriott",
+  "pos": {
+   "x": 668.0,
+   "y": 182.0
+  },
+  "region": 2,
+  "obg": "D08",
+  "preisNacht": 128,
+  "koordinaten": {
+   "lat": 50.114955,
+   "lon": 8.6807695
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-973122073",
+  "name": "Hotel Indigo Dresden - Wettiner Platz",
+  "ort": "Dresden",
+  "brand": "Hotel Indigo",
+  "pos": {
+   "x": 248.0,
+   "y": 91.0
+  },
+  "region": 3,
+  "obg": "D02",
+  "preisNacht": 118,
+  "koordinaten": {
+   "lat": 51.0529636,
+   "lon": 13.7244598
+  },
+  "adresse": "Wettiner Platz 1, 01067, Dresden"
+ },
+ {
+  "id": "OSM-9737456515",
+  "name": "Best Western Kaiserslautern",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 137.0,
+   "y": 341.0
+  },
+  "region": 2,
+  "obg": "D09",
+  "preisNacht": 94,
+  "koordinaten": {
+   "lat": 49.431574,
+   "lon": 7.7818147
+  },
+  "adresse": ""
+ },
+ {
+  "id": "OSM-9836277343",
+  "name": "Sure Hotel by Best Western Bad Dürrheim",
+  "ort": "Bad Dürrheim",
+  "brand": "Sure Hotel",
+  "pos": {
+   "x": 98.0,
+   "y": 364.0
+  },
+  "region": 1,
+  "obg": "D09",
+  "preisNacht": 97,
+  "koordinaten": {
+   "lat": 48.0177773,
+   "lon": 8.5342416
+  },
+  "adresse": "Luisenstraße 8, 78073, Bad Dürrheim"
+ },
+ {
+  "id": "OSM-98480094",
+  "name": "Holiday Inn Express Hamburg City Centre",
+  "ort": "Hamburg",
+  "brand": "Holiday Inn Express",
+  "pos": {
+   "x": 386.0,
+   "y": 340.0
+  },
+  "region": 0,
+  "obg": "D11",
+  "preisNacht": 115,
+  "koordinaten": {
+   "lat": 53.5625572,
+   "lon": 10.0321278
+  },
+  "adresse": "Lübecker Straße 109, 22087, Hamburg"
+ },
+ {
+  "id": "OSM-9862391300",
+  "name": "moxy Düsseldorf City",
+  "ort": "Düsseldorf",
+  "brand": "Moxy",
+  "pos": {
+   "x": 55.0,
+   "y": 399.0
+  },
+  "region": 3,
+  "obg": "D09",
+  "preisNacht": 128,
+  "koordinaten": {
+   "lat": 51.222691,
+   "lon": 6.7872756
+  },
+  "adresse": "Oststraße 86, 40210, Düsseldorf"
+ },
+ {
+  "id": "OSM-992469945",
+  "name": "Loftstyle Hotel",
+  "ort": "Eningen Unter Achalm",
+  "brand": "Best Western",
+  "pos": {
+   "x": 417.0,
+   "y": 407.0
+  },
+  "region": 3,
+  "obg": "D11",
+  "preisNacht": 86,
+  "koordinaten": {
+   "lat": 48.478631,
+   "lon": 9.2522896
+  },
+  "adresse": "Mühleweg 7, 72800, Eningen unter Achalm"
+ },
+ {
+  "id": "OSM-993680643",
+  "name": "Holiday Inn Hamburg - City Nord",
+  "ort": "Hamburg",
+  "brand": "Holiday Inn",
+  "pos": {
+   "x": 578.0,
+   "y": 344.0
+  },
+  "region": 0,
+  "obg": "D12",
+  "preisNacht": 124,
+  "koordinaten": {
+   "lat": 53.6012558,
+   "lon": 10.0279215
+  },
+  "adresse": "Kapstadtring 2a, 22297, Hamburg"
+ },
+ {
+  "id": "OSM-995476055",
+  "name": "Atrium",
+  "ort": "",
+  "brand": "Best Western",
+  "pos": {
+   "x": 329.0,
+   "y": 332.0
+  },
+  "region": 2,
+  "obg": "D10",
+  "preisNacht": 89,
+  "koordinaten": {
+   "lat": 48.1362674,
+   "lon": 11.5574194
+  },
+  "adresse": "Landwehrstraße 59"
+ },
+ {
+  "id": "OSM-99848195",
+  "name": "Best Western Hotel Peine Salzgitter",
+  "ort": "Peine",
+  "brand": "Best Western",
+  "pos": {
+   "x": 606.0,
+   "y": 99.0
+  },
+  "region": 3,
+  "obg": "D04",
+  "preisNacht": 93,
+  "koordinaten": {
+   "lat": 52.3389693,
+   "lon": 10.2373778
+  },
+  "adresse": "Ammerweg 1, 31228, Peine"
+ },
+ {
+  "id": "OSM-9999071320",
+  "name": "Moxy Frankfurt Eschborn",
+  "ort": "",
+  "brand": "Moxy",
+  "pos": {
+   "x": 507.0,
+   "y": 351.0
+  },
+  "region": 2,
+  "obg": "D11",
+  "preisNacht": 96,
+  "koordinaten": {
+   "lat": 50.1318696,
+   "lon": 8.5676788
+  },
+  "adresse": ""
  }
 ]
