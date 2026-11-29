@@ -172,3 +172,6 @@
 
 - [17:05] "Dann merge bitte und geh zum nächsten Punkt über"
   → Ergebnis: T21 fast-forward gemerged (main 136/136 grün); T25 umgesetzt — anreicherung.js mit Demo-KPIs (Durchlaufquote, Mehrmarken, Standorttyp), Potenzial-Angabe und 3 SVG-Demo-Avataren im Briefing; Suite 142/142, Branch feature/t25-haendler-anreicherung
+
+- [17:20] "Ich habe das Dokument DACH_Hoteltexport_OverpassTurbo in den Ordner Hotels kopiert. Kannst du das nutzen? Der Tab Output beinhaltet die CSV Daten"
+  → Ergebnis: tools/import_hotels_overpass.py — 418 deutsche OSM-Hotels aus dem Overpass-Export (DE-Filter dreistufig, Dubletten raus), kombiniert mit der Accor-Basis auf 760 Häuser; Positionsformel als baue_position() extrahiert (byte-identisch verifiziert); Suite 143/143
