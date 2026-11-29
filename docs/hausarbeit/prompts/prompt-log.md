@@ -175,3 +175,6 @@
 
 - [17:20] "Ich habe das Dokument DACH_Hoteltexport_OverpassTurbo in den Ordner Hotels kopiert. Kannst du das nutzen? Der Tab Output beinhaltet die CSV Daten"
   → Ergebnis: tools/import_hotels_overpass.py — 418 deutsche OSM-Hotels aus dem Overpass-Export (DE-Filter dreistufig, Dubletten raus), kombiniert mit der Accor-Basis auf 760 Häuser; Positionsformel als baue_position() extrahiert (byte-identisch verifiziert); Suite 143/143
+
+- [17:45] "Die Planung soll mit einer echten Karte rechnen. Alles andere macht keinen Sinn. Was braucht es dafür?"
+  → Ergebnis: Entscheidungen (PLZ-Genauigkeit, OSRM + Cache) + Infrastruktur P1–P3: plz-zentren-geo.json (8.298 echte PLZ-Zentroiden), baue_routing_matrix.py (OSRM-Table, Testregion Regensburg: median 39/p95 68 min), geo-routing-adapter.js (Interface-identisch, Haversine-Fallback); Spec + T28 angelegt; Suite 149/149
