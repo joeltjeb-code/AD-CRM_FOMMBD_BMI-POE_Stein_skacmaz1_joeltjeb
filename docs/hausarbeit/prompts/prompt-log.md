@@ -163,3 +163,9 @@
 
 - [Nachtabschluss] "1) Git-Init prüfen 2) Merge-Konflikte prüfen 3) add+commit 4) detaillierte Code-Doku und Prozesserklärung von heute in neuem Textfile mit Aktuelldatum-Titel"
   → Ergebnis: Git initialisiert (origin = github.com/joeltjeb-code/AD-CRM_FOMMBD_BMI-POE_Stein_skacmaz1_joeltjeb), kein Konflikt, Working Tree committed; Prozessdoku in docs/hausarbeit/process/2026-11-22-22-19-actions.md
+
+- [16:45] Besprechungsnotizen aus dem Expertengespräch mit der Außendienstlerin (Doris) gegeben: Planungsgrenzen (Absagen, Dummy-Fahrzeiten → Excel-Reporting), Fokuspartner-Logik über Durchgänge (~2.500+ → 4–6 Wochen-Rhythmus) + individuelle Einschätzung, montags-Vorbereitung, Reporting-Vergleich, „Newsletter“-Themenübersicht, Nachbereitungsmail mit Themenblöcken, Gesprächsaufzeichnung (Datenschutz/Akzeptanz/Sprechererkennung offen). Plus Ideen der Teampartnerin: Durchlaufquote/Mehrmarken/Standorttyp als KPIs, 3 Demo-Kontakt-Fotos, Potenzial-Anzeige.
+  → Ergebnis: Anforderungsdoku docs/hausarbeit/berichte/2026-11-29-expertengespraech-doris-anforderungen.md; Tasks T21–T27 in AGENTS.md angelegt (T21 ersetzt die Prio-Listen-Idee); Tagesdatei + Prompt-Log aktualisiert
+
+- [16:50] "Fang mit T21 an. Ich habe nur knapp 30 Minuten in dieser Session"
+  → Ergebnis: Fokuspartner-Priorisierung in app/planung/auswahl.js — kadenzTage(): ab ~2.500 Durchgängen 40 Tage (4–6 Wochen), intensitaet-Override (hoch/niedrig), Legacy prio kompatibel; Fälligkeits-Sortierung mit Durchgänge-Tiebreak; Suite 136/136 grün, Smoke gegen echte 972er-Basis ok
