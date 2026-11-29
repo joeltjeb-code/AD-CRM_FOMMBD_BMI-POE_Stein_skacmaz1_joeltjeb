@@ -1,5 +1,24 @@
-export const KADENZ = { standard: 85, prio: 40 };
+export const KADENZ = { standard: 85, prio: 40, fokus: 40, niedrig: 120 };
+// Fokuspartner laut Expertengespräch (29.11.): ab ~2.500 Durchgängen
+// Besuchsrhythmus 4–6 Wochen → 40 Tage.
+export const SCHWELLE_FOKUS = 2500;
 export const PRO_WOCHE = 12;
+
+// Besuchskadenz in Tagen je Händler:
+// 1. Manuelles Override intensitaet ('hoch' | 'niedrig') — die Einschätzung
+//    aus den Gesprächen schlägt die reine Größenklasse (Expertenlogik T21).
+// 2. Durchgänge ab SCHWELLE_FOKUS → Fokus-Kadenz (4–6 Wochen).
+// 3. Legacy prio:true → Fokus-Kadenz.
+// 4. Sonst Standard (85 Tage).
+export function kadenzTage(h) {
+  const intensitaet = (h?.intensitaet ?? '').toString().trim().toLowerCase();
+  if (intensitaet === 'hoch') return KADENZ.fokus;
+  if (intensitaet === 'niedrig') return KADENZ.niedrig;
+  const durchgaenge = Number(h?.durchgaenge ?? 0);
+  if (Number.isFinite(durchgaenge) && durchgaenge >= SCHWELLE_FOKUS) return KADENZ.fokus;
+  if (h?.prio === true) return KADENZ.prio;
+  return KADENZ.standard;
+}
 
 // Planung nur über das gewählte Oberbetriebsgebiet (OBG).
 // Ohne Auswahl (leer/null) bleiben alle Händler im Horizont.
@@ -20,7 +39,7 @@ export function tageSeitBesuch(h, heuteIso) {
 }
 
 export function istFaellig(h, heuteIso) {
-  return tageSeitBesuch(h, heuteIso) >= (h.prio ? KADENZ.prio : KADENZ.standard);
+  return tageSeitBesuch(h, heuteIso) >= kadenzTage(h);
 }
 
 export function faelligeKandidaten(haendler, heuteIso) {
@@ -29,6 +48,7 @@ export function faelligeKandidaten(haendler, heuteIso) {
     .map((h) => ({ ...h, faelligRang: tageSeitBesuch(h, heuteIso) }))
     .sort((a, b) =>
       b.faelligRang - a.faelligRang
+      || (Number(b.durchgaenge ?? 0) || 0) - (Number(a.durchgaenge ?? 0) || 0)
       || (b.prio === true) - (a.prio === true)
       || a.id.localeCompare(b.id)
     ).map(({ faelligRang, ...h }) => h);
