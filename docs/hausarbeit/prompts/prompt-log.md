@@ -181,3 +181,10 @@
 
 - [18:00] "Ich habe die Word Amex Platinum Hotelbenefits in den Hotels Ordner hochgeladen ... Bitte baue ins Frontend einen anwählbaren Button ein, dass der Nutzer eine Amex Platinum hat und wenn der angewählt ist werden die Hotels entsprechend der Benefits nochmal anders gewichtet falls es Vorteile bringt"
   → Ergebnis: app/planung/amex.js (Programm-Mapping nach Benefits-Tabelle inkl. Ausschlüssen, wirksamer Preis), Toggle in den Einstellungen, Amex-Hinweis in der ÜN-Zeile des Plans; 282/760 Hotels mit Vorteil; Suite 156/156
+
+## 2026-11-30
+- [10:05] "Hast du schon die Tagesdatei erstellt und die Dokumentation gestartet?"
+  → Ergebnis: Tagesdatei 2026-11-30.md angelegt (Session-Start-Checkliste), Prompt-Log geprüft (vorhanden), Stand der letzten Session (29.11.) referenziert, offene Aufgaben (T20 als Geo-Blocker, T28 P4/P5, T22–T27, Push) notiert
+
+- [10:07] "Ich habe die neue Datei DEU_AFSB List_DIDexport im Ordner Betreuungslisten hochgeladen. Das sind echte Daten und sollten bitte nicht in GitHub für jeden Nutzer einsehbar sein. Damit können wir auch die alten Dummy Daten löschen, wenn sie keinen Mehrwert mehr bringen"
+  → Ergebnis: T20 umgesetzt — Git-Schutz zuerst (.gitignore + git rm --cached haendler.json), Import-Skript auf DID-Export erweitert (echte Koordinaten → geoPos/geoKey, echte Geografie in OBG-Blöcke projiziert), 970 Händler importiert (156/156 grün, Smoke D01 ok), Dummy_Data gelöscht

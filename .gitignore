@@ -22,3 +22,8 @@ FOM_Data/
 # Vibe Session-Scratchpad
 unified_harness_scratchpad/
 Dummy_Data/
+
+# Echte Händlerdaten (kundeneigen, nur lokal — niemals committen/pushen)
+daten/haendler.json
+daten/betreuungslisten/*AFSB*
+daten/geo-projektion.json
