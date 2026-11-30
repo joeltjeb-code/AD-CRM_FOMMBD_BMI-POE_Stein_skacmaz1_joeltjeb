@@ -191,3 +191,12 @@
 
 - [10:35] Fragen-/Aufgaben-Block: GitHub-Sicherheit der AFSB-Liste verifizieren; Nutzung vom anderen Laptop mit gleichem Account; "Warum laufen die Hotels noch nicht auf ihren echten Geo Positionen? Die sollten ja vorliegen."; Dummy-XLSX in Betreuungslisten löschen oder Mehrwert + Relikte; "gibt es eine realistische Fahrtdauer zwischen Betrieben auf Basis von Straßendaten oder ist das Luftlinie?"; Short Name im Frontend (Fallback Legal Entity); Händlergruppen (z. B. Emil Frey) sichtbar; Multibrand kennzeichnen (+ Frage Brand-PNGs in der Kachel)
   → Ergebnis: T28 P4 komplett — hotels-geo-Overlay (OBG per nächstem Händler, echte Projektion), 12 OSRM-Matrizen je OBG (gitignored), Geo-Routing-Auswahl in app.js (echte Straßenzeiten), Heimat über echte PLZ-Zentroiden; Frontend: Short-Name-Anzeige, Gruppen- und MM-Badges, echte Marken im Briefing-KPI; 2 Dummy-XLSX gelöscht; Suite 170/170
+
+- [14:55] "Warum sollte ich Rainbow CSV installieren. Was ist der Mehrwert?"
+  → Ergebnis: beantwortet — Spaltenfarben/Stichproben für CSVs (Accor-Export), kein Muss, XLSX unberührt, am Projekt ändert sich nichts
+
+- [15:00] "Kannst du den Port bitte einmal aktivieren" / [15:10] "Kannst du den Port bitte wieder aktivieren. Er hat sich in der Zwischenzeit einmal abgeschaltet"
+  → Ergebnis: `python3 -m http.server 8000` als abgekoppelter Prozess gestartet und verifiziert (App + Daten + Matrizen HTTP 200); Ursache des Abschaltens: Codespace-Idle-Stop räumt Prozesse weg — Neustart ist Einzeiler
+
+- [18:25] "Feierabend"
+  → Ergebnis: Feierabend-Zusammenfassung im Tagebuch, Prozess-Doku (2026-11-30-18-25-actions.md), Git-Check (keine Konflikte, echte Daten gitignored), Abschluss-Commit
