@@ -22,6 +22,9 @@ export function baueBriefing({ haendlerStamm, akte, kpi, heute }) {
       ? `ja (${anreicherung.mehrmarkenName})` : 'nein' },
     { titel: 'Standorttyp', wert: anreicherung.standorttyp },
     { titel: 'Potenzial', wert: anreicherung.potenzial },
+    ...(haendlerStamm.haendlergruppe
+      ? [{ titel: 'Händlergruppe', wert: haendlerStamm.haendlergruppe }]
+      : []),
   );
 
   const pflichthemen = [];

@@ -1,6 +1,7 @@
 // Reine Helper für die Einstellungs-UI (renderbar ohne DOM, testbar in node).
 // OBG = Oberbetriebsgebiet; Werte D01–D12 im Marktnummern-Schema (ausgedacht).
 import { kalenderwoche } from './format.js';
+import { posAusGeoKontext, geoKoordFuer } from '../adapter/geo-projektion.js';
 
 export function obgOptionen() {
   return Array.from({ length: 12 }, (_, i) => {
@@ -42,11 +43,22 @@ export function setzePlzZentren(daten) {
   plzZentrenTabelle = daten?.zonen ?? null;
 }
 
+// Echte Geografie (T28 P4, lokal/gitignored): echte PLZ-Zentroiden +
+// OBG-Projektionsparameter. Fehlt beides (Repo-Klon), rechnet posAusPlz
+// weiter in der Demo-Welt.
+let geoKontext = null;
+export function setzeGeoKontext(kontext) {
+  geoKontext = kontext ?? null;
+}
+
 function plzFormat(zahl, modul, streu) { return zahl % modul - streu; }
 
 export function posAusPlz(plz, obg = 'D01') {
   const plzNorm = String(plz ?? '').trim();
   const gebiet = (/^D\d{1,2}/.exec(String(obg ?? '')) ?? ['D01'])[0];
+  // Echte Geografie vorziehen — vorhanden, wenn die lokalen Geo-Dateien da sind
+  const geo = posAusGeoKontext(geoKontext, plzNorm, gebiet);
+  if (geo) return geo;
   const eintrag = plzZentrenTabelle?.[gebiet]?.[plzNorm];
   if (eintrag?.x !== undefined) return { x: eintrag.x, y: eintrag.y };
   return posAusPlzFunktion(plzNorm, gebiet);
@@ -75,6 +87,16 @@ export function heimatAusEingabe({ name, plz } = {}, fallback = {}, obg) {
     pos: fallback.pos ?? posAusPlz('93047', obg ?? 'D01'),
   };
   if (basis.plz) basis.pos = posAusPlz(basis.plz, obg ?? 'D01');
+  // Echte Geografie: geoKey/geoPos für den Geo-Routing-Adapter mitführen,
+  // wenn die PLZ einen echten Zentroiden hat
+  const geoKoord = geoKoordFuer(geoKontext, basis.plz);
+  if (geoKoord) {
+    basis.geoKey = basis.plz;
+    basis.geoPos = geoKoord;
+  } else {
+    delete basis.geoKey;
+    delete basis.geoPos;
+  }
   return basis;
 }
 

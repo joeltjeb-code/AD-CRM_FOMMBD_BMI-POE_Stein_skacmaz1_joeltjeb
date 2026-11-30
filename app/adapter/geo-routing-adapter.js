@@ -22,6 +22,7 @@ export async function ladeRoutingMatrix(obg, opts = {}) {
 export function erstelleGeoRouting(matrix, opts = {}) {
   const kmh = opts.kmh ?? 65;
   const staupufferMin = opts.staupufferMin ?? 6;
+  const bevAufschlagMin = opts.bevAufschlagMin ?? 0;
   const index = new Map((matrix?.punkte ?? []).map((p, i) => [p.key, i]));
 
   const haversineKm = (a, b) => {
@@ -34,7 +35,11 @@ export function erstelleGeoRouting(matrix, opts = {}) {
     return 2 * R * Math.asin(Math.sqrt(s)) * 1.25; // + Straßenfaktor
   };
 
-  const fahrzeitAusKm = (km) => Math.ceil((km / kmh) * 60) + staupufferMin;
+  // Ohne geoPos (z. B. Heimat-PLZ ohne Zentroid): Näherung aus der Canvas-
+  // Position mit demselben Straßenfaktor — nur Notausgang, kein Normalfall.
+  const posFallbackKm = (a, b) => Math.hypot(a.x - b.x, a.y - b.y) * 1.25;
+
+  const fahrzeitAusKm = (km) => Math.ceil((km / kmh) * 60) + staupufferMin + bevAufschlagMin;
 
   return {
     hatMatrix: index.size > 0,
@@ -42,13 +47,15 @@ export function erstelleGeoRouting(matrix, opts = {}) {
       const i = index.get(a.geoKey);
       const j = index.get(b.geoKey);
       if (i != null && j != null) return matrix.km[i][j];
-      return Math.round(haversineKm(a.geoPos, b.geoPos) * 10) / 10;
+      if (a.geoPos && b.geoPos) return Math.round(haversineKm(a.geoPos, b.geoPos) * 10) / 10;
+      return Math.round(posFallbackKm(a, b) * 10) / 10;
     },
     fahrzeitMin: (a, b) => {
       const i = index.get(a.geoKey);
       const j = index.get(b.geoKey);
       if (i != null && j != null) return matrix.minuten[i][j];
-      return fahrzeitAusKm(haversineKm(a.geoPos, b.geoPos));
+      if (a.geoPos && b.geoPos) return fahrzeitAusKm(haversineKm(a.geoPos, b.geoPos));
+      return fahrzeitAusKm(posFallbackKm(a, b));
     },
   };
 }

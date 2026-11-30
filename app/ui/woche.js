@@ -1,10 +1,10 @@
 import { farbeFuer } from '../wissensbasis/farbcodierung.js';
-import { kachelLabel } from './kachel-label.js';
+import { kachelLabel, kachelBadges } from './kachel-label.js';
 import { hndNummer, kalenderwoche } from './format.js';
 
 export function renderePlanraster(container, plan, {
   onMove, onBefehl, onWaehl,
-  haendlerVerlauf = {}, haendlerNamen = {}, heute, abwesenheiten = {},
+  haendlerVerlauf = {}, haendlerNamen = {}, haendlerMerkmal = {}, heute, abwesenheiten = {},
 }) {
   const gruende = abwesenheiten.gruende ?? {};
   const teile = [];
@@ -25,7 +25,7 @@ export function renderePlanraster(container, plan, {
         <h3>${kopf}</h3>
         <ul>${(tag.termine ?? []).map((x, si) =>
           `<li draggable="${tag.abgewaehlt ? 'false' : 'true'}" class="farbe-${farbeFuer(haendlerVerlauf[x.haendlerId] ?? null, heute)}" data-id="${x.haendlerId}" data-woche="${wi}" data-tag="${ti}" data-slot="${si}">
-             ${x.start}–${x.ende} ${kachelLabel(haendlerNamen[x.haendlerId], hndNummer(x.haendlerId))}</li>`).join('')}
+             ${x.start}–${x.ende} ${kachelLabel(haendlerNamen[x.haendlerId], hndNummer(x.haendlerId))} ${kachelBadges(haendlerMerkmal[x.haendlerId])}</li>`).join('')}
         ${tag.leer ? `<li class="leer">${tag.abgewaehlt ? 'abgew&auml;hlt &ndash; kein Auftrag' : 'kein Auftrag'}</li>` : ''}
         </ul>
         ${tag.abgewaehlt ? '' : `<p>&Uuml;bernachtung: ${tag.uebernachtung?.art === 'hotel'

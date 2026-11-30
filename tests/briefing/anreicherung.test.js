@@ -34,6 +34,25 @@ test('anreicherungFuer: Kontakt-Foto aus den 3 Demo-Avataren', () => {
   assert.ok(DEMO_FOTOS.includes(a.kontaktFoto));
 });
 
+test('anreicherungFuer: echte Marken aus der Betreuungsliste schlagen die Demo-Ableitung (T20)', () => {
+  const echt = anreicherungFuer({ ...H, andereMarken: ['Ford', 'Dacia', 'Kia'] });
+  assert.equal(echt.mehrmarken, true);
+  assert.equal(echt.mehrmarkenName, 'Ford, Dacia, Kia');
+  // leere echte Liste → Demo-Verhalten unverändert
+  const ohne = anreicherungFuer({ ...H, andereMarken: [] });
+  assert.equal(typeof ohne.mehrmarken, 'boolean');
+  if (ohne.mehrmarken) assert.ok(!['Ford'].includes(ohne.mehrmarkenName));
+});
+
+test('baueBriefing: echte Händlergruppe landet im KPI-Block', () => {
+  const b = baueBriefing({ haendlerStamm: { ...H, haendlergruppe: 'Emil Frey' }, akte: { stammdaten: {} }, kpi: null, heute: '2026-11-30' });
+  const gruppe = b.kpiBlock.find((k) => k.titel === 'Händlergruppe');
+  assert.ok(gruppe, 'Gruppe im KPI-Block');
+  assert.equal(gruppe.wert, 'Emil Frey');
+  const b2 = baueBriefing({ haendlerStamm: H, akte: { stammdaten: {} }, kpi: null, heute: '2026-11-30' });
+  assert.ok(!b2.kpiBlock.some((k) => k.titel === 'Händlergruppe'), 'kein Gruppen-Eintrag ohne Gruppe');
+});
+
 test('baueBriefing: Anreicherung landet im KPI-Block und am Kontakt', () => {
   const b = baueBriefing({ haendlerStamm: H, akte: { stammdaten: {} }, kpi: null, heute: '2026-11-29' });
   const titel = b.kpiBlock.map((k) => k.titel).join('|');

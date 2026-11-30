@@ -27,3 +27,5 @@ Dummy_Data/
 daten/haendler.json
 daten/betreuungslisten/*AFSB*
 daten/geo-projektion.json
+daten/hotels-geo.json
+daten/routing-cache/D*.json

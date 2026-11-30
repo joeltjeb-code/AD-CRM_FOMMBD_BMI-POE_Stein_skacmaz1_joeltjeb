@@ -30,12 +30,17 @@ export function anreicherungFuer(haendlerStamm) {
   const h = hash(haendlerStamm.id ?? haendlerStamm.name ?? '');
   const durchgaenge = Number(haendlerStamm.durchgaenge ?? 800);
   const quote = 35 + (h % 51); // 35–85 %
-  const mehrmarken = (h >> 7) % 2 === 0;
+  // Echte Daten (T20) schlagen die Demo-Ableitung: wer "Other Brands" in der
+  // Betreuungsliste hat, ist nachweislich Multibrand — inkl. echter Markenliste.
+  const echteMarken = Array.isArray(haendlerStamm.andereMarken) ? haendlerStamm.andereMarken : [];
+  const mehrmarken = echteMarken.length > 0 || (h >> 7) % 2 === 0;
   const potenzialTsd = Math.round((durchgaenge * 4 + (h % 900)) / 1000); // wächst mit Durchgängen
   return {
     durchlaufquote: quote,
     mehrmarken,
-    mehrmarkenName: mehrmarken ? wertAus(MARKEN, h >> 3) : null,
+    mehrmarkenName: mehrmarken
+      ? (echteMarken.length ? echteMarken.join(', ') : wertAus(MARKEN, h >> 3))
+      : null,
     standorttyp: wertAus(STANDORTE, h >> 11),
     potenzial: `ca. ${potenzialTsd}.000 €/Jahr`,
     kontaktFoto: DEMO_FOTOS[h % DEMO_FOTOS.length],

@@ -1,4 +1,6 @@
 import { erstelleDemoRouting } from './adapter/routing-adapter.js';
+import { ladeRoutingMatrix, erstelleGeoRouting } from './adapter/geo-routing-adapter.js';
+import { mergeHotelOverlay } from './adapter/hotel-overlay.js';
 import { erstelleSpeicher } from './adapter/speicher-adapter.js';
 import { planeWochen, frischauf, hotelsFuerObg } from './planung/planer.js';
 import { istPlanGueltig } from './planung/validierung.js';
@@ -6,7 +8,7 @@ import { besteEinsattposition } from './planung/reihenfolge.js';
 import { filtereNachObg } from './planung/auswahl.js';
 import { parseBefehl, wendeAn } from './planung/befehle.js';
 import { renderePlanraster } from './ui/woche.js';
-import { rendereEinstellungen, rendereAbwesenheiten, posAusPlz, setzePlzZentren } from './ui/einstellungen.js';
+import { rendereEinstellungen, rendereAbwesenheiten, posAusPlz, setzePlzZentren, setzeGeoKontext, heimatAusEingabe } from './ui/einstellungen.js';
 import { rendereImport } from './ui/import-view.js';
 import { baueBriefing } from './briefing/checkliste.js';
 import { baueSchnellblatt } from './briefing/schnellblatt.js';
@@ -83,12 +85,42 @@ function nextMondayIso() {
   return new Date(d.getTime() + delta * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
 }
 
+// Anzeigename: Short Name (Location) vorziehen, sonst Legal Entity
+function anzeigeName(stamm) {
+  return stamm?.shortName || stamm?.name || '';
+}
+
+// Routing-Auswahl (T28 P4): liegt eine OSRM-Matrix für das Gebiet im lokalen
+// Cache (daten/routing-cache/DXX.json, gitignored), rechnet der Plan mit echten
+// Fahrzeiten; ohne Matrix (Repo-Klon) läuft die Demo-Welt unverändert weiter.
+const matrixCache = new Map();
+async function ladeMatrix(obg) {
+  if (!matrixCache.has(obg)) {
+    matrixCache.set(obg, await ladeRoutingMatrix(obg));
+  }
+  return matrixCache.get(obg);
+}
+function routingFuer() {
+  const bev = { bevAufschlagMin: settings.bev ? 10 : 0 };
+  const matrix = matrixCache.get(settings.obg);
+  return matrix ? erstelleGeoRouting(matrix, bev) : erstelleDemoRouting(bev);
+}
+
+// Merkmale je Händler für die Kachel-Badges (Gruppe, Multibrand)
+function haendlerMerkmal() {
+  return Object.fromEntries(haendler.map((h) => [h.id, {
+    gruppe: h.haendlergruppe ?? '',
+    multibrand: (h.andereMarken ?? []).length > 0,
+    marken: h.andereMarken ?? [],
+  }]));
+}
+
 function kontext() {
   const dealersById = Object.fromEntries(haendler.map((h) => [h.id, h]));
   return {
     dealersById,
     settings,
-    routing: erstelleDemoRouting({ bevAufschlagMin: settings.bev ? 10 : 0 }),
+    routing: routingFuer(),
     // nur Hotels des Planungsgebiets — sonst kann die ÜN-Entscheidung ein
     // Hotel in einem fremden OBG-Block wählen
     hotels: hotelsFuerObg(hotels, settings.obg),
@@ -116,7 +148,8 @@ function zeichnen(meldungEl, meldung) {
   renderePlanraster(document.getElementById('plan'), plan, {
     onWaehl: zeigeBriefing,
     haendlerVerlauf: verlauf,
-    haendlerNamen: Object.fromEntries(haendler.map((h) => [h.id, h.name])),
+    haendlerNamen: Object.fromEntries(haendler.map((h) => [h.id, anzeigeName(h)])),
+    haendlerMerkmal: haendlerMerkmal(),
     heute,
     abwesenheiten: settings.abwesenheiten,
     onMove: (haendlerId, w, t) => {
@@ -163,7 +196,7 @@ function zeigeBriefing(haendlerId) {
   }
   const kpi = ladeKpiWerte(scorecard, haendlerId);
   const chip = document.getElementById('navHaendler');
-  chip.textContent = `${stamm.name} (${hndNummer(stamm.id)})`;
+  chip.textContent = `${anzeigeName(stamm)} (${hndNummer(stamm.id)})`;
   chip.hidden = false;
   // Berichts-Formular hält die Händlernummer der Auswahl aktuell
   const kurzFeld = document.querySelector('#feld-haendler');
@@ -270,6 +303,17 @@ async function ladeDatenMitRetry(url, versuche = 3) {
     }
   }
   throw letzterFehler;
+}
+
+// Optionale Datei (lokale Geo-Ergänzungen): einmal versuchen, null bei Fehlen —
+// kein Retry, ein 404 ist hier der Normalfall (Repo-Klon ohne echte Daten).
+async function ladeOptional(url) {
+  try {
+    const r = await fetch(url);
+    return r.ok ? await r.json() : null;
+  } catch {
+    return null;
+  }
 }
 
 function zeigeStartfehler(fehler) {
@@ -386,18 +430,28 @@ async function starten() {
   } catch {
     // hotels-demo.json bleibt als Fallback geladen
   }
+  // Echte Geografie (T28 P4): Overlay, PLZ-Zentroiden, Projektion und
+  // Routing-Matrix sind lokal (gitignored) — fehlen sie (Repo-Klon), läuft
+  // die Demo-Welt unverändert weiter.
+  const [hotelOverlay, zentrenGeoDaten, geoProjektion] = await Promise.all([
+    ladeOptional('daten/hotels-geo.json'),
+    ladeOptional('daten/plz-zentren-geo.json'),
+    ladeOptional('daten/geo-projektion.json'),
+  ]);
+  if (hotelOverlay) hotels = mergeHotelOverlay(hotels, hotelOverlay);
+  if (zentrenGeoDaten && geoProjektion) {
+    setzeGeoKontext({ zentrenGeo: zentrenGeoDaten.zentren, projektion: geoProjektion });
+  }
+  await ladeMatrix(settings.obg);
   setzePlzZentren(plzZentren);
   // Heimat-Position selbstheilend: gespeicherte Einstellungen tragen noch
-  // Positionen aus der alten Welt (vor der PLZ-Einordnung) — nach jeder
-  // Positions-Änderung wird beim Start aus PLZ+OBG neu gerechnet und
-  // gespeichert. Ein fehlerhafter Heimatpunkt (falscher Startort) wäre sonst
-  // dauerhaft in localStorage konserviert.
+  // Positionen aus der alten Welt — nach jeder Positions-Änderung wird beim
+  // Start aus PLZ+OBG neu gerechnet und gespeichert (nun inkl. geoKey/geoPos
+  // für den Geo-Routing-Adapter, wenn die echte Geografie lokal vorliegt).
   if (settings.heimat?.plz) {
-    const neu = posAusPlz(settings.heimat.plz, settings.obg);
-    if (JSON.stringify(neu) !== JSON.stringify(settings.heimat.pos)) {
-      settings.heimat.pos = neu;
-      speicher.speichere('einstellungen', settings);
-    }
+    settings.heimat = heimatAusEingabe(
+      { name: settings.heimat.name, plz: settings.heimat.plz }, settings.heimat, settings.obg);
+    speicher.speichere('einstellungen', settings);
   }
   wissensbasis = speicher.lade('wissensbasis', wissensbasis);
   // Importierte Betreuungsliste (Task 19) schlägt die Demo-Daten, solange
@@ -415,7 +469,14 @@ async function starten() {
     onResetFordern: oeffneResetDialog,
   });
   rendereEinstellungen(document.getElementById('einstellungen'), settings, {
-    onSpeichern: (neu) => { settings = neu; speicher.speichere('einstellungen', settings); neuPlanen(); },
+    onSpeichern: async (neu) => {
+      const obgGeaendert = neu.obg !== settings.obg;
+      settings = neu;
+      speicher.speichere('einstellungen', settings);
+      // Matrix für ein neues Gebiet nachladen, bevor neu geplant wird
+      if (obgGeaendert) await ladeMatrix(neu.obg);
+      neuPlanen();
+    },
   });
   zeigeAbwesenheiten();
   plan = speicher.lade('plan', null);
@@ -438,7 +499,7 @@ async function starten() {
       if (!stamm) return;
       gewaehlt = haendlerId;
       const chip = document.getElementById('navHaendler');
-      chip.textContent = `${stamm.name} (${hndNummer(stamm.id)})`;
+      chip.textContent = `${anzeigeName(stamm)} (${hndNummer(stamm.id)})`;
       chip.hidden = false;
       const kurzFeld = document.querySelector('#feld-haendler');
       if (kurzFeld) kurzFeld.value = hndNummer(stamm.id);

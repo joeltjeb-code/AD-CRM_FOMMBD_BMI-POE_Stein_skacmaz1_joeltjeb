@@ -136,6 +136,7 @@ def projiziere_obg(punkte, obg):
         "ursprung": [ux, uy],
         "rand": BLOCK_RAND,
         "scale": round(scale, 6),
+        "offset": [round(ox, 3), round(oy, 3)],
         "ankerLon": round(anker_lon, 6),
         "ankerLat": round(anker_lat, 6),
         "cosLat": round(cos_lat, 6),
@@ -160,6 +161,8 @@ def waehle_spalten(kopf):
             zuordnung.setdefault("id", i)
         elif "händlername" in t or "legal entity" in t:
             zuordnung.setdefault("name", i)
+        elif "short name" in t:
+            zuordnung.setdefault("shortname", i)
         elif "trade name" in t:
             zuordnung.setdefault("handelsname", i)
         elif "straße" in t or "strasse" in t or "street" in t:
@@ -176,6 +179,8 @@ def waehle_spalten(kopf):
             zuordnung.setdefault("typ", i)
         elif "other brands" in t:
             zuordnung.setdefault("marken", i)
+        elif "attached" in t:
+            zuordnung.setdefault("attached", i)
         elif "latitude" in t:
             zuordnung.setdefault("lat", i)
         elif "longitude" in t:
@@ -284,7 +289,10 @@ def main():
         nummern.add(nummer)
         roh.append({
             "id": nummer,
-            "name": wert(zeile, "handelsname") or wert(zeile, "name") or nummer,
+            "name": wert(zeile, "name") or nummer,
+            "shortName": wert(zeile, "shortname"),
+            "handelsname": wert(zeile, "handelsname"),
+            "attachedCodes": [c for c in re.split(r"[,; ]+", wert(zeile, "attached")) if c and c not in ("0", "None")],
             "strasse": wert(zeile, "strasse"),
             "plz": plz,
             "ort": wert(zeile, "ort"),
@@ -325,6 +333,9 @@ def main():
         händler.append({
             "id": r["id"],
             "name": r["name"],
+            "shortName": r["shortName"],
+            "handelsname": r["handelsname"],
+            "attachedCodes": r["attachedCodes"],
             "adresse": f"{r['strasse']}, {r['plz']} {r['ort']}".strip(", "),
             "pos": pos,
             "obg": r["obg"],
@@ -334,7 +345,7 @@ def main():
             "betreuung": "",
             "betreuungKategorie": "",
             "gf1": "",
-            "haendlergruppe": r["gruppe"],
+            "haendlergruppe": r["gruppe"] if r["gruppe"] not in ("0", "None") else "",
             "andereMarken": r["marken"],
             "geoKey": r["id"],
             "geoPos": geo_pos,
