@@ -200,3 +200,16 @@
 
 - [18:25] "Feierabend"
   → Ergebnis: Feierabend-Zusammenfassung im Tagebuch, Prozess-Doku (2026-11-30-18-25-actions.md), Git-Check (keine Konflikte, echte Daten gitignored), Abschluss-Commit
+
+## 2026-12-17
+- [14:13] "Hi, hast du die Tagesdatei erstellt und die Dokumentation für heute gestartet"
+  → Ergebnis: Tagesdatei 2026-12-17.md angelegt (Session-Start-Checkliste), Prompt-Log geprüft (vorhanden), Stand der letzten Session (30.11.) referenziert, offene Aufgaben (T28 P5 Leaflet-Karte, Geo-Kalibrierung, T22–T27, Push) notiert
+
+- [14:22] "Bitte ergänze noch den Task eine möglichst Modulare Schnittstelle zu bauen mit der ich Daten aus Teams, Google Cloud Plattform (GCP), Outlook, Sharepoint und Onedrive auslesen kann"
+  → Ergebnis: T29 in AGENTS.md angelegt (modulare Daten-Schnittstelle, ein Connector je Quelle über gemeinsames Interface nach dem app/adapter-Muster; Randbedingungen Auth/Keys/Datenschutz notiert, Outlook Phase 2 geht darin auf); Tagesdatei ergänzt
+
+- [14:41] "Mir wurde auch vorgeschlagen folgenden Themen einzubauen: [ ] Wann fahre ich zum Termin los? [ ] Spracheingabe Bericht Tab bzw MP3 Import einer Sprachmemo mit anschließender KI Auswertung für die Zusammenfassung [ ] Emails angepasst auf von Softskills/Knowledge des Händlers im Tool + Analyse der eMails eines Händlers und anschließende Übertragung in den Softskills Tab [ ] Interface Zeigt gerade primär Legal Name. Kann man auch den Short bzw Trade Name einer Location anzeigen oder ist der nicht verfügbar [ ] Immer 15 bis 30 Min Zusatzpuffer zwischen den Terminen für Verzögerungen, Stau, Ladepausen oder was zu essen"
+  → Ergebnis: T30 (Abfahrtsempfehlung), T31 (Spracheingabe/Sprachmemo + KI), T32 (E-Mail-Personalisierung + -Analyse → Softskills), T33 (15–30-min-Zusatzpuffer) in AGENTS.md angelegt; Punkt Short/Trade Name bereits erledigt (anzeigeName, 30.11.) — kein Task nötig; Tagesdatei ergänzt
+
+- [14:54] "Ich hatte bei der Demo auch den Eindruck, dass besonders bei der Routenplanung einige Sachen noch nicht funktioniert haben. Das verschieben von Terminen hat Probleme bereitet, weil Zeiten nicht dynamisch angepasst wurden, etc. Und man muss auf jeden Fall nochmal prüfen ob alle Schaltflächen funktional sind"
+  → Ergebnis: T34 (Drag & Drop: Terminverschiebung robuster, Zeit-Reflow inkl. ÜN/Startort fixen + Regressionstests; konkretisiert T26) und T35 (Schaltflächen-Audit über alle Tabs, jsdom + Browser-Runde) in AGENTS.md angelegt; Vor-Analyse: onMove in app/app.js rechnet per frischauf() neu — nachziehen wo nötig ist der Verdacht; Tagesdatei ergänzt
