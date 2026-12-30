@@ -257,3 +257,5 @@
   → Ergebnis: Karten-Wochenumschalter zeigt jetzt KW (z. B. „KW 53“, ISO-8601 via kalenderwoche), Tooltip „Woche ab <Montag>“; 1 Test; Suite 203/203 grün
 - [20:55] "KW-Kacheln bitte Farbe der Polygone geben, nicht ausgewählte auf 50% Transparenz"
   → Ergebnis: KW-Buttons tragen Wochenfarbe als CSS-Variable (--kw-farbe), inaktiv opacity .5, aktiv gefüllt; 1 Test; Suite 204/204 grün
+- [21:19] "Feierabend"
+  → Ergebnis: Session 2026-12-30 abgeschlossen — 3 Commits lokal (962bab7, b77314d, 865da9e), Suite 204/204, Doku vollständig; Push auf origin auf Zuruf
