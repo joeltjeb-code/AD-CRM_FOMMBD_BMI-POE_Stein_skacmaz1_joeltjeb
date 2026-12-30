@@ -112,3 +112,22 @@ test('besteEinsattposition: wählt die Einsattposition mit der kürzesten Gesamt
   const c2 = { id: 'C2', dauer: 90, pos: { x: 5, y: 0 } };
   assert.equal(besteEinsattposition(liste, c2, { name: 'X', pos: { x: 0, y: 0 } }, r), 1);
 });
+
+test('minZuUhr rundet Float-Minuten (OSRM-Matrixwerte wie 21.9 min)', () => {
+  assert.equal(minZuUhr(673.6), '11:14');
+  assert.equal(minZuUhr(510), '08:30');
+});
+
+test('zeitreihe: Termine tragen gerundete int-Minuten, Anzeige sauber', () => {
+  const routing = { fahrzeitMin: () => 21.9, fahrtKm: () => 18.4 };
+  const liste = [
+    { id: 'A', dauer: 90, pos: { x: 0, y: 0 } },
+    { id: 'B', dauer: 90, pos: { x: 10, y: 0 } },
+  ];
+  const res = zeitreihe(liste, { name: 'H', pos: { x: 0, y: 5 } }, routing);
+  for (const t of res.termine) {
+    assert.ok(Number.isInteger(t.startMin) && Number.isInteger(t.endeMin), `startMin ${t.startMin} integer`);
+    assert.match(t.start, /^\d{2}:\d{2}$/);
+    assert.match(t.ende, /^\d{2}:\d{2}$/);
+  }
+});

@@ -50,7 +50,11 @@ export function planeWocheEnsemble(liste, wocheStart, settings, routing, dealers
   }
   const tage = [];
   // Startort des Tages: Tag 1 im Heimatbüro; nach Hotelnacht am Hotel.
-  let startOrt = { name: settings.heimat.name, pos: settings.heimat.pos };
+  // geoKey/geoPos mitführen, damit das Geo-Routing echte Zeiten liefert.
+  let startOrt = {
+    name: settings.heimat.name, pos: settings.heimat.pos,
+    geoKey: settings.heimat.geoKey, geoPos: settings.heimat.geoPos,
+  };
   let reservenIx = 0;
   const leereTag = (basis, zusaetzlich = {}) =>
     ({ ...basis, ok: true, termine: [], fahrzeiten: [], leer: true, uebernachtung: { art: 'heim' }, ...zusaetzlich });
@@ -96,7 +100,7 @@ export function planeWocheEnsemble(liste, wocheStart, settings, routing, dealers
         if (!vollstaendig) {
       // Nichts Planbares: Tag bleibt leer, Wochenendnacht-Reset zum Büro
       tage.push(leereTag(basis));
-      startOrt = { name: settings.heimat.name, pos: settings.heimat.pos };
+      startOrt = { name: settings.heimat.name, pos: settings.heimat.pos, geoKey: settings.heimat.geoKey, geoPos: settings.heimat.geoPos };
       continue;
     }
     const tag = { ...basis, ...res, termine: res.termine ?? [], fahrzeiten: res.fahrzeiten ?? [], uebernachtung: { art: 'heim' } };
@@ -110,11 +114,14 @@ export function planeWocheEnsemble(liste, wocheStart, settings, routing, dealers
     tag.uebernachtung = entscheideUbernachtung({ letzterH: letzter, ersterMorgen: morgen, hotels, settings, routing });
     if (!ersterMorgenPool) {
       // Freitag ohne Folgetag: Wochenend-Heimfahrt bleibt Standard
-      tag.uebernachtung = { art: 'heim', fahrzeitHeim: routing.fahrzeitMin(letzter.pos, settings.heimat.pos) };
+      tag.uebernachtung = { art: 'heim', fahrzeitHeim: routing.fahrzeitMin(letzter, settings.heimat) };
     }
         startOrt = tag.uebernachtung.art === 'hotel'
-      ? { name: tag.uebernachtung.hotelName, pos: tag.uebernachtung.pos ?? settings.heimat.pos }
-      : { name: settings.heimat.name, pos: settings.heimat.pos };
+      ? {
+        name: tag.uebernachtung.hotelName, pos: tag.uebernachtung.pos ?? settings.heimat.pos,
+        geoKey: tag.uebernachtung.geoKey, geoPos: tag.uebernachtung.geoPos ?? settings.heimat.geoPos,
+      }
+      : { name: settings.heimat.name, pos: settings.heimat.pos, geoKey: settings.heimat.geoKey, geoPos: settings.heimat.geoPos };
     tage.push(tag);
   }
   return tage;
@@ -156,7 +163,10 @@ export function planeWochen({ haendler, hotels, settings, routing, startMontag, 
 // überschrieben.
 export function frischauf(plan, kontext) {
   const { dealersById, settings, routing, hotels } = kontext;
-  const heimatOrt = () => ({ name: settings.heimat.name, pos: settings.heimat.pos });
+  const heimatOrt = () => ({
+    name: settings.heimat.name, pos: settings.heimat.pos,
+    geoKey: settings.heimat.geoKey, geoPos: settings.heimat.geoPos,
+  });
   for (const woche of plan.wochen) {
     let startOrt = heimatOrt();
     for (let ti = 0; ti < woche.tage.length; ti++) {
@@ -178,8 +188,10 @@ export function frischauf(plan, kontext) {
       } else {
         t.startortName = startOrt.name;
         t.startortPos = startOrt.pos;
+        t.startortGeoKey = startOrt.geoKey;
+        t.startortGeoPos = startOrt.geoPos;
       }
-      const start = { name: t.startortName, pos: t.startortPos };
+      const start = { name: t.startortName, pos: t.startortPos, geoKey: t.startortGeoKey, geoPos: t.startortGeoPos };
       const liste = t.termine.map((x) => dealersById[x.haendlerId]).filter(Boolean);
       if (liste.length === 0) { t.leer = true; startOrt = heimatOrt(); continue; }
       const skelett = { ...SKELETT, letzterStartMin: t.letzterStartMin ?? SKELETT.letzterStartMin };
@@ -193,17 +205,20 @@ export function frischauf(plan, kontext) {
       if (t.uebernachtung?.vorgabe) {
         // manuelle Vorgabe bleibt stehen — aber der Folgetag-Start folgt ihr
         if (t.uebernachtung.art === 'heim' && t.uebernachtung.fahrzeitHeim === undefined) {
-          t.uebernachtung.fahrzeitHeim = routing.fahrzeitMin(letzter.pos, settings.heimat.pos);
+          t.uebernachtung.fahrzeitHeim = routing.fahrzeitMin(letzter, settings.heimat);
         }
       } else {
         t.uebernachtung = entscheideUbernachtung({ letzterH: letzter, ersterMorgen, hotels, settings, routing });
         if (!ersterMorgen) {
           // Letzter Tag der Woche: Wochenend-Heimfahrt bleibt Standard
-          t.uebernachtung = { art: 'heim', fahrzeitHeim: routing.fahrzeitMin(letzter.pos, settings.heimat.pos) };
+          t.uebernachtung = { art: 'heim', fahrzeitHeim: routing.fahrzeitMin(letzter, settings.heimat) };
         }
       }
       startOrt = t.uebernachtung.art === 'hotel'
-        ? { name: t.uebernachtung.hotelName, pos: t.uebernachtung.pos ?? settings.heimat.pos }
+        ? {
+          name: t.uebernachtung.hotelName, pos: t.uebernachtung.pos ?? settings.heimat.pos,
+          geoKey: t.uebernachtung.geoKey, geoPos: t.uebernachtung.geoPos ?? settings.heimat.geoPos,
+        }
         : heimatOrt();
     }
   }

@@ -175,14 +175,27 @@ function zeichnen(meldungEl, meldung) {
 
 // T28 P5 — echte Karte im Plan-Tab: nur mit lokaler Geo-Datenbasis (gitignored
 // Geo-Dateien); in der Demo-Welt (Repo-Klon) erscheint nur der Hinweis.
+// aktiveKartenWoche: nur diese Woche wird als Route gezeichnet (alle 16 Linien
+// auf einmal sind unleserlich); default = Woche des heutigen Datums.
+let aktiveKartenWoche = null; // null = Default (Woche des heutigen Datums) erstmalig setzen
 function aktualisiereKarte() {
   const ziel = document.getElementById('karte');
   if (!ziel || !plan) return;
+  if (aktiveKartenWoche == null) {
+    // Default nur einmalig — sonst überschreibt jeder Neu-Render die Nutzerwahl
+    const heute = new Date().toISOString().slice(0, 10);
+    const ix = plan.wochen.findIndex((w) => (w.tage?.[0]?.datum ?? '') >= heute);
+    aktiveKartenWoche = ix === -1 ? plan.wochen.length - 1 : ix;
+  }
   const daten = baueKartenDaten({
     haendler: filtereNachObg(haendler, settings.obg),
     hotels, heimat: settings.heimat, plan, obg: settings.obg,
   });
-  rendereKarte(ziel, daten, { onWaehl: zeigeBriefing });
+  rendereKarte(ziel, daten, {
+    onWaehl: zeigeBriefing,
+    aktiveWoche: aktiveKartenWoche,
+    onWoche: (wi) => { aktiveKartenWoche = wi; aktualisiereKarte(); },
+  });
 }
 
 function zeigeBriefing(haendlerId) {

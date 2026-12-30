@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import { strict as assert } from 'node:assert';
-import { erstelleGeoRouting, ladeRoutingMatrix } from '../../app/adapter/geo-routing-adapter.js';
+import { erstelleGeoRouting, ladeRoutingMatrix, STRASSENFAKTOR, KALIBRIERUNG } from '../../app/adapter/geo-routing-adapter.js';
 
 // Kleine echte Matrix (Ausschnitt Regensburg, aus dem OSRM-Lauf 29.11.)
 const MATRIX = {
@@ -64,4 +64,20 @@ test('ladeRoutingMatrix: parst ok-Antworten', async () => {
   const fetchImpl = async () => ({ ok: true, json: async () => MATRIX });
   const m = await ladeRoutingMatrix('D01', { fetchImpl });
   assert.equal(m.punkte.length, 3);
+});
+
+test('Kalibrierung 30.12.: Konstanten gegen OSRM-Matrizen D01-D12 gemessen', () => {
+  // Messung: 128.318 Paare, Faktor median 1.321, Modell kmh 98.8 / Puffer 11.2 min
+  assert.equal(STRASSENFAKTOR, 1.32);
+  assert.deepEqual(KALIBRIERUNG, { kmh: 95, staupufferMin: 12 });
+});
+
+test('Kalibrierung: Haversine-Fallback liegt nah am echten OSRM-Wert', () => {
+  // 93047 -> 93128: OSRM 21.9 min; Haversine ~18.6 km * 1.32 = ~24.5 km
+  // -> ~16 min Fahrt + 12 min Puffer = ~28 min (Abweichung im p90-Rauschen)
+  const r = erstelleGeoRouting(null);
+  const min = r.fahrzeitMin(
+    { geoPos: { lat: 49.0168642, lon: 12.0974081 } },
+    { geoPos: { lat: 49.1443, lon: 12.2394 } });
+  assert.ok(min >= 20 && min <= 32, `Fallback ${min} min nahe an OSRM 21.9`);
 });

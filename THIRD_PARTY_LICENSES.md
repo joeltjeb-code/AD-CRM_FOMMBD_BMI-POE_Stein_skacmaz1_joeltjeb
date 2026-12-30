@@ -69,6 +69,10 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-Kacheln zur Laufzeit: OpenStreetMap (https://www.openstreetmap.org/copyright),
-ODbL — nur bei bestehender Internetverbindung des Codespaces.
+Kacheln zur Laufzeit: **Wikimedia Maps** (`maps.wikimedia.org/osm-intl`,
+keyfrei). Kartendaten © OpenStreetMap-Mitwirkende (ODbL —
+https://www.openstreetmap.org/copyright), Karten © Wikimedia Foundation
+(https://wikimediafoundation.org/wiki/Policy:Maps_Terms_of_Use).
+Im Kartenbild als Attribution gefuehrt. Nur bei bestehender
+Internetverbindung des Codespaces.
 

@@ -1,5 +1,5 @@
 import { hotelsFuerObg } from '../planung/planer.js';
-import { hndNummer } from './format.js';
+import { hndNummer, kalenderwoche } from './format.js';
 
 // T28 P5 — echte Karte (Leaflet + OSM-Kacheln) im Plan-Tab.
 // Zwei Ebenen: `baueKartenDaten` (rein, testbar in Node) und `rendereKarte`
@@ -56,13 +56,18 @@ export function baueKartenDaten({ haendler, hotels, heimat, plan, obg }) {
       startGeo = zielGeo ?? startGeo; // nächster Tag startet am ÜN-Ort
     }
   }
-  return { punkte, routen };
+  const wochen = (plan?.wochen ?? []).map((w, wi) => ({
+    wi, montag: w.montag, kw: w.montag ? kalenderwoche(w.montag) : null,
+  }));
+  return { punkte, routen, wochen };
 }
 
 const WOCHEN_FARBEN = ['#066FEF', '#1a7f37', '#b25000', '#7a3fa0'];
 
 // Leaflet-Wrapper. `L` default globalThis.L (index.html lädt vendor/leaflet.js).
-export function rendereKarte(container, daten, { onWaehl, L = globalThis.L } = {}) {
+// `aktiveWoche` (0-basiert): nur deren Tagesrouten werden gezeichnet — alle
+// 16 Linien auf einmal sind unleserlich; `onWoche` rendert den Umschalter.
+export function rendereKarte(container, daten, { onWaehl, aktiveWoche = 0, onWoche, L = globalThis.L } = {}) {
   if (!daten) {
     container.innerHTML = '<p class="hilfe">Echte Karte nur mit lokaler Geo-Datenbasis (gitignored) verfügbar — im Demo-Modus läuft die Canvas-Planung.</p>';
     return;
@@ -72,14 +77,26 @@ export function rendereKarte(container, daten, { onWaehl, L = globalThis.L } = {
     return;
   }
   if (!container.querySelector('.karten-canvas')) {
-    container.innerHTML = '<div class="karten-canvas" style="height:26rem"></div>';
+    container.innerHTML = `${onWoche ? '<div class="karten-woche"></div>' : ''}<div class="karten-canvas" style="height:26rem"></div>`;
+  }
+  if (onWoche) {
+    const wahl = container.querySelector('.karten-woche');
+    const wochen = daten.wochen?.length ? daten.wochen : [];
+    wahl.innerHTML = wochen.map((w) =>
+      `<button type="button" class="kw-wahl${w.wi === aktiveWoche ? ' aktiv' : ''}" data-woche="${w.wi}" style="--kw-farbe:${WOCHEN_FARBEN[w.wi % WOCHEN_FARBEN.length]}" title="Woche ab ${w.montag ?? ''}">${w.kw ? `KW ${String(w.kw).padStart(2, '0')}` : `Woche ${w.wi + 1}`}</button>`).join('');
+    wahl.querySelectorAll('button[data-woche]').forEach((b) => {
+      b.addEventListener('click', () => onWoche(Number(b.dataset.woche)));
+    });
   }
   const canvas = container.querySelector('.karten-canvas');
   if (!container._leafletMap) {
     container._leafletMap = L.map(canvas).setView([daten.punkte[0].lat, daten.punkte[0].lon], 7);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 18,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende',
+    // Wikimedia Maps (osm-intl): keyfrei, eigene Infrastruktur/Tile-Policy —
+    // tile.openstreetmap.org (403) und basemaps.cartocdn.com (API-Key-Pflicht)
+    // lieferten im Codespace-Browser keine Kacheln. Daten © OSM (ODbL).
+    L.tileLayer('https://maps.wikimedia.org/osm-intl/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende &copy; <a href="https://wikimediafoundation.org/wiki/Policy:Maps_Terms_of_Use">Wikimedia-Karten</a>',
     }).addTo(container._leafletMap);
     container._leafletLayer = L.layerGroup().addTo(container._leafletMap);
   }
@@ -100,9 +117,9 @@ export function rendereKarte(container, daten, { onWaehl, L = globalThis.L } = {
     if (p.typ === 'haendler') marker.on('click', () => onWaehl?.(p.id));
     marker.addTo(layer);
   }
-  for (const r of daten.routen) {
+  for (const r of daten.routen.filter((x) => x.woche === aktiveWoche)) {
     const latlngs = r.weg.map((w) => [w.lat, w.lon]);
-    L.polyline(latlngs, { color: WOCHEN_FARBEN[r.woche % WOCHEN_FARBEN.length], weight: 3, opacity: 0.7 })
+    L.polyline(latlngs, { color: WOCHEN_FARBEN[r.woche % WOCHEN_FARBEN.length], weight: 3, opacity: 0.75 })
       .bindTooltip(`${r.name} ${r.datum ?? ''}`, { sticky: true })
       .addTo(layer);
   }

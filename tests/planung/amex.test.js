@@ -4,11 +4,13 @@ import {
   amexVorteil, wirksamerPreis, VORTEIL_WERT,
 } from '../../app/planung/amex.js';
 import { entscheideUbernachtung } from '../../app/planung/uebernachtung.js';
+import { erstelleGeoRouting } from '../../app/adapter/geo-routing-adapter.js';
 
 const ROUTING = {
-  // distanzbasiert: Einheiten ≈ km bei 60 km/h — wie das Demo-Routing
-  fahrzeitMin: (a, b) => Math.ceil(Math.hypot(a.x - b.x, a.y - b.y) * 1.15),
-  fahrtKm: (a, b) => Math.round(Math.hypot(a.x - b.x, a.y - b.y) * 1.15 * 10) / 10,
+  // distanzbasiert: Einheiten ≈ km bei 60 km/h — wie das Demo-Routing.
+  // Objekte tragen die Position unter .pos (Interface seit 30.12.).
+  fahrzeitMin: (a, b) => Math.ceil(Math.hypot((a.pos ?? a).x - (b.pos ?? b).x, (a.pos ?? a).y - (b.pos ?? b).y) * 1.15),
+  fahrtKm: (a, b) => Math.round(Math.hypot((a.pos ?? a).x - (b.pos ?? b).x, (a.pos ?? a).y - (b.pos ?? b).y) * 1.15 * 10) / 10,
 };
 const BASIS_SETTINGS = {
   heimat: { name: 'Heimatbüro', pos: { x: 0, y: 0 } },
@@ -66,4 +68,47 @@ test('ÜN-Score: Amex-Toggle verschiebt die Wahl zum Vorteil-Hotel', () => {
   const mit = entscheideUbernachtung({ ...rahmen, settings: { ...BASIS_SETTINGS, amexPlatinum: true } });
   assert.equal(ohne.hotelId, 'h-plain', 'ohne Amex gewinnt das erste (gleichwertige) Hotel');
   assert.equal(mit.hotelId, 'h-amex', 'mit Amex gewinnt das Vorteil-Hotel');
+});
+
+test('Amex-Match: leeres brand-Feld fällt auf den Namen zurück (Hotel Das Stue)', () => {
+  const v = amexVorteil({ brand: '', name: 'Hotel Das Stue Berlin', preisNacht: 200 });
+  assert.equal(v.programm, 'Marriott Bonvoy Gold Elite');
+  assert.ok(v.wertEuro > 0);
+});
+
+test('ÜN mit Geo-Routing: echte Matrix-Zeiten, Hotel gewinnt bei weiter Heimat', () => {
+  // Matrix: letzter Termin A, erster Morgen B, Heimat C — C doppelt so weit
+  const matrix = {
+    punkte: [
+      { key: 'A', lat: 52.0, lon: 13.0 }, { key: 'B', lat: 53.0, lon: 13.0 },
+      { key: 'C', lat: 51.0, lon: 13.0 }, { key: 'H', lat: 52.5, lon: 13.0 },
+    ],
+    minuten: [
+      [0, 120, 60, 60], [120, 0, 120, 60], [60, 120, 0, 90], [60, 60, 90, 0],
+    ],
+    km: [[0, 100, 60, 55], [100, 0, 110, 55], [60, 110, 0, 80], [55, 55, 80, 0]],
+  };
+  const routing = erstelleGeoRouting(matrix, {});
+  const letzterH = { id: 'A', geoKey: 'A', geoPos: { lat: 52.0, lon: 13.0 }, pos: { x: 0, y: 0 } };
+  const ersterMorgen = { id: 'B', geoKey: 'B', geoPos: { lat: 53.0, lon: 13.0 }, pos: { x: 0, y: 10 } };
+  const heimat = { name: 'Heimat', geoKey: 'C', geoPos: { lat: 51.0, lon: 13.0 }, pos: { x: 0, y: -10 } };
+  const hotels = [{ id: 'H', name: 'Hotel Mitte', brand: 'Mercure', geoKey: 'H', geoPos: { lat: 52.5, lon: 13.0 }, pos: { x: 0, y: 5 }, preisNacht: 100 }];
+  const settings = { heimat, praferenzen: { lieblingshotelIds: [], maxFahrtErsterTerminMin: 120 }, amexPlatinum: true };
+  const e = entscheideUbernachtung({ letzterH, ersterMorgen, hotels, settings, routing });
+  assert.equal(e.art, 'hotel'); // heimScore 180 > hotelScore ~130
+  assert.equal(e.hotelId, 'H');
+  assert.equal(e.amex?.programm, 'ALL – Accor Live Limitless Gold');
+  assert.equal(e.geoKey, 'H'); // Folgetag-Start kann geo-matten
+});
+
+test('Default-Regel (Nutzer 30.12.): unklare Zuordnung -> KEINE Amex-Benefits', () => {
+  // brand leer UND name matcht kein Programm -> wertEuro 0, voller Preis
+  const unklar = { brand: '', name: 'Unbekanntes Privathotel', preisNacht: 120 };
+  const v = amexVorteil(unklar);
+  assert.equal(v.programm, null);
+  assert.equal(v.wertEuro, 0);
+  assert.equal(wirksamerPreis(unklar, true), 120); // volle prixNacht
+  // brand leer, name eindeutig -> Match erlaubt (Das Stue), sonst nichts
+  assert.equal(amexVorteil({ brand: '', name: 'Irgendwas', preisNacht: 90 }).wertEuro, 0);
+  assert.equal(amexVorteil({ name: '', brand: '', preisNacht: 90 }).wertEuro, 0);
 });

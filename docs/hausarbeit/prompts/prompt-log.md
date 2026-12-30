@@ -229,3 +229,31 @@
   → Ergebnis: bestätigt echte Karte mit Belegen — OSM-Kacheln live (curl-Nachweis 200/PNG), PLZ-Zentroiden aus WZB/Destatis (8.298 echte, versionierte Quelle), Fahrzeiten OSRM Demo-Server (OSM-Netz, gecacht); KI generiert weder Kartenbild noch Koordinaten. Demo-Canvas bleibt synthetisch (bewusst), Leaflet-Karte nur mit lokaler Geo-Datenbasis.
 - [20:01] "Die Händler haben doch akurate Geo Koordinaten. Nutze diese und die richtigen Händlernamen + Händlercodes. Die Daten sollen aber im öffentlich zugänglichen GitHub Repo nicht für andere externe GitHub Nutzer einsehbar sein"
   → Ergebnis: bestätigt — AFSB-Liste enthält echte Latitude/Longitude (gebäuustenau), haendler.json trägt geoPos daraus; Karten-Tooltip zeigt jetzt Legal Name + Händlercode (z. B. 1A140) + Adresse + Gruppe; Datenschutz verifiziert: haendler.json, hotels-geo.json, geo-projektion.json, routing-cache/D*, AFSB-Liste gitignored & nicht getrackt (git check-ignore + git ls-files), im Repo nur Demo-Daten + öffentliche PLZ-Zentroiden (WZB/Destatis); Suite 194/194
+- [20:13] "Okay danke. Ich will jetzt einmal comitten um den aktuellen Zwischenstand zu speichern"
+  → Ergebnis: Staging-Check (keine sensiblen Daten: haendler.json/hotels-geo/geo-projektion/routing-cache/betreuungslisten/node_modules nicht enthalten), Commit 962bab7 „feat: T34 Drag&Drop robust, T35 Schaltflächen-Audit, T28 P5 Leaflet-Karte (2026-12-30)“ — 22 Dateien, +1496/−33; Working tree sauber; Push/Sync nicht ausgeführt (auf Zuruf)
+- [20:18] "Danke. Dann will ich zur nächsten Aufgabe übergehen"
+  → Ergebnis: Routenparameter kalibriert — Messung gegen 128.318 echte OSRM-Paare (D01–D12): Straßenfaktor 1.32 (statt 1.25), kmh 95 + Puffer 12 min (statt 65/6); geo-routing-adapter.js + 2 Tests; Suite 196/196 grün
+- [20:24] "Dann gehen wir zum nächsten Punkt Übernachtungspräferenzen/Amex am echten Hotelbestand gegenprüfen"
+  → Ergebnis: Gegenprüfung gegen 760 echte Hotels + D02-Matrix: echter Bug gefixt (ÜN/Reihenfolge übergaben nur .pos an Geo-Routing → Fallback-Konstante; jetzt volle Objekte mit geoKey/geoPos, Demo-Routing pos-kompatibel), Amex-Match auf name fallback (Das Stue), 2 Tests; Suite 198/198
+- [20:27] "Wenn ein Hotel nicht klar zugeordnet ist ist der Default keine Amex Benefits"
+  → Ergebnis: Default-Regel bestätigt und per Test verankert (unklar/leer -> programm null, wertEuro 0, voller Preis); Suite 199/199 grün
+- [20:29] "Die Aufgabe mit der Mail muss ich erstmal zurückstellen. Was ist die Aufgabe danach?"
+  → Ergebnis: T22 (Nachbereitungsmail mit Themenblöcken) zurückgestellt; nächste offene Aufgabe: T23 (Vorbereitungs-Newsletter je Termin)
+- [20:31] "Aktiviere bitte den Demo Port zur Prüfung"
+  → Ergebnis: `python3 -m http.server 8000` neu gestartet (setsid/nohup, PID 35260, alter Zombie-Prozess war tot); verifiziert: index.html, app.js, karte.js, leaflet.js, Demo-Daten, hotels.json und routing-cache/D01.json alle HTTP 200 auf localhost:8000
+- [20:34] Screenshot: "Hier ist auf jeden Fall viel schief gelaufen" (Karte 403 Access blocked, krumme Float-Uhrzeiten)
+  → Ergebnis: 2 Defekte gefixt — Kacheln jetzt von tile.openstreetmap.de (tile.openstreetmap.org blockiert App-UA per 403), minZuUhr/zeitreihe runden Float-Minuten; 2 Tests; Suite 201/201 grün
+- [20:38] "Die Karte funktioniert nach wie vor nicht… brauche ich eine andere Quelle als openStreetMap, weil ich deren Lizenzbedingungen verletze"
+  → Ergebnis: Kachel-Quelle auf CARTO Positron (basemaps.cartocdn.com/light_all, OSM-Daten ODbL + Stil CC BY 4.0, ohne Key, curl HTTP 200/PNG) umgestellt; Lizenz in THIRD_PARTY_LICENSES.md; Suite 201/201; bitte hart neu laden (Strg+F5) wegen Browser-Cache
+- [20:41] "Das klappt auch nicht" (Screenshot: CARTO-Kacheln „API KEY REQUIRED")
+  → Ergebnis: Kachel-Quelle auf Wikimedia Maps (maps.wikimedia.org/osm-intl, keyfrei, curl 200/28KB echte Kachel) umgestellt; CARTO/basemaps ohne Key nicht mehr nutzbar; Lizenz/Attribution in THIRD_PARTY_LICENSES.md; Suite 201/201; bitte Strg+F5
+- [20:43] "Danke. Jetzt klappt es"
+  → Ergebnis: Karte bestätigt — Wikimedia-Kacheln rendern (nach Strg+F5), Pins/Routen/Tagespolylines OK; P5 damit auch visuell verifiziert
+- [20:46] Screenshot: Karte rendert, aber Routen „konfus" (alle 16 Linien auf einmal)
+  → Ergebnis: Karte zeigt jetzt nur die aktive Woche (Default = Woche des heutigen Datums) mit Wochen-Umschalter (Woche 1–4); 1 Test; Suite 202/202 grün
+- [20:49] Screenshot: Wochen-Kacheln optisch unpassend + Klick ohne Wirkung
+  → Ergebnis: Bug gefixt (aktiveKartenWoche wurde bei jedem Render auf Datums-Default zurückgesetzt — Klick wurde sofort überschrieben; Default jetzt nur einmalig), Woche-Buttons im Ford-Design (.kw-wahl statt .tipp); Suite 202/202 grün
+- [20:52] "Kann der Titel in den Boxen zum Anklicken bitte auch dynamisch der der Kalenderwochen sein"
+  → Ergebnis: Karten-Wochenumschalter zeigt jetzt KW (z. B. „KW 53“, ISO-8601 via kalenderwoche), Tooltip „Woche ab <Montag>“; 1 Test; Suite 203/203 grün
+- [20:55] "KW-Kacheln bitte Farbe der Polygone geben, nicht ausgewählte auf 50% Transparenz"
+  → Ergebnis: KW-Buttons tragen Wochenfarbe als CSS-Variable (--kw-farbe), inaktiv opacity .5, aktiv gefüllt; 1 Test; Suite 204/204 grün

@@ -109,3 +109,72 @@ test('P5 rendereKarte: mit L-Mock — Marker je Punkt, Polyline je Route, Klick 
   assert.match(händlerTooltip, /Musterweg 1, 12345 Musterstadt/);
   assert.match(händlerTooltip, /Mustergruppe/);
 });
+
+test('P5 rendereKarte: nur aktive Woche zeichnet Polylines, Umschalter ruft onWoche', () => {
+  const f = fixtures();
+  const d = baueKartenDaten({ ...f, obg: 'D01' });
+  // zweite Woche mit einer Route ergänzen
+  d.routen.push({ woche: 1, tag: 0, name: 'Dienstag', datum: '2027-01-05', weg: [{ lat: 52.5, lon: 13.4 }, { lat: 52.6, lon: 13.5, haendlerId: 'DEU1M002' }] });
+  const calls = { poly: 0, woche: [] };
+  const layer = { clearLayers: () => {}, addTo: () => layer };
+  const L = {
+    map: () => { const m = { fitBounds: () => {} }; m.setView = () => m; return m; },
+    tileLayer: () => ({ addTo: () => {} }),
+    layerGroup: () => layer,
+    latLngBounds: () => ({ extend: () => {}, isValid: () => true }),
+    circleMarker: () => ({ bindTooltip: () => ({ on: () => {}, addTo: () => {} }) }),
+    polyline: () => { calls.poly++; return { bindTooltip: () => ({ addTo: () => {} }) }; },
+  };
+  const div = { innerHTML: '', _leafletMap: undefined };
+  div.querySelector = (s) => (s === '.karten-canvas' ? {} : (s === '.karten-woche' ? wahlDiv : null));
+  const wahlDiv = { innerHTML: '', querySelectorAll: () => [] };
+  let aktiv = 1;
+  rendereKarte(div, d, { L, aktiveWoche: aktiv, onWoche: (w) => calls.woche.push(w) });
+  assert.equal(calls.poly, 1); // nur Woche 1 (eine Route)
+  rendereKarte(div, d, { L, aktiveWoche: 0, onWoche: () => {} });
+  assert.equal(calls.poly, 1 + 2); // Woche 0 hat 2 Routen
+});
+
+test('P5 Karten-Wochenumschalter zeigt Kalenderwoche (KW 53 für 2026-12-28)', () => {
+  const f = fixtures();
+  const d = baueKartenDaten({ ...f, obg: 'D01' });
+  assert.deepEqual(d.wochen.map((w) => w.kw), [53]); // ISO-KW von 2026-12-28
+  const layer = { clearLayers: () => {}, addTo: () => layer };
+  const L = {
+    map: () => { const m = { fitBounds: () => {} }; m.setView = () => m; return m; },
+    tileLayer: () => ({ addTo: () => {} }),
+    layerGroup: () => layer,
+    latLngBounds: () => ({ extend: () => {}, isValid: () => true }),
+    circleMarker: () => ({ bindTooltip: () => ({ on: () => {}, addTo: () => {} }) }),
+    polyline: () => ({ bindTooltip: () => ({ addTo: () => {} }) }),
+  };
+  const wahlDiv = { innerHTML: '', querySelectorAll: () => [] };
+  const div = { innerHTML: '', _leafletMap: undefined };
+  div.querySelector = (s) => (s === '.karten-canvas' ? {} : (s === '.karten-woche' ? wahlDiv : null));
+  rendereKarte(div, d, { L, aktiveWoche: 0, onWoche: () => {} });
+  assert.match(wahlDiv.innerHTML, /KW 53/);
+  assert.match(wahlDiv.innerHTML, /title="Woche ab 2026-12-28"/);
+});
+
+test('P5 KW-Buttons tragen die Wochenfarbe als CSS-Variable', () => {
+  const f = fixtures();
+  const d = baueKartenDaten({ ...f, obg: 'D01' });
+  // 4 Wochen ergänzen, damit alle 4 Farben drankommen
+  for (let wi = 1; wi < 4; wi++) d.wochen.push({ wi, montag: `2027-01-${4 + wi * 7}`, kw: wi });
+  const layer = { clearLayers: () => {}, addTo: () => layer };
+  const L = {
+    map: () => { const m = { fitBounds: () => {} }; m.setView = () => m; return m; },
+    tileLayer: () => ({ addTo: () => {} }),
+    layerGroup: () => layer,
+    latLngBounds: () => ({ extend: () => {}, isValid: () => true }),
+    circleMarker: () => ({ bindTooltip: () => ({ on: () => {}, addTo: () => {} }) }),
+    polyline: () => ({ bindTooltip: () => ({ addTo: () => {} }) }),
+  };
+  const wahlDiv = { innerHTML: '', querySelectorAll: () => [] };
+  const div = { innerHTML: '', _leafletMap: undefined };
+  div.querySelector = (s) => (s === '.karten-canvas' ? {} : (s === '.karten-woche' ? wahlDiv : null));
+  rendereKarte(div, d, { L, aktiveWoche: 2, onWoche: () => {} });
+  assert.match(wahlDiv.innerHTML, /--kw-farbe:#066FEF/);  // Woche 0 blau
+  assert.match(wahlDiv.innerHTML, /--kw-farbe:#7a3fa0/);  // Woche 3 lila
+  assert.match(wahlDiv.innerHTML, /class="kw-wahl aktiv" data-woche="2"/); // aktiv markiert
+});

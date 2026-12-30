@@ -13,6 +13,7 @@ const MITTAGS_FENSTER_AB = 690;  // 11:30 — ab hier darf die Pause einschieben
 const MITTAGS_PAUSE_BIS = 750;   // 12:30 — Terminbeginn frühestens nach Pause
 
 export function minZuUhr(min) {
+  min = Math.round(min); // OSRM-Matrixwerte sind Floats (z. B. 21.9 min)
   return `${String(Math.floor(min / 60)).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`;
 }
 export function uhrZuMin(uhr) {
@@ -24,7 +25,7 @@ function berechne(liste, start, routing, skelett) {
   const fahrzeiten = [];
   const termine = [];
   const wechselpuffer = skelett.wechselpufferMin ?? WECHSELPUFFER_MIN;
-  const ersteFahrt = routing.fahrzeitMin(start.pos, liste[0].pos);
+  const ersteFahrt = routing.fahrzeitMin(start, liste[0]);
   const maxStart = skelett.maxStartFahrtMin ?? 120;
   if (ersteFahrt > maxStart) {
     return { ok: false, grund: `Startort zu weit vom ersten Termin (${ersteFahrt} min > ${maxStart} min)` };
@@ -36,7 +37,7 @@ function berechne(liste, start, routing, skelett) {
     const h = liste[i];
     if (i > 0) {
       const vorherEnde = termine[i - 1].endeMin;
-      const fahrt = routing.fahrzeitMin(liste[i - 1].pos, h.pos);
+      const fahrt = routing.fahrzeitMin(liste[i - 1], h);
       fahrzeiten.push({ von: liste[i - 1].id, nach: h.id, min: fahrt });
       t = vorherEnde + fahrt + wechselpuffer;
       // Mittagspause: läge der nächste Termin zwischen 11:30 und 12:30,
@@ -46,7 +47,7 @@ function berechne(liste, start, routing, skelett) {
         mittagspause = true;
       }
     }
-    const startMin = t;
+    const startMin = Math.round(t); // Float-Fahrzeiten nicht in die Anzeige lassen
     termine.push({
       haendlerId: h.id,
       startMin,

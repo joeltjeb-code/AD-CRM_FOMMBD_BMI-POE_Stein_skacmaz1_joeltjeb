@@ -31,7 +31,7 @@ const PROGRAMME = [
   },
   {
     programm: 'Marriott Bonvoy Gold Elite',
-    muster: ['Marriott', 'Sheraton', 'Westin', 'Le Méridien', 'Renaissance', 'Tribute', 'Courtyard', 'Four Points', 'SpringHill', 'Fairfield', 'Aloft', 'Moxy', 'AC Hotel', 'W Hotel', 'St. Regis'],
+    muster: ['Marriott', 'Sheraton', 'Westin', 'Le Méridien', 'Renaissance', 'Tribute', 'Courtyard', 'Four Points', 'SpringHill', 'Fairfield', 'Aloft', 'Moxy', 'AC Hotel', 'W Hotel', 'St. Regis', 'Das Stue'],
     // Design Hotels & Ritz-Carlton/EDITION: eingeschränkte/keine Vorteile.
     ausgeschlossen: ['Design Hotel', 'Ritz-Carlton', 'EDITION', 'Protea', 'City Express'],
     art: 'upgrade',
@@ -58,7 +58,9 @@ const PROGRAMME = [
 ];
 
 export function amexVorteil(hotel) {
-  const marke = String(hotel?.brand ?? '');
+  // brand-Feld ist nicht überall gepflegt (z. B. "Hotel Das Stue Berlin") —
+  // dann matcht der Name.
+  const marke = String(hotel?.brand || hotel?.name || '');
   if (!marke) return { programm: null, wertEuro: 0, grunde: 'keine Marke' };
   for (const p of PROGRAMME) {
     const trifft = p.muster.some((m) => marke.includes(m));

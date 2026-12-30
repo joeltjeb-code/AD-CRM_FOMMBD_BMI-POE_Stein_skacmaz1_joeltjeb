@@ -28,7 +28,8 @@ export function verschiebeTermin(plan, haendlerId, zielWoche, zielTagIx, kontext
   frischauf(p, kontext);
   const zielListe = (ziel.termine ?? []).map((x) => kontext.dealersById[x.haendlerId]).filter(Boolean);
   const einsatz = besteEinsattposition(zielListe, h,
-    { name: ziel.startortName, pos: ziel.startortPos }, kontext.routing);
+    { name: ziel.startortName, pos: ziel.startortPos, geoKey: ziel.startortGeoKey, geoPos: ziel.startortGeoPos },
+    kontext.routing);
   ziel.termine.splice(einsatz, 0, termin);
   frischauf(p, kontext);
   return { plan: p, meldung: `${haendlerId} nach ${ziel.tag} verschoben.` };

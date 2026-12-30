@@ -374,6 +374,16 @@
     .abw-tag input[type=checkbox] { width: auto; }
     .abw-grund { max-width: none; width: 100%; margin-top: .25rem; padding: .35rem .6rem; font-size: .875rem; }
     section.tag.abgewaehlt { opacity: .75; border-left-color: var(--light-gray); }
+    /* Karten-Wochenumschalter im Ford-Design (statt generischer .tipp-Chips) */
+    .karten-woche { display: flex; gap: .35rem; flex-wrap: wrap; margin: 0 0 .5rem; }
+    .karten-woche .kw-wahl {
+      font: inherit; font-size: .8rem; cursor: pointer;
+      background: var(--white); color: var(--kw-farbe, var(--ford-blue));
+      border: 1px solid var(--kw-farbe, var(--ford-blue)); border-radius: 4px; padding: .2rem .7rem;
+      opacity: .5; /* nicht ausgewaehlt: 50 % Transparenz */
+    }
+    .karten-woche .kw-wahl:hover { opacity: .85; }
+    .karten-woche .kw-wahl.aktiv { opacity: 1; background: var(--kw-farbe, var(--ford-blue)); color: var(--white); }
     #befehlForm { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; margin: 1.25rem 0; }
     #befehlForm input { max-width: 26rem; display: inline-block; width: auto; flex: 1 1 16rem; }
     #berichtErgebnis pre { white-space: pre-wrap; background: var(--light-gray); border-radius: 4px; padding: .75rem 1rem; }

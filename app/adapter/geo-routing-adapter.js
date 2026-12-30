@@ -19,9 +19,17 @@ export async function ladeRoutingMatrix(obg, opts = {}) {
 
 // Punkte tragen geoKey (z. B. PLZ oder Hotel-Id) und geoPos {lat, lon}.
 // Ohne Matrix oder ohne geoKey fällt der Adapter auf Haversine zurück.
+//
+// Kalibriert 30.12. gegen die echten OSRM-Matrizen D01–D12 (128.318 Paare):
+// Straßenfaktor OSRM/Haversine median 1.321 (p10 1.177 / p90 1.583) -> 1.32;
+// Zeitmodell min = 0.607*km + 11.2 (kmh 98.8, Basis-Puffer 11.2 min) ->
+// konservativ gerundet kmh 95, Puffer 12 min (Residuum p90 11.7 min).
+export const STRASSENFAKTOR = 1.32;
+export const KALIBRIERUNG = { kmh: 95, staupufferMin: 12 };
+
 export function erstelleGeoRouting(matrix, opts = {}) {
-  const kmh = opts.kmh ?? 65;
-  const staupufferMin = opts.staupufferMin ?? 6;
+  const kmh = opts.kmh ?? KALIBRIERUNG.kmh;
+  const staupufferMin = opts.staupufferMin ?? KALIBRIERUNG.staupufferMin;
   const bevAufschlagMin = opts.bevAufschlagMin ?? 0;
   const index = new Map((matrix?.punkte ?? []).map((p, i) => [p.key, i]));
 
@@ -32,12 +40,12 @@ export function erstelleGeoRouting(matrix, opts = {}) {
     const s = Math.sin(dLat / 2) ** 2
       + Math.cos(a.lat * Math.PI / 180) * Math.cos(b.lat * Math.PI / 180)
         * Math.sin(dLon / 2) ** 2;
-    return 2 * R * Math.asin(Math.sqrt(s)) * 1.25; // + Straßenfaktor
+    return 2 * R * Math.asin(Math.sqrt(s)) * STRASSENFAKTOR;
   };
 
   // Ohne geoPos (z. B. Heimat-PLZ ohne Zentroid): Näherung aus der Canvas-
   // Position mit demselben Straßenfaktor — nur Notausgang, kein Normalfall.
-  const posFallbackKm = (a, b) => Math.hypot(a.x - b.x, a.y - b.y) * 1.25;
+  const posFallbackKm = (a, b) => Math.hypot(a.x - b.x, a.y - b.y) * STRASSENFAKTOR;
 
   const fahrzeitAusKm = (km) => Math.ceil((km / kmh) * 60) + staupufferMin + bevAufschlagMin;
 
