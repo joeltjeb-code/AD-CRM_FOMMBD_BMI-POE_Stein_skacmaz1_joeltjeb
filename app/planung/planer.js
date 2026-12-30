@@ -156,14 +156,32 @@ export function planeWochen({ haendler, hotels, settings, routing, startMontag, 
 // überschrieben.
 export function frischauf(plan, kontext) {
   const { dealersById, settings, routing, hotels } = kontext;
+  const heimatOrt = () => ({ name: settings.heimat.name, pos: settings.heimat.pos });
   for (const woche of plan.wochen) {
-    let startOrt = { name: settings.heimat.name, pos: settings.heimat.pos };
+    let startOrt = heimatOrt();
     for (let ti = 0; ti < woche.tage.length; ti++) {
       const t = woche.tage[ti];
-      if (t.leer) { startOrt = { name: settings.heimat.name, pos: settings.heimat.pos }; continue; }
-      const liste = (t.termine ?? []).map((x) => dealersById[x.haendlerId]);
-      if (liste.length === 0) continue;
-      const start = { name: t.startortName ?? startOrt.name, pos: t.startortPos ?? startOrt.pos };
+      if (t.leer || (t.termine ?? []).length === 0) {
+        // Leerer Tag (abgewählt oder durch Verschiebung leer geworden):
+        // ÜN zurücksetzen, nächster Tag startet wieder an der Heimat.
+        t.leer = true;
+        if (!t.uebernachtung?.vorgabe) t.uebernachtung = { art: 'heim' };
+        startOrt = heimatOrt();
+        continue;
+      }
+      // Startort folgt dynamisch der ÜN-Kette des Vortags (sonst bleiben nach
+      // einer Verschiebung stale Startorte stehen und alle Fahrzeiten stimmen
+      // nicht mehr). Manuelle Vorgabe (Textbefehl "starte … vom …") bleibt.
+      if (t.startortVorgabe) {
+        t.startortName = t.startortName ?? startOrt.name;
+        t.startortPos = t.startortPos ?? startOrt.pos;
+      } else {
+        t.startortName = startOrt.name;
+        t.startortPos = startOrt.pos;
+      }
+      const start = { name: t.startortName, pos: t.startortPos };
+      const liste = t.termine.map((x) => dealersById[x.haendlerId]).filter(Boolean);
+      if (liste.length === 0) { t.leer = true; startOrt = heimatOrt(); continue; }
       const skelett = { ...SKELETT, letzterStartMin: t.letzterStartMin ?? SKELETT.letzterStartMin };
       const res = zeitreihe(liste, start, routing, skelett);
       Object.assign(t, res, { leer: undefined });
@@ -173,19 +191,20 @@ export function frischauf(plan, kontext) {
         : null;
       const letzter = liste[liste.length - 1];
       if (t.uebernachtung?.vorgabe) {
+        // manuelle Vorgabe bleibt stehen — aber der Folgetag-Start folgt ihr
         if (t.uebernachtung.art === 'heim' && t.uebernachtung.fahrzeitHeim === undefined) {
           t.uebernachtung.fahrzeitHeim = routing.fahrzeitMin(letzter.pos, settings.heimat.pos);
         }
-        continue; // manuelle Vorgabe bleibt stehen
-      }
-      t.uebernachtung = entscheideUbernachtung({ letzterH: letzter, ersterMorgen, hotels, settings, routing });
-      if (!ersterMorgen) {
-        // Letzter Tag der Woche: Wochenend-Heimfahrt bleibt Standard
-        t.uebernachtung = { art: 'heim', fahrzeitHeim: routing.fahrzeitMin(letzter.pos, settings.heimat.pos) };
+      } else {
+        t.uebernachtung = entscheideUbernachtung({ letzterH: letzter, ersterMorgen, hotels, settings, routing });
+        if (!ersterMorgen) {
+          // Letzter Tag der Woche: Wochenend-Heimfahrt bleibt Standard
+          t.uebernachtung = { art: 'heim', fahrzeitHeim: routing.fahrzeitMin(letzter.pos, settings.heimat.pos) };
+        }
       }
       startOrt = t.uebernachtung.art === 'hotel'
         ? { name: t.uebernachtung.hotelName, pos: t.uebernachtung.pos ?? settings.heimat.pos }
-        : { name: settings.heimat.name, pos: settings.heimat.pos };
+        : heimatOrt();
     }
   }
   return plan;

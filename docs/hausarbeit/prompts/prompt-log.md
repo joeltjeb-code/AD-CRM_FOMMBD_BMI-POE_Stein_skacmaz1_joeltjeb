@@ -213,3 +213,19 @@
 
 - [14:54] "Ich hatte bei der Demo auch den Eindruck, dass besonders bei der Routenplanung einige Sachen noch nicht funktioniert haben. Das verschieben von Terminen hat Probleme bereitet, weil Zeiten nicht dynamisch angepasst wurden, etc. Und man muss auf jeden Fall nochmal prüfen ob alle Schaltflächen funktional sind"
   → Ergebnis: T34 (Drag & Drop: Terminverschiebung robuster, Zeit-Reflow inkl. ÜN/Startort fixen + Regressionstests; konkretisiert T26) und T35 (Schaltflächen-Audit über alle Tabs, jsdom + Browser-Runde) in AGENTS.md angelegt; Vor-Analyse: onMove in app/app.js rechnet per frischauf() neu — nachziehen wo nötig ist der Verdacht; Tagesdatei ergänzt
+
+## 2026-12-30
+- [19:22] "Hi, hast du die Tagesdatei erstellt und die Dokumentation für heute gestartet"
+  → Ergebnis: Tagesdatei 2026-12-30.md angelegt (Session-Start-Checkliste), Prompt-Log-Abschnitt 2026-12-30 ergänzt, Stand der letzten Session (17.12., T29–T35 angelegt) referenziert, offene Aufgaben notiert
+- [19:24] "Was sind die Aufgaben die anstehen?"
+  → Ergebnis: Offene Aufgaben aus AGENTS.md zusammengefasst (T22–T24, T26–T27, T28 P5, T29–T35, Geo-Kalibrierung); Vorschlag aus letzter Session: T34 → T35 → T28 P5
+- [19:26] "Wir sollten nach der bestehenden Priorisierung arbeiten und fortfahren"
+  → Ergebnis: T34 gestartet — Bugs in frischauf/onMove analysiert und gefixt (Startort dynamisch, leere Quell-Tage, Guards, vorgabe-ÜN), Logik als verschiebeTermin ausgelagert, 7 Regressionstests, Suite 177/177 grün
+- [19:33] "Ja wir machen dann mit dem nächsten Punkt weiter"
+  → Ergebnis: T35 Schaltflächen-Audit — 12 jsdom-Audit-Tests (alle Renderer + statischer Listener-Check gegen index.html), 1 Defekt gefixt (FormData in bericht-view.js), Suite 189/189 grün; manuelle Browser-Runde durch Nutzer offen
+- [19:52] "Wir gehen jetzt zum nächsten Schritt über"
+  → Ergebnis: T28 P5 umgesetzt — Leaflet 1.9.4 lokal vendored (app/vendor/leaflet), Karte im Plan-Tab (Händler/Hotels/Heimat als Pins, Tagesrouten als Polylines je Woche farbcodiert, Pin-Klick → Briefing), Demo-Welt ohne Geo-Dateien zeigt Hinweis; 5 Tests, Suite 194/194 grün, HTTP-Smoke ok
+- [19:56] "Handelt es sich um eine echte Karte oder um eine Haluzination. Ich will eine echte Deutschlandkarte abbilden von openMaps oder anderen öffentlich verfügbaren Quellen und keine KI Haluzinationen"
+  → Ergebnis: bestätigt echte Karte mit Belegen — OSM-Kacheln live (curl-Nachweis 200/PNG), PLZ-Zentroiden aus WZB/Destatis (8.298 echte, versionierte Quelle), Fahrzeiten OSRM Demo-Server (OSM-Netz, gecacht); KI generiert weder Kartenbild noch Koordinaten. Demo-Canvas bleibt synthetisch (bewusst), Leaflet-Karte nur mit lokaler Geo-Datenbasis.
+- [20:01] "Die Händler haben doch akurate Geo Koordinaten. Nutze diese und die richtigen Händlernamen + Händlercodes. Die Daten sollen aber im öffentlich zugänglichen GitHub Repo nicht für andere externe GitHub Nutzer einsehbar sein"
+  → Ergebnis: bestätigt — AFSB-Liste enthält echte Latitude/Longitude (gebäuustenau), haendler.json trägt geoPos daraus; Karten-Tooltip zeigt jetzt Legal Name + Händlercode (z. B. 1A140) + Adresse + Gruppe; Datenschutz verifiziert: haendler.json, hotels-geo.json, geo-projektion.json, routing-cache/D*, AFSB-Liste gitignored & nicht getrackt (git check-ignore + git ls-files), im Repo nur Demo-Daten + öffentliche PLZ-Zentroiden (WZB/Destatis); Suite 194/194

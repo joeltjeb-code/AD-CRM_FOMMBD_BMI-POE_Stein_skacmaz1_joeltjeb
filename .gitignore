@@ -29,3 +29,7 @@ daten/betreuungslisten/*AFSB*
 daten/geo-projektion.json
 daten/hotels-geo.json
 daten/routing-cache/D*.json
+
+# Node-Abhängigkeiten (lokal, z. B. jsdom für UI-Tests)
+node_modules/
+package-lock.json

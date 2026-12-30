@@ -80,6 +80,7 @@ export function wendeAn(plan, befehl, kontext) {
       if (t) {
         t.startortName = ort.name;
         t.startortPos = ort.pos;
+        t.startortVorgabe = true; // frischauf überschreibt manuelle Startorte nicht
         frischauf(p, kontext);
         return { plan: p, meldung: `${befehl.tag} startet ab ${ort.name}.` };
       }

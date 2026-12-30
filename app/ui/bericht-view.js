@@ -170,7 +170,10 @@ export function rendereBerichtFormular(container, onFreigeben, { onWaehl, wissen
 
   formular.addEventListener('submit', (e) => {
     e.preventDefault();
-    const f = Object.fromEntries(new FormData(e.target).entries());
+    // ownerDocument.defaultView.FormData — in jsdom-Tests liegt der globale
+    // FormData (Node) vor, der jsdom-Elemente nicht akzeptiert (Muster wie
+    // FileReader in import-view.js).
+    const f = Object.fromEntries(new e.target.ownerDocument.defaultView.FormData(e.target).entries());
     onFreigeben({
       ...f,
       haendlerId: normaleHndEingabe(f.haendlerKurz),

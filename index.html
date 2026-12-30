@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Au&szlig;endienst-Assistent</title>
+  <link rel="stylesheet" href="app/vendor/leaflet/leaflet.css">
   <style>
     :root {
       --ford-blue: #00095B;
@@ -411,6 +412,10 @@
         <button id="neuPlanen" class="aktion">Plan neu berechnen</button>
         <button id="exportJson" class="aktion neben">Plan exportieren</button>
       </div>
+      <details class="abw-details karte-details" open>
+        <summary>Echte Karte <span class="abw-hinweis">H&auml;ndler, Hotels, Heimat &amp; Tagesrouten (klicken zum Ein-/Ausklappen)</span></summary>
+        <div id="karte"></div>
+      </details>
       <div id="plan"></div>
     </section>
 
@@ -455,6 +460,7 @@
     </div>
   </div>
 
+  <script src="app/vendor/leaflet/leaflet.js"></script>
   <script type="module" src="app/app.js"></script>
 </body>
 </html>

@@ -4,10 +4,11 @@ import { mergeHotelOverlay } from './adapter/hotel-overlay.js';
 import { erstelleSpeicher } from './adapter/speicher-adapter.js';
 import { planeWochen, frischauf, hotelsFuerObg } from './planung/planer.js';
 import { istPlanGueltig } from './planung/validierung.js';
-import { besteEinsattposition } from './planung/reihenfolge.js';
+import { verschiebeTermin } from './planung/verschieben.js';
 import { filtereNachObg } from './planung/auswahl.js';
 import { parseBefehl, wendeAn } from './planung/befehle.js';
 import { renderePlanraster } from './ui/woche.js';
+import { baueKartenDaten, rendereKarte } from './ui/karte.js';
 import { rendereEinstellungen, rendereAbwesenheiten, posAusPlz, setzePlzZentren, setzeGeoKontext, heimatAusEingabe } from './ui/einstellungen.js';
 import { rendereImport } from './ui/import-view.js';
 import { baueBriefing } from './briefing/checkliste.js';
@@ -153,23 +154,14 @@ function zeichnen(meldungEl, meldung) {
     heute,
     abwesenheiten: settings.abwesenheiten,
     onMove: (haendlerId, w, t) => {
-      const quelleWoche = plan.wochen.findIndex((x) =>
-        x.tage.some((y) => (y.termine ?? []).some((z) => z.haendlerId === haendlerId)));
-      const quelle = plan.wochen[quelleWoche].tage.find((y) =>
-        (y.termine ?? []).some((z) => z.haendlerId === haendlerId));
-      const i = quelle.termine.findIndex((z) => z.haendlerId === haendlerId);
-      const [termin] = quelle.termine.splice(i, 1);
-      // Bester Einsattpunkt im Ziel-Tag: kürzeste Gesamt-Fahrzeit, sonstige
-      // Termine rücken per Trickle-Down nach hinten (keine Überlappungen).
-      const zielTag = plan.wochen[w].tage[t];
-      const ktx = kontext();
-      const liste = zielTag.termine.map((x) => ktx.dealersById[x.haendlerId]).filter(Boolean);
-      const einsatz = besteEinsattposition(liste, ktx.dealersById[haendlerId],
-        { name: zielTag.startortName, pos: zielTag.startortPos }, ktx.routing);
-      zielTag.termine.splice(einsatz, 0, termin);
-      plan = frischauf(plan, ktx);
+      // T34: Logik testbar in verschiebeTermin — Guards für Fehlerfälle,
+      // frischer Ziel-Startort, beste Einsattposition, dann frischauf.
+      const { plan: p2, meldung } = verschiebeTermin(plan, haendlerId, w, t, kontext());
+      plan = p2;
       speicher.speichere('plan', plan);
       zeichnen();
+      const meldungEl = document.getElementById('befehlMeldung');
+      if (meldungEl) meldungEl.textContent = meldung;
     },
     onBefehl: (text, meldungEl) => {
       const { plan: p2, meldung } = wendeAn(plan, parseBefehl(text), kontext());
@@ -178,6 +170,19 @@ function zeichnen(meldungEl, meldung) {
       zeichnen(meldungEl, meldung);
     },
   });
+  aktualisiereKarte();
+}
+
+// T28 P5 — echte Karte im Plan-Tab: nur mit lokaler Geo-Datenbasis (gitignored
+// Geo-Dateien); in der Demo-Welt (Repo-Klon) erscheint nur der Hinweis.
+function aktualisiereKarte() {
+  const ziel = document.getElementById('karte');
+  if (!ziel || !plan) return;
+  const daten = baueKartenDaten({
+    haendler: filtereNachObg(haendler, settings.obg),
+    hotels, heimat: settings.heimat, plan, obg: settings.obg,
+  });
+  rendereKarte(ziel, daten, { onWaehl: zeigeBriefing });
 }
 
 function zeigeBriefing(haendlerId) {
