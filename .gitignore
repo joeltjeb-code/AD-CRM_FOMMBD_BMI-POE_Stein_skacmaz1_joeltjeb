@@ -33,3 +33,6 @@ daten/routing-cache/D*.json
 # Node-Abhängigkeiten (lokal, z. B. jsdom für UI-Tests)
 node_modules/
 package-lock.json
+
+# Lokale Datensicherungen (ZIP) — nie committen
+*.zip

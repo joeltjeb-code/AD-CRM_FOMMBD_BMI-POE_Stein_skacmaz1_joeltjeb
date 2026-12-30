@@ -261,3 +261,5 @@
   → Ergebnis: Session 2026-12-30 abgeschlossen — 3 Commits lokal (962bab7, b77314d, 865da9e), Suite 204/204, Doku vollständig; Push auf origin auf Zuruf
 - [21:21] "Sync"
   → Ergebnis: Sicherheits-Check (keine sensiblen Daten in origin/main..HEAD), Push erfolgreich: 4fa372e..0af7ad0 auf origin/main — 4 Commits live auf GitHub
+- [21:23] "Kann ich diese Daten als ZIP runterladen damit ich die absichere"
+  → Ergebnis: ad-crm-sicherung-2026-12-30.zip (1,3 MB, 17 Dateien: haendler.json, AFSB-Excel, hotels-geo, geo-projektion, routing-cache D01–D12) im Workspace-Root zum Download; *.zip in .gitignore (nie im Repo); Download: Rechtsklick auf die ZIP im Explorer → Download
