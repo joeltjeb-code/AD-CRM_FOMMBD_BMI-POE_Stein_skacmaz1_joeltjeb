@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import { strict as assert } from 'node:assert';
 import {
   ladeAkte, fuegePersoenlicheNotizHinzu, uebernimmAufgabe,
-  setzeMassnahmenStatus, speichereAkte,
+  setzeMassnahmenStatus, speichereAkte, fuegeBerichtHinzu,
 } from '../../app/wissensbasis/akte.js';
 
 const AKTE = {
@@ -38,4 +38,22 @@ test('speichereAkte ersetzt Akte anhand der ID', () => {
   const wb2 = speichereAkte(WB, { ...AKTE, folgeterminKadenzWochen: 4 });
   assert.equal(wb2.akten.length, 1);
   assert.equal(wb2.akten[0].folgeterminKadenzWochen, 4);
+});
+
+test('fuegeBerichtHinzu speichert Volltext und TVA-Snapshot ohne Originaländerung', () => {
+  const bericht = {
+    datum: '2026-11-18', teilnehmer: ['Frau Neu'], themen: ['WKR'],
+    stichpunkte: 'Neue Notiz', vereinbarungen: ['Neu vereinbart'],
+    aufgaben: [{ titel: 'Neu Aufgabe', verantwortlich: 'B', frist: '2026-11-25' }],
+    offenePunkte: ['Offen neu'], folgetermin: null,
+  };
+  const kpi = { wkr: { quoteProzent: 42 } };
+  const neu = fuegeBerichtHinzu(AKTE, bericht, { terminId: 'b-neu', kpi });
+  assert.equal(neu.besuchHistorie.length, 2);
+  const eintrag = neu.besuchHistorie.at(-1);
+  assert.equal(eintrag.datum, '2026-11-18');
+  assert.deepEqual(eintrag.kernpunkte, ['Neue Notiz']);
+  assert.deepEqual(eintrag.vereinbarungen, ['Neu vereinbart']);
+  assert.equal(eintrag.tva, kpi);
+  assert.equal(AKTE.besuchHistorie.length, 1);
 });

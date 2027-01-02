@@ -5,6 +5,7 @@ import { erstelleSpeicher } from './adapter/speicher-adapter.js';
 import { planeWochen, frischauf, hotelsFuerObg } from './planung/planer.js';
 import { istPlanGueltig } from './planung/validierung.js';
 import { verschiebeTermin } from './planung/verschieben.js';
+import { absageTermin } from './planung/absagen.js';
 import { filtereNachObg } from './planung/auswahl.js';
 import { parseBefehl, wendeAn } from './planung/befehle.js';
 import { renderePlanraster } from './ui/woche.js';
@@ -16,8 +17,9 @@ import { baueSchnellblatt } from './briefing/schnellblatt.js';
 import { erstelleBericht, aufgabenAlsMassnahmen } from './bericht/vorlage.js';
 import { erstelleEntwurf } from './bericht/entwurf.js';
 import { vorschlaege, registriereVersand } from './infodist/selektion.js';
-import { ladeAkte, fuegePersoenlicheNotizHinzu, uebernimmAufgabe, speichereAkte } from './wissensbasis/akte.js';
+import { ladeAkte, fuegePersoenlicheNotizHinzu, uebernimmAufgabe, speichereAkte, fuegeBerichtHinzu } from './wissensbasis/akte.js';
 import { rendereBriefing } from './ui/briefing-view.js';
+import { rendereReportingVergleich } from './ui/reporting-view.js';
 import { rendereBerichtFormular } from './ui/bericht-view.js';
 import { rendereInfoVorschlaege } from './ui/infodist-view.js';
 import { hndNummer } from './ui/format.js';
@@ -26,6 +28,8 @@ import { ladeKpiWerte } from './adapter/scorecard-adapter.js';
 import { erstelleRoutenGeometrieLoader } from './adapter/route-geometry-adapter.js';
 import { erstelleOAuthBrowserAdapter } from './adapter/oauth-browser-adapter.js';
 import { rendereAdmin } from './ui/admin-view.js';
+import { ladeTageswerte } from './adapter/daily-adapter.js';
+import { baueDailyDaten, rendereDaily, waehleDailyTag } from './ui/daily-view.js';
 
 const ladeRoutenGeometrien = erstelleRoutenGeometrieLoader();
 
@@ -169,6 +173,14 @@ function zeichnen(meldungEl, meldung) {
       const meldungEl = document.getElementById('befehlMeldung');
       if (meldungEl) meldungEl.textContent = meldung;
     },
+    onAbsage: (haendlerId, w, t, slot) => {
+      const { plan: p2, meldung } = absageTermin(plan, haendlerId, kontext(), { woche: w, tag: t, slot });
+      plan = p2;
+      speicher.speichere('plan', plan);
+      zeichnen();
+      const meldungEl = document.getElementById('befehlMeldung');
+      if (meldungEl) meldungEl.textContent = meldung;
+    },
     onBefehl: (text, meldungEl) => {
       const { plan: p2, meldung } = wendeAn(plan, parseBefehl(text), kontext());
       plan = p2;
@@ -248,6 +260,22 @@ function zeigeBriefing(haendlerId) {
   rendereBriefing(document.getElementById('briefing'),
     baueBriefing({ haendlerStamm: { ...stamm, gf1: akte.stammdaten.anrede }, akte, kpi, heute: new Date().toISOString().slice(0, 10) }),
     baueSchnellblatt(kpi));
+  rendereReportingVergleich(document.getElementById('reportingVergleich'), akte);
+}
+
+async function zeigeDaily() {
+  const ziel = document.getElementById('daily');
+  if (!ziel || !plan) return;
+  const datum = new Date().toISOString().slice(0, 10);
+  const tag = waehleDailyTag(plan, datum);
+  const werteDatum = tag?.datum ?? datum;
+  try {
+    const tageswerte = await ladeTageswerte(haendler, werteDatum, { wissensbasis });
+    const daten = baueDailyDaten({ plan, haendler, tageswerte, datum });
+    rendereDaily(ziel, daten, { onWaehl: zeigeBriefing });
+  } catch {
+    ziel.textContent = 'Daily Briefing konnte nicht geladen werden.';
+  }
 }
 
 function berichtFreigeben(formwerte) {
@@ -262,6 +290,7 @@ function berichtFreigeben(formwerte) {
     themen: komma(formwerte.themen),
     vereinbarungen: komma(formwerte.vereinbarungen),
     aufgaben, offenePunkte: komma(formwerte.offenePunkte),
+    folgetermin: formwerte.folgetermin,
     stichpunkte: formwerte.stichpunkte,
   };
   const ergebnis = document.getElementById('berichtErgebnis');
@@ -274,9 +303,11 @@ function berichtFreigeben(formwerte) {
   if (!akte) {
     akte = { haendlerId: eingabe.haendlerId, stammdaten: {}, persoenlicheNotizen: [],
       besuchHistorie: [], offeneMassnahmen: [], prioThemen: [], folgeterminKadenzWochen: 6 };
-    akte.besuchHistorie.push({ terminId: `b-${eingabe.datum}`, datum: eingabe.datum,
-      teilnehmer: eingabe.teilnehmer, themen: eingabe.themen, kernpunkte: [eingabe.stichpunkte] });
   }
+  akte = fuegeBerichtHinzu(akte, { ...r.bericht, stichpunkte: eingabe.stichpunkte }, {
+    terminId: `b-${eingabe.datum}-${akte.besuchHistorie.length + 1}`,
+    kpi: ladeKpiWerte(scorecard, eingabe.haendlerId),
+  });
   for (const m of aufgabenAlsMassnahmen(r.bericht)) akte = uebernimmAufgabe(akte, m);
   wissensbasis = speichereAkte(wissensbasis, akte);
   speicher.speichere('wissensbasis', wissensbasis);
@@ -379,6 +410,7 @@ function bindeStatischeListener() {
       wechsleTab(tabId);
       // Infos laden den aktuellen Vorschlag-Stand beim Betreten (nach Auswahl)
       if (tabId === 'infos') zeigeInfoVerteilung();
+      if (tabId === 'daily') void zeigeDaily();
     });
   }
   // „Stammdaten"-Dropdown links neben Plan: Hover öffnet per CSS, Klick
@@ -659,6 +691,7 @@ async function starten() {
       if (kurzFeld) kurzFeld.value = hndNummer(stamm.id);
     },
   });
+  void zeigeDaily();
 }
 
 starten();

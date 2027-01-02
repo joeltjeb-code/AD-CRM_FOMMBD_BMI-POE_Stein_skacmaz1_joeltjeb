@@ -1,4 +1,5 @@
 import { TAGE_NAMEN, frischauf } from './planer.js';
+import { verschiebeTermin } from './verschieben.js';
 
 const TAG_ALIASE = {
   di: 'Dienstag', dienstag: 'Dienstag',
@@ -34,19 +35,15 @@ export function wendeAn(plan, befehl, kontext) {
   if (befehl.typ === 'verschiebe') {
     const ziel = tagIndex(befehl.zielTag);
     if (ziel < 0) return { plan, meldung: `Unbekannter Tag: ${befehl.zielTag}` };
-    for (const woche of p.wochen) {
-      const zielTag = woche.tage[ziel] ?? woche.tage[tagIndex(befehl.zielTag)];
-      for (const t of woche.tage) {
-        const i = (t.termine ?? []).findIndex((x) => x.haendlerId === befehl.haendlerId);
-        if (i >= 0) {
-          const [termin] = t.termine.splice(i, 1);
-          zielTag.termine.push(termin);
-          frischauf(p, kontext);
-          return { plan: p, meldung: `${befehl.haendlerId} nach ${befehl.zielTag} verschoben.` };
-        }
-      }
+    // Textbefehle und Drag & Drop verwenden dieselbe Validierung, Einsatztposition
+    // und Neukalkulation der betroffenen Tage.
+    for (let wi = 0; wi < plan.wochen.length; wi++) {
+      const zielTag = plan.wochen[wi].tage?.[ziel];
+      if (!zielTag || zielTag.abgewaehlt) continue;
+      const res = verschiebeTermin(plan, befehl.haendlerId, wi, ziel, kontext);
+      if (res.plan !== plan) return res;
     }
-    return { plan, meldung: `Händler ${befehl.haendlerId} im Plan nicht gefunden.` };
+    return { plan, meldung: `Händler ${befehl.haendlerId} im Plan nicht gefunden oder Zieltag nicht verfügbar.` };
   }
   if (befehl.typ === 'uebernachtung') {
     for (const woche of p.wochen) {

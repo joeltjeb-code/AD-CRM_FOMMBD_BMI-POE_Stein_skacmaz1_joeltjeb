@@ -287,3 +287,21 @@ Ich will eine oder mehrer technischen Schnittstellen haben, die es mir ermöglic
   → Ergebnis: OAuth-Härtung umgesetzt — Microsoft-PKCE/Redirect unverändert, Google Authorization Code Redirect mit serverseitigem Token-Austausch über `tools/oauth_server.py`; Refresh Token bleibt serverseitig, sensible Pfade gesperrt, Start auf `python3 tools/oauth_server.py --port 8000` umgestellt; 224 JS-Tests + 3 Python-Tests grün, HTTP-Smoke erfolgreich; reale Logins mit eigenen Client IDs manuell zu prüfen
 - [10:20] "Danke. Ich muss einmal die Arbeit pausieren. Committe bitte die bisherigen Schritte und merke dir ausstehende Arbeiten und Risiken"
   → Ergebnis: Pause dokumentiert (Tagebuch, Prozessnotiz und Pausennotiz in AGENTS.md); offene Tasks und OAuth-Risiken festgehalten; Abschluss-Commit auf `main`, kein Push.
+- [13:31] "Danke. Kannst du die Dokumentation bitte fortsetzen"
+  → Ergebnis: Dokumentation fortgesetzt; Session 2 im Tagesprotokoll und Fortsetzungsvermerk in AGENTS.md ergänzt; keine Codeänderung und keine Commit-Ausführung.
+- [13:31] "Okay. Was ist dann die nächste Aufgabe?"
+  → Ergebnis: T24 – Reporting-Vergleich als nächste eigenständig umsetzbare Aufgabe empfohlen; T23 wartet auf Referenzdaten, T29 auf eigene Cloud-Registrierungen; T22 bleibt zurückgestellt; manuelle T35/T36-Prüfung offen.
+- [13:39] "Referenzdaten für T23: Bearbeitung unzustellbare E-Mailadressen (Quote 0–100 %, absolute Zahl 0–10000; Formel und Webinar-Regel), WSS-Trainings mit Buchungsempfehlung basierend auf WSS-Anteil/TVA, VCP Vertrag/Koordinator, IEC, CS Webinar, Frunk-, Wischer- und Wischerdisplay-Verkauf, CitNow-Kündigung und AFSB-Bonus-Teilnahme. Hast du Fragen dazu?"
+  → Ergebnis: Rückfragen beantwortet — Tageswerte pro Händler; Mailquote anhand REACT!-Kundenstamm; Webinar bei Quote über 10 % und absolute Zahl über 100; WSS-Empfehlung unter dem TVA-Bundesschnitt; übrige Felder zunächst Demo, später GCP/HSDB und SharePoint. T23-Spec aktualisiert, keine Codeänderung.
+- [13:48] "Ja bitte ordne allen Händlern Demowerte und eine kleine Entwicklung zu damit die Oberfläche gefüllt ist bis ich richtige Daten über die Schnittstelle importiere"
+  → Ergebnis: T23 Phase 1 umgesetzt — deterministischer Demo-Adapter für alle Händler, kleine Vor-Tages-Entwicklung und separater Daily-Tab mit Terminen/Fahrtzeiten; 9 neue Tests, Suite 233/233 JS und 3/3 Python, 720/720 Demo-Händler im Smoke, HTTP 200; manuelle Browserprüfung und echte Datenanbindung offen, nicht committet.
+- [13:54] "Die Entwicklungen der KPIs sind in der Regel keine Tagesentwicklungen. Die KPIs sollten Tagesaktuell dargestellt werden und eine Entwicklung sollte in Relation zum letzten Termin dargestellt werden und vllt als MoM Vergleich"
+  → Ergebnis: Korrektur umgesetzt — tagesaktuelle KPI-Werte, Vergleich mit letztem Termin aus der Terminakte (Fallback besuchVerlauf) plus MoM mit demselben Tag im vorherigen Monat; Daily-Tests und Gesamt-Suite 236/236 JS sowie 3/3 Python grün, 720/720 Demo-Händler mit beiden Vergleichen; nicht committet.
+- [14:04] "Okay. Dann auf zum nächsten Task"
+  → Ergebnis: T24 Reporting-Vergleich umgesetzt — letzte zwei freigegebene Berichte, Text plus TVA-KPIs, Hinweis bei weniger als zwei Berichten; vollständige Berichtssnapshots mit TVA und Folgetermin, Änderungstabelle im Briefing; Suite 242/242 JS und 3/3 Python, HTTP-Smoke erfolgreich; manuelle Browserprüfung und reale TVA-Anbindung offen, nicht committet.
+- [14:12] "Dann starten wir mit T26. Für T22 muss ich nochmal die Referenzmails von Kollegen anfordern"
+  → Ergebnis: T26 umgesetzt — Absage-Button an der Kachel, Status `ausgefallen`, aktive Route neu berechnen und Lücke mit/passendem Ersatz schließen; Textverschieben auf robuste T34-Logik umgestellt; Suite 247/247 JS und 3/3 Python, HTTP- und Logik-Smoke erfolgreich; manuelle Browserprüfung offen, T22 wartet auf Referenzmails, nicht committet.
+- [14:14] "Kannst du die Absage Kachel bitte analog zum Ford Design rot einfärben"
+  → Ergebnis: Abgesagte Terminkacheln mit Ford-Fehlerrot, hellem rotem Hintergrund und rotem linken Rand formatiert; aktive Kacheln unverändert; Suite 247/247 JS grün, nicht committet.
+- [14:15] "Feierabend"
+  → Ergebnis: Finale Zusammenfassung, Prozessnotiz und Pausennotiz erstellt; Tests und Datenschutz geprüft; vollständiger Stand für den lokalen Commit auf `main` vorbereitet, kein Push.

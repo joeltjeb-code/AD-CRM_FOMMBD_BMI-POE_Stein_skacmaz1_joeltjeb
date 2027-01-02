@@ -3,7 +3,7 @@ import { kachelLabel, kachelBadges } from './kachel-label.js';
 import { hndNummer, kalenderwoche } from './format.js';
 
 export function renderePlanraster(container, plan, {
-  onMove, onBefehl, onWaehl,
+  onMove, onBefehl, onWaehl, onAbsage,
   haendlerVerlauf = {}, haendlerNamen = {}, haendlerMerkmal = {}, heute, abwesenheiten = {},
 }) {
   const gruende = abwesenheiten.gruende ?? {};
@@ -25,7 +25,9 @@ export function renderePlanraster(container, plan, {
         <h3>${kopf}</h3>
         <ul>${(tag.termine ?? []).map((x, si) =>
           `<li draggable="${tag.abgewaehlt ? 'false' : 'true'}" class="farbe-${farbeFuer(haendlerVerlauf[x.haendlerId] ?? null, heute)}" data-id="${x.haendlerId}" data-woche="${wi}" data-tag="${ti}" data-slot="${si}">
-             ${x.start}–${x.ende} ${kachelLabel(haendlerNamen[x.haendlerId], hndNummer(x.haendlerId))} ${kachelBadges(haendlerMerkmal[x.haendlerId])}</li>`).join('')}
+             ${x.start}–${x.ende} ${kachelLabel(haendlerNamen[x.haendlerId], hndNummer(x.haendlerId))} ${kachelBadges(haendlerMerkmal[x.haendlerId])}
+             ${onAbsage && !tag.abgewaehlt ? `<button type="button" class="aktion neben termin-absage" data-id="${x.haendlerId}" data-woche="${wi}" data-tag="${ti}" data-slot="${si}">Absagen</button>` : ''}</li>`).join('')}
+        ${(tag.absagen ?? []).map((x) => `<li class="termin-ausgefallen">${x.start ?? ''}${x.ende ? `–${x.ende}` : ''} ${kachelLabel(haendlerNamen[x.haendlerId], hndNummer(x.haendlerId))} ${kachelBadges(haendlerMerkmal[x.haendlerId])} <strong>ausgefallen</strong></li>`).join('')}
         ${tag.leer ? `<li class="leer">${tag.abgewaehlt ? 'abgew&auml;hlt &ndash; kein Auftrag' : 'kein Auftrag'}</li>` : ''}
         </ul>
         ${tag.abgewaehlt ? '' : `<p>&Uuml;bernachtung: ${tag.uebernachtung?.art === 'hotel'
@@ -47,9 +49,15 @@ export function renderePlanraster(container, plan, {
   container.innerHTML = teile.join('');
 
   let gezogen = null;
-  container.querySelectorAll('li[draggable]').forEach((li) => {
+  container.querySelectorAll('li[draggable="true"]').forEach((li) => {
     li.addEventListener('dragstart', () => { gezogen = li; });
     li.addEventListener('click', () => onWaehl?.(li.dataset.id));
+  });
+  container.querySelectorAll('button.termin-absage').forEach((button) => {
+    button.addEventListener('click', (e) => {
+      e.stopPropagation();
+      onAbsage?.(button.dataset.id, Number(button.dataset.woche), Number(button.dataset.tag), Number(button.dataset.slot));
+    });
   });
   container.querySelectorAll('section.tag').forEach((section) => {
     if (section.dataset.abgewaehlt) return; // abgewählte Tage nehmen keine Termine auf

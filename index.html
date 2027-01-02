@@ -384,12 +384,28 @@
     }
     .karten-woche .kw-wahl:hover { opacity: .85; }
     .karten-woche .kw-wahl.aktiv { opacity: 1; background: var(--kw-farbe, var(--ford-blue)); color: var(--white); }
+    .termin-absage { margin-left: .5rem; padding: .15rem .45rem; font-size: .75rem; }
+    li.termin-ausgefallen {
+      opacity: 1;
+      color: var(--status-ueberfaellig);
+      background: #fbe9eb;
+      border-left: 3px solid var(--status-ueberfaellig);
+      padding: .35rem .5rem;
+      list-style-position: inside;
+      text-decoration: line-through;
+    }
     #befehlForm { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; margin: 1.25rem 0; }
     #befehlForm input { max-width: 26rem; display: inline-block; width: auto; flex: 1 1 16rem; }
     #berichtErgebnis pre { white-space: pre-wrap; background: var(--light-gray); border-radius: 4px; padding: .75rem 1rem; }
     #berichtErgebnis a { color: var(--ford-skyview); }
     section.leer { color: #555; font-style: italic; }
     h2.abschnitt { font-size: 1.375rem; font-weight: 500; margin: 1.5rem 0 .75rem; }
+    .daily-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1rem; }
+    .daily-haendler table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+    .daily-haendler th, .daily-haendler td { padding: .3rem .4rem; border-bottom: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
+    .daily-haendler th { width: 45%; color: var(--ford-blue); font-weight: 500; }
+    .demo-markierung { display: inline-block; padding: .2rem .55rem; border-radius: 999px; background: var(--light-gray); color: var(--ford-blue); font-size: .8rem; font-weight: 600; }
+    .daily-entwicklung { font-size: .875rem; }
   </style>
 </head>
 <body>
@@ -407,6 +423,7 @@
       </ul>
     </div>
     <button role="tab" id="tab-plan" aria-controls="planTab" aria-selected="true">Plan</button>
+    <button role="tab" id="tab-daily" aria-controls="dailyTab" aria-selected="false">Daily</button>
     <button role="tab" id="tab-briefing" aria-controls="briefingTab" aria-selected="false">Briefing</button>
     <button role="tab" id="tab-bericht" aria-controls="berichtTab" aria-selected="false">Bericht</button>
     <button role="tab" id="tab-infos" aria-controls="infosTab" aria-selected="false">Infos</button>
@@ -416,7 +433,7 @@
 
   <main>
     <section role="tabpanel" id="planTab" aria-labelledby="tab-plan">
-      <p class="eingang">Wochenplan f&uuml;r die n&auml;chsten vier Wochen. Ziehen Sie Termine per Drag &amp; Drop oder passen Sie den Plan unten per Textbefehl an. Klicken Sie einen Termin an, um das Briefing zu &ouml;ffnen.</p>
+      <p class="eingang">Wochenplan f&uuml;r die n&auml;chsten vier Wochen. Ziehen Sie Termine per Drag &amp; Drop oder passen Sie den Plan unten per Textbefehl an. Absagen erfolgen per Button an der Terminkachel. Klicken Sie einen Termin an, um das Briefing zu &ouml;ffnen.</p>
       <div id="einstellungen"></div>
       <div id="abwesenheiten"></div>
       <div class="leiste">
@@ -430,9 +447,15 @@
       <div id="plan"></div>
     </section>
 
+    <section role="tabpanel" id="dailyTab" aria-labelledby="tab-daily" class="versteckt">
+      <p class="eingang">Daily Briefing mit den geplanten Terminen, Fahrtzeiten und Demo-Tageswerten. Die Demo-Werte werden deterministisch für jeden Händler erzeugt und später durch die Daten-Schnittstelle ersetzt.</p>
+      <div id="daily"></div>
+    </section>
+
     <section role="tabpanel" id="briefingTab" aria-labelledby="tab-briefing" class="versteckt">
       <p class="eingang" id="briefingEingang">W&auml;hlen Sie im Tab &bdquo;Plan&ldquo; einen Termin aus, um das Briefing f&uuml;r diesen H&auml;ndler zu sehen.</p>
       <div id="briefing"></div>
+      <div id="reportingVergleich"></div>
     </section>
 
     <section role="tabpanel" id="berichtTab" aria-labelledby="tab-bericht" class="versteckt">

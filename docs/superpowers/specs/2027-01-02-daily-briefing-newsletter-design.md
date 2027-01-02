@@ -39,17 +39,66 @@ Geburtstage. Priorität hat ein separater **Daily-Briefing-Tab** in der App.
 
 ## Umsetzungsphasen
 
-- **Phase 1 — Daily Tab:** Heute-Termine, Fahrtstrecken, Termininfos,
-  Maßnahmen, AD-Prioritäten, Softinfos und KPI-Demo-Platzhalter mit
-  manuellen/Demo-Daten.
-- **Phase 2 — Anbindungen:** Mails/Teams über T29, KPIs über die Datenbasis
-  und der vorbereitete echte Mailversand mit Zeitplan.
+- **Phase 1 — Daily Tab (02.01. umgesetzt):** Geplante Termine, Fahrtzeiten
+  und deterministische, tagesaktuelle Demo-Tageswerte für alle Händler im
+  separaten Daily-Tab. Entwicklung: letzter Termin und MoM.
+- **Phase 2 — Anbindungen (offen):** Mails/Teams über T29, KPIs über die
+  Datenbasis und der vorbereitete echte Mailversand mit Zeitplan.
+
+## Phase-1-Umsetzung (02.01.2027)
+- `app/adapter/daily-adapter.js`: deterministische, tagesaktuelle Demo-Werte
+  für jeden Händler, inklusive Mailquote, Webinar-/WSS-Regeln sowie Vergleichen
+  mit letztem Termin und MoM; keine Schreibzugriffe auf die Händlerstammdaten.
+  `entwicklung.letzterTermin` nutzt das späteste `besuchHistorie`-Datum vor dem
+  Anzeige-Datum, mit `besuchVerlauf` als Fallback. `entwicklung.moM` vergleicht
+  mit demselben Tag im vorherigen Monat, am Monatsende geklemmt.
+  `ladeExterneWerte` ist der spätere Hook für GCP-/SharePoint-Daten.
+- `app/ui/daily-view.js`, `index.html` und `app/app.js`: separater Daily-Tab
+  mit Terminen, Fahrtzeiten, allen Referenzfeldern und Demo-Kennzeichnung.
+  Liegt heute kein Plan-Tag vor, wird der nächste Plan-Tag als Demo-Ansicht
+  gezeigt.
+- Verifikation: 236/236 JS-Tests, 3/3 Python-Tests; HTTP-Smoke für Index,
+  neue Module und Demo-Daten erfolgreich. Manuelle Browser-Sichtprüfung bleibt
+  offen.
 
 ## Offene Punkte für die Umsetzung
 
-- Konkrete KPI-Definitionen und ihre Datenquelle.
+- Konkrete TVA-/HSDB-Feldzuordnung für echte Werte; die Demo-Definitionen sind
+  oben dokumentiert.
 - Datenmodell für Maßnahmen, AD-Prioritäten und Softinfos.
 - Verhalten bei weniger als drei Terminen oder einem freien Tag.
 - Scheduler-Umgebung, Empfänger und technischer Mailversand nach T29.
 - Datenschutz: externe Inhalte nur zur Laufzeit verwenden, keine echten
   Inhalte oder Zugangsdaten ins Repository committen.
+
+## Referenzdaten und Ableitungsregeln (02.01.2027)
+
+### Zeitbezug und Datenbasis
+- Alle Referenzwerte gelten als **Tageswerte pro Händler**.
+- Für den Prototypen werden die übrigen Felder zunächst mit ausdrücklich
+  gekennzeichneten Demo-Werten befüllt.
+- Spätere echte Datenquelle: GCP-Tabelle der Händlerstammdatenbank (HSDB)
+  sowie weitere Reportings von SharePoint; Anbindung über T29/GCP-Connector.
+- Für echte Werte wird noch die konkrete TVA-/HSDB-Feldzuordnung benötigt;
+  im Repository liegt derzeit keine TVA- oder Referenzdatei.
+
+### Fachliche Felder und Regeln
+
+| Feld | Wert/Anzeige | Ableitung oder Quelle |
+| --- | --- | --- |
+| Unzustellbare E-Mailadressen | Absolute Zahl 0–10000 und Quote 0–100 % | Quote = absolute unzustellbare Adressen / Gesamt-E-Mailadressen im REACT!-Kundenstamm * 100 |
+| Webinar: Bearbeitung unzustellbarer Adressen | Themenaufnahme ins Webinar | Aufnahme, wenn Quote **über 10 %** und absolute Zahl **größer als 100** ist; beide Bedingungen müssen gelten |
+| WSS-Trainings (Windschutzscheiben) | Ja/Nein zur Buchung plus Buchungsempfehlung | Empfehlung, wenn der WSS-Anteil in der TVA-„Teileverkaufsanalyse“ **unter dem in der TVA genannten Bundesschnitt** liegt; sonst keine Empfehlung |
+| VCP-Vertrag unterzeichnen | Ja/Nein | Tageswert, zunächst Demo |
+| VCP-Koordinator benennen | Ja/Ausstehend | Tageswert, zunächst Demo |
+| IEC benennen | Ja/Ausstehend | Tageswert, zunächst Demo |
+| CS-Webinar-Teilnahme | Ja/Nein | Tageswert, zunächst Demo |
+| Frunk-Verkauf | Absolute Zahl | Tageswert, zunächst Demo |
+| Wischer-Verkauf | Absolute Zahl | TVA-„Teileverkaufsanalyse“, zunächst Demo |
+| Kauf von Wischerdisplays | Absolute Zahl | Tageswert, zunächst Demo |
+| CitNow-Kündigung | Ja/Nein | Tageswert, zunächst Demo |
+| AFSB-Bonus-Teilnahme | Ja/Nein | Tageswert, zunächst Demo |
+
+Demo-Werte sind keine echten Händlerdaten und werden im Daily Briefing als
+solche gekennzeichnet. Reale Kunden-, Händler- und Reportdaten bleiben nur
+zur Laufzeit und werden nicht ins Repository committen.

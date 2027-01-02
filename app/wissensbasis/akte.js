@@ -25,3 +25,21 @@ export function speichereAkte(wissensbasis, akte) {
       : [...wissensbasis.akten, akte],
   };
 }
+
+export function fuegeBerichtHinzu(akte, bericht, { terminId, kpi = null } = {}) {
+  const historie = akte.besuchHistorie ?? [];
+  const eintrag = {
+    terminId: terminId ?? `b-${bericht.datum}-${historie.length + 1}`,
+    datum: bericht.datum,
+    teilnehmer: bericht.teilnehmer ?? [],
+    themen: bericht.themen ?? [],
+    kernpunkte: bericht.stichpunkte ? [bericht.stichpunkte] : (bericht.kernpunkte ?? []),
+    stichpunkte: bericht.stichpunkte ?? '',
+    vereinbarungen: bericht.vereinbarungen ?? [],
+    aufgaben: bericht.aufgaben ?? [],
+    offenePunkte: bericht.offenePunkte ?? [],
+    folgetermin: bericht.folgetermin ?? null,
+    tva: kpi,
+  };
+  return { ...akte, besuchHistorie: [...historie, eintrag] };
+}
