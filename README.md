@@ -36,7 +36,7 @@ Die in diesem Repo gebaute App plant Händlertermine und unterstützt das
 Briefing und die Nachbereitung:
 
 ```bash
-python3 -m http.server 8000   # starten, dann im Browser Port 8000 öffnen
+python3 tools/oauth_server.py --port 8000   # App + Google-OAuth starten
 node --test tests/            # Testsuite
 ```
 

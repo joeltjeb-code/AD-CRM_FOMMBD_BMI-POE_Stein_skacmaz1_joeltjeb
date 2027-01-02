@@ -23,8 +23,14 @@ import { rendereInfoVorschlaege } from './ui/infodist-view.js';
 import { hndNummer } from './ui/format.js';
 import { ladeMails } from './adapter/mail-adapter.js';
 import { ladeKpiWerte } from './adapter/scorecard-adapter.js';
+import { erstelleRoutenGeometrieLoader } from './adapter/route-geometry-adapter.js';
+import { erstelleOAuthBrowserAdapter } from './adapter/oauth-browser-adapter.js';
+import { rendereAdmin } from './ui/admin-view.js';
+
+const ladeRoutenGeometrien = erstelleRoutenGeometrieLoader();
 
 const speicher = erstelleSpeicher();
+const oauth = erstelleOAuthBrowserAdapter();
 
 function wechsleTab(tabId) {
   for (const tab of document.querySelectorAll('[role=tab]')) {
@@ -178,7 +184,10 @@ function zeichnen(meldungEl, meldung) {
 // aktiveKartenWoche: nur diese Woche wird als Route gezeichnet (alle 16 Linien
 // auf einmal sind unleserlich); default = Woche des heutigen Datums.
 let aktiveKartenWoche = null; // null = Default (Woche des heutigen Datums) erstmalig setzen
-function aktualisiereKarte() {
+let karteRenderId = 0;
+
+async function aktualisiereKarte() {
+  const renderId = ++karteRenderId;
   const ziel = document.getElementById('karte');
   if (!ziel || !plan) return;
   if (aktiveKartenWoche == null) {
@@ -191,11 +200,26 @@ function aktualisiereKarte() {
     haendler: filtereNachObg(haendler, settings.obg),
     hotels, heimat: settings.heimat, plan, obg: settings.obg,
   });
-  rendereKarte(ziel, daten, {
+  const optionen = {
     onWaehl: zeigeBriefing,
     aktiveWoche: aktiveKartenWoche,
     onWoche: (wi) => { aktiveKartenWoche = wi; aktualisiereKarte(); },
-  });
+  };
+  // Erst den bisherigen Fallback anzeigen, dann die Straßengeometrie nachladen.
+  rendereKarte(ziel, daten, optionen);
+  if (!daten) return;
+  const aktiveRouten = daten.routen.filter((r) => r.woche === aktiveKartenWoche);
+  try {
+    const mitGeometrie = await ladeRoutenGeometrien(aktiveRouten);
+    if (renderId !== karteRenderId) return;
+    const nachTag = new Map(mitGeometrie.map((r) => [`${r.woche}:${r.tag}`, r]));
+    rendereKarte(ziel, {
+      ...daten,
+      routen: daten.routen.map((r) => nachTag.get(`${r.woche}:${r.tag}`) ?? r),
+    }, optionen);
+  } catch {
+    // Der Loader fängt Netzfehler bereits; der sichtbare Fallback bleibt bestehen.
+  }
 }
 
 function zeigeBriefing(haendlerId) {
@@ -408,10 +432,122 @@ function bindeStatischeListener() {
   });
 }
 
+const OAUTH_CONFIG_KEY = 't29.oauth.config';
+let adminMeldung = '';
+
+async function ladeOAuthConfig() {
+  try {
+    const roh = globalThis.sessionStorage?.getItem(OAUTH_CONFIG_KEY);
+    if (roh) {
+      const gespeicherteConfig = JSON.parse(roh);
+      const aktuell = globalThis.ASSISTENT_KONFIG ?? {};
+      globalThis.ASSISTENT_KONFIG = {
+        ...aktuell,
+        microsoft: { ...aktuell.microsoft, ...gespeicherteConfig.microsoft },
+        gcp: { ...aktuell.gcp, ...gespeicherteConfig.gcp },
+      };
+    }
+  } catch {
+    // Ungültige lokale Konfiguration wird ignoriert; Runtime-Werte bleiben aktiv.
+  }
+  try {
+    const fetchImpl = globalThis.fetch;
+    if (!fetchImpl) return;
+    const antwort = await fetchImpl('/api/oauth/google/config');
+    if (!antwort.ok) return;
+    const remote = await antwort.json();
+    const aktuelle = globalThis.ASSISTENT_KONFIG ?? {};
+    const vorhandeneWerte = Object.fromEntries(Object.entries(remote).filter(([, wert]) => wert));
+    globalThis.ASSISTENT_KONFIG = {
+      ...aktuelle,
+      gcp: { ...aktuelle.gcp, ...vorhandeneWerte },
+    };
+  } catch {
+    // ohne OAuth-Backend bleibt die lokale Konfiguration aktiv
+  }
+}
+
+function speichereOAuthConfig(config) {
+  const aktuell = globalThis.ASSISTENT_KONFIG ?? {};
+  globalThis.ASSISTENT_KONFIG = {
+    ...aktuell,
+    microsoft: { ...aktuell.microsoft, ...config.microsoft },
+    gcp: { ...aktuell.gcp, ...config.gcp },
+  };
+  try {
+    globalThis.sessionStorage?.setItem(OAUTH_CONFIG_KEY, JSON.stringify({
+      microsoft: globalThis.ASSISTENT_KONFIG.microsoft,
+      gcp: globalThis.ASSISTENT_KONFIG.gcp,
+    }));
+  } catch {
+    // Session Storage kann im Browser deaktiviert sein; Runtime-Konfig bleibt aktiv.
+  }
+}
+
+function adminStatus(text) {
+  adminMeldung = text;
+  const element = document.getElementById('adminVerbindungsstatus');
+  if (element) element.textContent = text;
+}
+
+function zeigeAdmin() {
+  const container = document.getElementById('adminBereich');
+  if (!container) return;
+  rendereAdmin(container, {
+    config: globalThis.ASSISTENT_KONFIG ?? {},
+    status: { meldung: adminMeldung },
+    onMicrosoft: () => { void microsoftVerbinden(); },
+    onGcp: () => { void gcpVerbinden(); },
+    onStammdaten: () => wechsleTab('stammdaten'),
+    onReset: oeffneResetDialog,
+    onConfigSpeichern: (config) => {
+      speichereOAuthConfig(config);
+      adminStatus('OAuth-Konfiguration lokal gespeichert.');
+      zeigeAdmin();
+    },
+  });
+}
+
+async function microsoftVerbinden() {
+  adminStatus('Microsoft-Anmeldung wird geöffnet …');
+  try {
+    await oauth.verbindeMicrosoft();
+  } catch (fehler) {
+    adminStatus(fehler?.message ?? String(fehler));
+  }
+}
+
+async function gcpVerbinden() {
+  adminStatus('Google-Anmeldung wird geöffnet …');
+  try {
+    const ergebnis = await oauth.verbindeGoogle();
+    if (ergebnis?.redirect) {
+      adminStatus('Google-Anmeldung wird im Browser fortgesetzt …');
+      return;
+    }
+    adminStatus('Google verbunden.');
+  } catch (fehler) {
+    adminStatus(fehler?.message ?? String(fehler));
+  }
+}
+
+async function initialisiereAdmin() {
+  await ladeOAuthConfig();
+  zeigeAdmin();
+  const googleRedirect = Boolean(globalThis.sessionStorage?.getItem('t29.gcp.state'));
+  try {
+    const token = await oauth.behandleRedirect();
+    if (token) adminStatus(googleRedirect ? 'Google verbunden.' : 'Microsoft verbunden.');
+  } catch (fehler) {
+    adminStatus(fehler?.message ?? String(fehler));
+  }
+}
+
 async function starten() {
   // Listener VOR dem Datenladen binden — soll das Laden scheitern, bleiben
   // die Buttons trotzdem bedienbar und die Fehlermeldung sichtbar.
   bindeStatischeListener();
+  void initialisiereAdmin();
   try {
     [haendler, hotels, wissensbasis, bausteine, scorecard, postfach, themenAnhaenge] = await Promise.all([
       ladeDatenMitRetry('daten/haendler-demo.json'),

@@ -263,3 +263,27 @@
   → Ergebnis: Sicherheits-Check (keine sensiblen Daten in origin/main..HEAD), Push erfolgreich: 4fa372e..0af7ad0 auf origin/main — 4 Commits live auf GitHub
 - [21:23] "Kann ich diese Daten als ZIP runterladen damit ich die absichere"
   → Ergebnis: ad-crm-sicherung-2026-12-30.zip (1,3 MB, 17 Dateien: haendler.json, AFSB-Excel, hotels-geo, geo-projektion, routing-cache D01–D12) im Workspace-Root zum Download; *.zip in .gitignore (nie im Repo); Download: Rechtsklick auf die ZIP im Explorer → Download
+
+## 2027-01-02
+- [09:37] "Starte bitte die Dokumentation für heute und erstelle die Tagesdatei"
+  → Ergebnis: Tagesdatei `docs/hausarbeit/tagebuch/2027-01-02.md` angelegt; Prompt-Log geprüft
+- [09:45] "Was steht jetzt alles an Aufgaben an?"
+  → Ergebnis: Offene Tasks aus `AGENTS.md` aufgelistet (T22–T24, T26–T27, T29–T33, Händlerliste-Updates, T35 manuelle Browser-Runde)
+- [09:45] "Dann starten wir mal mit T23. Stelle mir bei Bedarf Fragen, um das Konzept Newsletter erstmal sauber zu erfassen."
+  → Ergebnis: Konzeptfragen gestellt und beantwortet: Daily-Tab priorisiert, späterer echter Mailversand vorbereitet; heute drei Termine; werktags 7:00 Uhr Ortszeit; Wissensbasis + manuelle Pflege + später Mails/Teams über T29; KPIs als Demo-Platzhalter
+- [09:45] "Bitte erstelle mir davon losgelöst noch eine neue Task, dass auf der Karte der Termine nicht die Luftlinie zwischen den Polyten angezeigt wird sondern die richtige sinnvolle (schnellste) Fahrstrecke auf Straßen"
+  → Ergebnis: T36 in `AGENTS.md` angelegt (echte Straßenrouten/Geometry-Cache/Fallback/Datenschutz, unabhängig von T23); T23-Spec `docs/superpowers/specs/2027-01-02-daily-briefing-newsletter-design.md` erstellt; keine Codeänderung
+- [09:51] "Daten sind angefragt bei meiner Kollegin als Referenz"
+  → Ergebnis: Referenzdaten bei der Kollegin angefragt; T23 Phase 1 mit Beispielen und konkreten Demo-KPIs gewählt; Umsetzung wartet auf Beispiele für Maßnahmen, AD-Prioritäten, Softinfos und KPI-Werte
+- [09:56] "Du kannst gerne mit T36 starten"
+  → Ergebnis: T36 umgesetzt — OSRM-Routengeometrie je aktiver Tagesroute, In-Memory-Cache, Luftlinien-Fallback mit Tooltip, Render-Version gegen veraltete Antworten; 7 neue Tests, Suite 211/211 grün, OSRM-Smoke Ok/CORS; manuelle Browser-Sichtprüfung offen
+- [10:07] "Starte dann bitte mit T29.
+
+Ich will eine oder mehrer technischen Schnittstellen haben, die es mir ermöglichen möglichst einfach auf das Microsoft Office Profil des Nutzers zuzugreifen (Mail, Teams Nachrichten, OneNote Notizen; OneDrive und SharePoint Dokumente); Zugriff auf Daten, die in der Google Cloud Platform (GCP) liegen und andere etwaige Datenquellen sollen anbindbar sein"
+  → Ergebnis: T29 Design + erster TDD-Schritt — Outlook/Mail und OneDrive/Sharepoint priorisiert, Browser-OAuth, Daten Mails + Dokumente; Connector-Registry und Microsoft-Graph-Adapter mit Token-Injection/Mapping/Pagination, 6 neue Tests, Suite 217/217 grün; Azure Client ID/Tenant/Redirect-URI und OAuth/PKCE + UI offen
+- [10:14] "Mir liegen diese Daten nicht vor. Ich will das erstmal so bauen, dass ich das möglichst schnell umsetzen kann und am besten nur so, dass ich mich für die Microsoft Sachen in einem Browserfenster mit dem jeweiligen Account einloggen muss und for GCP mit meinem Google Account nach dem selben Konzept. Das soll über Buttons im neuen Admin Tab möglich sein. Dieser Admin Tab soll einmal dem Button \"MS Office verbinden\" haben für Microsoft Produkte; \"GCP verbinden\" für die Google Cloud Daten und die bestehenden Stammdaten & zurücksetzen Buttons"
+  → Ergebnis: Admin-Tab mit MS Office/GCP/Stammdaten/Zurücksetzen umgesetzt; Microsoft-PKCE und Google GIS Token Client, lokale OAuth-Konfiguration in sessionStorage, Tokens im Arbeitsspeicher; 6 neue Tests, Suite 223/223 grün; reale Logins mit eigener App-Registrierung manuell zu prüfen, Google-Backend für produktiven Code-Flow offen
+- [10:19] "Ja bitte setz das so um"
+  → Ergebnis: OAuth-Härtung umgesetzt — Microsoft-PKCE/Redirect unverändert, Google Authorization Code Redirect mit serverseitigem Token-Austausch über `tools/oauth_server.py`; Refresh Token bleibt serverseitig, sensible Pfade gesperrt, Start auf `python3 tools/oauth_server.py --port 8000` umgestellt; 224 JS-Tests + 3 Python-Tests grün, HTTP-Smoke erfolgreich; reale Logins mit eigenen Client IDs manuell zu prüfen
+- [10:20] "Danke. Ich muss einmal die Arbeit pausieren. Committe bitte die bisherigen Schritte und merke dir ausstehende Arbeiten und Risiken"
+  → Ergebnis: Pause dokumentiert (Tagebuch, Prozessnotiz und Pausennotiz in AGENTS.md); offene Tasks und OAuth-Risiken festgehalten; Abschluss-Commit auf `main`, kein Push.

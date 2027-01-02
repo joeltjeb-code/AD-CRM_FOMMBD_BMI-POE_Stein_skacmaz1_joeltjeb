@@ -118,9 +118,11 @@ export function rendereKarte(container, daten, { onWaehl, aktiveWoche = 0, onWoc
     marker.addTo(layer);
   }
   for (const r of daten.routen.filter((x) => x.woche === aktiveWoche)) {
-    const latlngs = r.weg.map((w) => [w.lat, w.lon]);
-    L.polyline(latlngs, { color: WOCHEN_FARBEN[r.woche % WOCHEN_FARBEN.length], weight: 3, opacity: 0.75 })
-      .bindTooltip(`${r.name} ${r.datum ?? ''}`, { sticky: true })
+    const luftlinie = r.weg.map((w) => [w.lat, w.lon]);
+    const linien = r.geometrie?.length ? r.geometrie : luftlinie;
+    const fallback = r.fallback ? ' · Luftlinien-Fallback' : '';
+    L.polyline(linien, { color: WOCHEN_FARBEN[r.woche % WOCHEN_FARBEN.length], weight: 3, opacity: 0.75 })
+      .bindTooltip(`${r.name} ${r.datum ?? ''}${fallback}`, { sticky: true })
       .addTo(layer);
   }
   if (bounds.isValid()) map.fitBounds(bounds, { padding: [24, 24] });
